@@ -1,0 +1,4893 @@
+{
+  "generated_medieval_archer_example": {
+    "id": "generated_medieval_archer_example",
+    "description": "Illustrative 15th century English longbow archer",
+    "years": [
+      1400,
+      1450
+    ],
+    "views": {
+      "side": "generated_medieval_archer_example.png"
+    },
+    "poses": {
+      "march": "generated_medieval_archer_example.png",
+      "fire": "generated_medieval_archer_example-fire.png"
+    },
+    "review": "AI-generated illustration, historical review required",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_medieval_archer_example-variant-march.png",
+          "fire": "generated_medieval_archer_example-variant-fire.png"
+        }
+      }
+    ],
+    "display_name": "Cung thủ Anh thế kỷ XV"
+  },
+  "generated_medieval_man_at_arms_example": {
+    "id": "generated_medieval_man_at_arms_example",
+    "description": "Illustrative 15th century French man-at-arms with sword",
+    "years": [
+      1400,
+      1450
+    ],
+    "views": {
+      "side": "generated_medieval_man_at_arms_example.png"
+    },
+    "poses": {
+      "march": "generated_medieval_man_at_arms_example.png",
+      "melee": "generated_medieval_man_at_arms_example-melee.png",
+      "run": "generated_medieval_man_at_arms_example-run.png"
+    },
+    "review": "AI-generated illustration, historical review required",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_medieval_man_at_arms_example-variant-march.png",
+          "melee": "generated_medieval_man_at_arms_example-variant-melee.png",
+          "run": "generated_medieval_man_at_arms_example-variant-run.png"
+        }
+      }
+    ],
+    "display_name": "Bộ binh giáp Pháp thế kỷ XV"
+  },
+  "generated_3d7650951f08e6c7": {
+    "id": "generated_3d7650951f08e6c7",
+    "description": "French infantry of Napoleon's army, 1815: a line infantryman in a dark blue coat, white crossbelts, and a shako, armed with a flintlock musket and bayonet.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_3d7650951f08e6c7.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_a9bd90a80922bc39": {
+    "id": "generated_a9bd90a80922bc39",
+    "description": "British infantry defending Hougoumont, 1815: red coat, dark trousers, and shako, with flintlock musket and bayonet.",
+    "display_name": "Bộ binh Anh",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_a9bd90a80922bc39.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_ad7ac6f6f93906dd": {
+    "id": "generated_ad7ac6f6f93906dd",
+    "description": "French infantry at Waterloo, 1815: Napoleonic-era French uniforms, muskets and bayonets, reacting to news of the Imperial Guard's defeat and rumors of Prussian encirclement.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_ad7ac6f6f93906dd.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_ad7ac6f6f93906dd-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_2a42f47d119273f3": {
+    "id": "generated_2a42f47d119273f3",
+    "description": "British infantry of Wellington's army, 1815: a red-coated line infantryman in dark trousers and a shako, armed with a flintlock musket and bayonet.",
+    "display_name": "Bộ binh Anh",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_2a42f47d119273f3.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_05228df72e465b11": {
+    "id": "generated_05228df72e465b11",
+    "description": "French infantry of Napoleon's army, 1815: dark blue coat, white crossbelts, and shako, armed with a flintlock musket and bayonet.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_05228df72e465b11.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_2be048dc62950d58": {
+    "id": "generated_2be048dc62950d58",
+    "description": "German infantry defending Hougoumont for the Allied side, 1815: period Napoleonic uniform with shako, flintlock musket, and bayonet.",
+    "display_name": "Bộ binh Đức",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_2be048dc62950d58.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_7b9a53fc31f26cae": {
+    "id": "generated_7b9a53fc31f26cae",
+    "description": "French infantry at Hougoumont, 1815, in dark blue coats, white trousers, and shakos, armed with muskets and bayonets, representing the troops trapped inside the gate and killed.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_7b9a53fc31f26cae.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_7b9a53fc31f26cae-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_0a109197914b9677": {
+    "id": "generated_0a109197914b9677",
+    "description": "French Imperial Guard infantry at Waterloo, 1815: Napoleonic-era French uniforms, muskets and bayonets; shown wavering and retreating from the Allied advance.",
+    "display_name": "Vệ binh Đế chế Pháp",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_0a109197914b9677.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_0a109197914b9677-variant-march.png",
+          "run": "generated_0a109197914b9677-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_0a109197914b9677-run.png"
+    }
+  },
+  "generated_726e6e1864d5de4c": {
+    "id": "generated_726e6e1864d5de4c",
+    "description": "Varangian Norse raider and trader, c. 860: Scandinavian warrior in wool and linen layers with a cloak, carrying a spear, round shield, and seax, aboard a longship on the rivers near Novgorod.",
+    "display_name": "Chiến binh Varangian",
+    "years": [
+      860,
+      860
+    ],
+    "views": {
+      "side": "generated_726e6e1864d5de4c.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_ae73748925b2fee6": {
+    "id": "generated_ae73748925b2fee6",
+    "description": "Mongol cavalryman, 1223: steppe rider in layered leather or lamellar armor and a fur-trimmed cap, armed with a composite bow, quiver, and saber, suited to a long-range raid across the Caucasus.",
+    "display_name": "Kỵ binh Mông Cổ",
+    "years": [
+      1223,
+      1223
+    ],
+    "views": {
+      "side": "generated_ae73748925b2fee6.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_ae73748925b2fee6-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_b0fb90556a0fc564": {
+    "id": "generated_b0fb90556a0fc564",
+    "description": "Kievan Rus princely cavalryman, 1223: mounted warrior in mail or scale armor and a conical helmet, carrying a spear, shield, and sword.",
+    "display_name": "Kỵ binh Kievan",
+    "years": [
+      1223,
+      1223
+    ],
+    "views": {
+      "side": "generated_b0fb90556a0fc564.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_b0fb90556a0fc564-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_666f2a9422895688": {
+    "id": "generated_666f2a9422895688",
+    "description": "Novgorodian infantryman, 1242: northern Rus warrior in a wool tunic, mail shirt, and conical helmet, carrying a spear, axe, and round shield on the frozen lake front.",
+    "display_name": "Bộ binh Novgorod",
+    "years": [
+      1242,
+      1242
+    ],
+    "views": {
+      "side": "generated_666f2a9422895688.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_666f2a9422895688-variant-march.png",
+          "melee": "generated_666f2a9422895688-variant-melee.png",
+          "run": "generated_666f2a9422895688-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_666f2a9422895688-melee.png",
+      "march": "generated_666f2a9422895688.png",
+      "run": "generated_666f2a9422895688-run.png"
+    }
+  },
+  "generated_bf33236fc7f89ed0": {
+    "id": "generated_bf33236fc7f89ed0",
+    "description": "Teutonic knight, 1242: mounted German crusader in mail armor and a great helm, bearing a lance, sword, and shield marked with a cross.",
+    "display_name": "Hiệp sĩ Teuton",
+    "years": [
+      1242,
+      1242
+    ],
+    "views": {
+      "side": "generated_bf33236fc7f89ed0.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_71291f1a771afc34": {
+    "id": "generated_71291f1a771afc34",
+    "description": "Grand Duchy of Lithuania cavalryman, 1362: mounted warrior in a conical helmet and mail or lamellar armor, carrying a spear, shield, and sword.",
+    "display_name": "Kỵ binh Litva",
+    "years": [
+      1362,
+      1362
+    ],
+    "views": {
+      "side": "generated_71291f1a771afc34.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_b71728e85875a13e": {
+    "id": "generated_b71728e85875a13e",
+    "description": "Tatar cavalryman, 1362: steppe rider in a lamellar coat and fur-trimmed cap, armed with a composite bow, quiver, and saber.",
+    "display_name": "Kỵ binh Tatar",
+    "years": [
+      1362,
+      1362
+    ],
+    "views": {
+      "side": "generated_b71728e85875a13e.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_88a166a15cfa64bf": {
+    "id": "generated_88a166a15cfa64bf",
+    "description": "Muscovite cavalryman, 1380: mounted Rus warrior in mail and a conical helmet, equipped with a spear, sword, and shield, serving the army of Grand Prince Dmitri Donskoy.",
+    "display_name": "Kỵ binh Moskva",
+    "years": [
+      1380,
+      1380
+    ],
+    "views": {
+      "side": "generated_88a166a15cfa64bf.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_2504cb61c0008eab": {
+    "id": "generated_2504cb61c0008eab",
+    "description": "Tatar cavalryman, 1380: steppe rider in a lamellar coat and fur-trimmed cap, carrying a composite bow, quiver, and saber.",
+    "display_name": "Kỵ binh Tatar",
+    "years": [
+      1380,
+      1380
+    ],
+    "views": {
+      "side": "generated_2504cb61c0008eab.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_00606d5eac1e0c9b": {
+    "id": "generated_00606d5eac1e0c9b",
+    "description": "Byzantine infantry defender, 1453: late Byzantine soldier in a padded coat or mail with a simple helmet, carrying a spear, shield, and sword, defending Constantinople's walls.",
+    "display_name": "Bộ binh Byzantine",
+    "years": [
+      1453,
+      1453
+    ],
+    "views": {
+      "side": "generated_00606d5eac1e0c9b.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_a51d9ae1c3443536": {
+    "id": "generated_a51d9ae1c3443536",
+    "description": "Muscovite cavalryman, 1480: mounted warrior in a mail shirt and conical helmet, carrying a spear, shield, and sword, serving Ivan III's forces at the Ugra River.",
+    "display_name": "Kỵ binh Moskva",
+    "years": [
+      1480,
+      1480
+    ],
+    "views": {
+      "side": "generated_a51d9ae1c3443536.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_a73584b8f3058985": {
+    "id": "generated_a73584b8f3058985",
+    "description": "Tatar cavalryman, 1480: steppe rider in a lamellar coat and fur-trimmed cap, armed with a composite bow, quiver, and saber.",
+    "display_name": "Kỵ binh Tatar",
+    "years": [
+      1480,
+      1480
+    ],
+    "views": {
+      "side": "generated_a73584b8f3058985.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_kalka_mongol_cavalry_1223": {
+    "id": "generated_kalka_mongol_cavalry_1223",
+    "description": "Mongol mounted archer, early 13th century, lamellar armor, bow and horse.",
+    "display_name": "Kỵ binh Mông Cổ",
+    "years": [
+      1223,
+      1223
+    ],
+    "views": {
+      "side": "generated_kalka_mongol_cavalry_1223.png"
+    },
+    "review": "AI-generated reconstruction; clothing, equipment, tactics and identity require historical review.",
+    "poses": {
+      "march": "generated_kalka_mongol_cavalry_1223.png",
+      "fire": "generated_kalka_mongol_cavalry_1223-fire.png",
+      "run": "generated_kalka_mongol_cavalry_1223-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_kalka_mongol_cavalry_1223-variant-march.png",
+          "fire": "generated_kalka_mongol_cavalry_1223-variant-fire.png",
+          "run": "generated_kalka_mongol_cavalry_1223-variant-run.png"
+        }
+      }
+    ]
+  },
+  "generated_kalka_rus_cavalry_1223": {
+    "id": "generated_kalka_rus_cavalry_1223",
+    "description": "Rus mounted warrior, early 13th century, mail armor, spear, shield and horse.",
+    "display_name": "Kỵ binh Rus",
+    "years": [
+      1223,
+      1223
+    ],
+    "views": {
+      "side": "generated_kalka_rus_cavalry_1223.png"
+    },
+    "review": "AI-generated reconstruction; clothing, equipment, tactics and identity require historical review.",
+    "poses": {
+      "march": "generated_kalka_rus_cavalry_1223.png",
+      "melee": "generated_kalka_rus_cavalry_1223-melee.png",
+      "run": "generated_kalka_rus_cavalry_1223-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_kalka_rus_cavalry_1223-variant-march.png",
+          "melee": "generated_kalka_rus_cavalry_1223-variant-melee.png",
+          "run": "generated_kalka_rus_cavalry_1223-variant-run.png"
+        }
+      }
+    ]
+  },
+  "generated_novgorod_1242": {
+    "id": "generated_novgorod_1242",
+    "years": [
+      1242,
+      1242
+    ],
+    "description": "1242 Novgorod infantry, conical headgear, mail, spear, coat #92201c",
+    "display_name": "Novgorod",
+    "views": {
+      "side": "generated_novgorod_1242.png"
+    },
+    "review": "unverified AI illustration",
+    "kit139": {
+      "match": [
+        "peipus",
+        "hồ băng"
+      ],
+      "side": "left",
+      "color": "92201c"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_novgorod_1242-variant-march.png",
+          "melee": "generated_novgorod_1242-variant-melee.png",
+          "run": "generated_novgorod_1242-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_novgorod_1242-melee.png",
+      "march": "generated_novgorod_1242.png",
+      "run": "generated_novgorod_1242-run.png"
+    }
+  },
+  "generated_teutonic_1242": {
+    "id": "generated_teutonic_1242",
+    "years": [
+      1242,
+      1242
+    ],
+    "description": "1242 Teutonic infantry, greathelm headgear, cross, sword, coat #f6f3de",
+    "display_name": "Teutonic",
+    "views": {
+      "side": "generated_teutonic_1242.png"
+    },
+    "review": "unverified AI illustration",
+    "kit139": {
+      "match": [
+        "peipus",
+        "hồ băng"
+      ],
+      "side": "right",
+      "color": "f6f3de"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_teutonic_1242-variant-march.png",
+          "melee": "generated_teutonic_1242-variant-melee.png",
+          "run": "generated_teutonic_1242-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_teutonic_1242-melee.png",
+      "march": "generated_teutonic_1242.png",
+      "run": "generated_teutonic_1242-run.png"
+    }
+  },
+  "generated_lithuanian_1362": {
+    "id": "generated_lithuanian_1362",
+    "years": [
+      1362,
+      1362
+    ],
+    "description": "1362 Lithuanian infantry, conical headgear, mail, spear, coat #286749",
+    "display_name": "Lithuanian",
+    "views": {
+      "side": "generated_lithuanian_1362.png"
+    },
+    "review": "unverified AI illustration",
+    "kit139": {
+      "match": [
+        "blue waters"
+      ],
+      "side": "left",
+      "color": "286749"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_lithuanian_1362-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_golden_horde_1362": {
+    "id": "generated_golden_horde_1362",
+    "years": [
+      1362,
+      1362
+    ],
+    "description": "1362 Golden Horde infantry, conical headgear, lamellar, bow, coat #ba742c",
+    "display_name": "Golden Horde",
+    "views": {
+      "side": "generated_golden_horde_1362.png"
+    },
+    "review": "unverified AI illustration",
+    "kit139": {
+      "match": [
+        "blue waters"
+      ],
+      "side": "right",
+      "color": "ba742c"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_golden_horde_1362-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_muscovite_1380": {
+    "id": "generated_muscovite_1380",
+    "years": [
+      1380,
+      1380
+    ],
+    "description": "1380 Muscovite infantry, conical headgear, mail, spear, coat #a21b21",
+    "display_name": "Muscovite",
+    "views": {
+      "side": "generated_muscovite_1380.png"
+    },
+    "review": "unverified AI illustration",
+    "kit139": {
+      "match": [
+        "kulikovo"
+      ],
+      "side": "left",
+      "color": "a21b21"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_muscovite_1380-variant-march.png",
+          "melee": "generated_muscovite_1380-variant-melee.png",
+          "run": "generated_muscovite_1380-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_muscovite_1380-melee.png",
+      "march": "generated_muscovite_1380.png",
+      "run": "generated_muscovite_1380-run.png"
+    }
+  },
+  "generated_golden_horde_1380": {
+    "id": "generated_golden_horde_1380",
+    "years": [
+      1380,
+      1380
+    ],
+    "description": "1380 Golden Horde infantry, conical headgear, lamellar, bow, coat #995021",
+    "display_name": "Golden Horde",
+    "views": {
+      "side": "generated_golden_horde_1380.png"
+    },
+    "review": "unverified AI illustration",
+    "kit139": {
+      "match": [
+        "kulikovo"
+      ],
+      "side": "right",
+      "color": "995021"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_golden_horde_1380-variant-march.png",
+          "fire": "generated_golden_horde_1380-variant-fire.png",
+          "run": "generated_golden_horde_1380-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_golden_horde_1380-fire.png",
+      "march": "generated_golden_horde_1380.png",
+      "run": "generated_golden_horde_1380-run.png"
+    }
+  },
+  "generated_muscovite_1480": {
+    "id": "generated_muscovite_1480",
+    "years": [
+      1480,
+      1480
+    ],
+    "description": "1480 Muscovite infantry, conical headgear, kaftan, bow, coat #9c1921",
+    "display_name": "Muscovite",
+    "views": {
+      "side": "generated_muscovite_1480.png"
+    },
+    "review": "unverified AI illustration",
+    "kit139": {
+      "match": [
+        "ugra"
+      ],
+      "side": "left",
+      "color": "9c1921"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_muscovite_1480-variant-march.png",
+          "fire": "generated_muscovite_1480-variant-fire.png",
+          "run": "generated_muscovite_1480-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_muscovite_1480-fire.png",
+      "march": "generated_muscovite_1480.png",
+      "run": "generated_muscovite_1480-run.png"
+    }
+  },
+  "generated_great_horde_1480": {
+    "id": "generated_great_horde_1480",
+    "years": [
+      1480,
+      1480
+    ],
+    "description": "1480 Great Horde infantry, fur headgear, quilted, bow, coat #d19b57",
+    "display_name": "Great Horde",
+    "views": {
+      "side": "generated_great_horde_1480.png"
+    },
+    "review": "unverified AI illustration",
+    "kit139": {
+      "match": [
+        "ugra"
+      ],
+      "side": "right",
+      "color": "d19b57"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_great_horde_1480-variant-march.png",
+          "run": "generated_great_horde_1480-variant-run.png",
+          "fire": "generated_great_horde_1480-variant-fire.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_great_horde_1480-run.png",
+      "fire": "generated_great_horde_1480-fire.png",
+      "march": "generated_great_horde_1480.png"
+    }
+  },
+  "generated_russian_streltsy_1558": {
+    "id": "generated_russian_streltsy_1558",
+    "years": [
+      1558,
+      1558
+    ],
+    "description": "1558 Russian Streltsy infantry, cap headgear, kaftan, matchlock, coat #a32221",
+    "display_name": "Russian Streltsy",
+    "views": {
+      "side": "generated_russian_streltsy_1558.png"
+    },
+    "review": "unverified AI illustration",
+    "kit139": {
+      "match": [
+        "livonia"
+      ],
+      "side": "left",
+      "color": "a32221"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_russian_streltsy_1558-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_livonian_1558": {
+    "id": "generated_livonian_1558",
+    "years": [
+      1558,
+      1558
+    ],
+    "description": "1558 Livonian infantry, plain brimmed morion, doublet, pike, coat #6e2229",
+    "display_name": "Livonian",
+    "views": {
+      "side": "generated_livonian_1558.png"
+    },
+    "review": "unverified AI illustration",
+    "kit139": {
+      "match": [
+        "livonia"
+      ],
+      "side": "right",
+      "color": "6e2229"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_livonian_1558-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_russian_streltsy_1572": {
+    "id": "generated_russian_streltsy_1572",
+    "years": [
+      1572,
+      1572
+    ],
+    "description": "1572 Russian Streltsy infantry, cap headgear, kaftan, matchlock, coat #c33a18",
+    "display_name": "Russian Streltsy",
+    "views": {
+      "side": "generated_russian_streltsy_1572.png"
+    },
+    "review": "unverified AI illustration",
+    "kit139": {
+      "match": [
+        "molodi"
+      ],
+      "side": "left",
+      "color": "c33a18"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_russian_streltsy_1572-variant-march.png",
+          "fire": "generated_russian_streltsy_1572-variant-fire.png",
+          "run": "generated_russian_streltsy_1572-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_russian_streltsy_1572-fire.png",
+      "march": "generated_russian_streltsy_1572.png",
+      "run": "generated_russian_streltsy_1572-run.png"
+    }
+  },
+  "generated_crimean_tatar_1572": {
+    "id": "generated_crimean_tatar_1572",
+    "years": [
+      1572,
+      1572
+    ],
+    "description": "1572 Crimean Tatar infantry, fur headgear, quilted, bow, coat #c6853e",
+    "display_name": "Crimean Tatar",
+    "views": {
+      "side": "generated_crimean_tatar_1572.png"
+    },
+    "review": "unverified AI illustration",
+    "kit139": {
+      "match": [
+        "molodi"
+      ],
+      "side": "right",
+      "color": "c6853e"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_crimean_tatar_1572-variant-march.png",
+          "fire": "generated_crimean_tatar_1572-variant-fire.png",
+          "run": "generated_crimean_tatar_1572-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_crimean_tatar_1572-fire.png",
+      "march": "generated_crimean_tatar_1572.png",
+      "run": "generated_crimean_tatar_1572-run.png"
+    }
+  },
+  "generated_cossack_1582": {
+    "id": "generated_cossack_1582",
+    "years": [
+      1582,
+      1582
+    ],
+    "description": "1582 Cossack infantry, fur headgear, kaftan, matchlock, coat #205985",
+    "display_name": "Cossack",
+    "views": {
+      "side": "generated_cossack_1582.png"
+    },
+    "review": "unverified AI illustration",
+    "kit139": {
+      "match": [
+        "siberia",
+        "yermak"
+      ],
+      "side": "left",
+      "color": "205985"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_cossack_1582-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_siberian_tatar_1582": {
+    "id": "generated_siberian_tatar_1582",
+    "years": [
+      1582,
+      1582
+    ],
+    "description": "1582 Siberian Tatar infantry, fur headgear, quilted, bow, coat #9c5025",
+    "display_name": "Siberian Tatar",
+    "views": {
+      "side": "generated_siberian_tatar_1582.png"
+    },
+    "review": "unverified AI illustration",
+    "kit139": {
+      "match": [
+        "siberia",
+        "yermak"
+      ],
+      "side": "right",
+      "color": "9c5025"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_siberian_tatar_1582-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_kazan_1552": {
+    "id": "generated_kazan_1552",
+    "years": [
+      1552,
+      1552
+    ],
+    "description": "1552 Kazan infantry, conical headgear, kaftan, bow, coat #136664",
+    "display_name": "Kazan",
+    "views": {
+      "side": "generated_kazan_1552.png"
+    },
+    "review": "unverified AI illustration",
+    "kit139": {
+      "match": [],
+      "side": "left",
+      "color": "136664"
+    }
+  },
+  "generated_ottoman_1453": {
+    "id": "generated_ottoman_1453",
+    "years": [
+      1453,
+      1453
+    ],
+    "description": "1453 Ottoman infantry, turban headgear, kaftan, sword, coat #b02e18",
+    "display_name": "Ottoman",
+    "views": {
+      "side": "generated_ottoman_1453.png"
+    },
+    "review": "unverified AI illustration",
+    "kit139": {
+      "match": [],
+      "side": "right",
+      "color": "b02e18"
+    }
+  },
+  "generated_4ee9241ec957df7a": {
+    "id": "generated_4ee9241ec957df7a",
+    "description": "Mongol Empire, 1240, Batu’s Mongol cavalry: a mounted warrior in a conical iron helmet, lamellar armor over a tunic, carrying a composite bow; horse tack appropriate to steppe cavalry.",
+    "display_name": "Kỵ binh Mông Cổ",
+    "years": [
+      1240,
+      1240
+    ],
+    "views": {
+      "side": "generated_4ee9241ec957df7a.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_4ee9241ec957df7a-variant-march.png",
+          "run": "generated_4ee9241ec957df7a-variant-run.png",
+          "fire": "generated_4ee9241ec957df7a-variant-fire.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_4ee9241ec957df7a-fire.png",
+      "march": "generated_4ee9241ec957df7a.png",
+      "run": "generated_4ee9241ec957df7a-run.png"
+    }
+  },
+  "generated_3bfec1d8cd2c5186": {
+    "id": "generated_3bfec1d8cd2c5186",
+    "description": "Golden Horde, 1382, Mongol-Tatar cavalry: a mounted warrior in a conical helmet and lamellar armor, armed with a composite bow; steppe saddle and tack.",
+    "display_name": "Kỵ binh Kim Trướng",
+    "years": [
+      1382,
+      1382
+    ],
+    "views": {
+      "side": "generated_3bfec1d8cd2c5186.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_3bfec1d8cd2c5186-variant-march.png",
+          "run": "generated_3bfec1d8cd2c5186-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_3bfec1d8cd2c5186-run.png"
+    }
+  },
+  "generated_82fa8d36c3abdcfa": {
+    "id": "generated_82fa8d36c3abdcfa",
+    "description": "Siberian Khanate, 1581, mounted Tatar warrior: fur-trimmed cap, layered robe, trousers and boots, with bow and quiver, riding with steppe saddle and tack.",
+    "display_name": "Kỵ binh Siberia",
+    "years": [
+      1581,
+      1581
+    ],
+    "views": {
+      "side": "generated_82fa8d36c3abdcfa.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_82fa8d36c3abdcfa-variant-march.png",
+          "fire": "generated_82fa8d36c3abdcfa-variant-fire.png",
+          "run": "generated_82fa8d36c3abdcfa-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_82fa8d36c3abdcfa-fire.png",
+      "march": "generated_82fa8d36c3abdcfa.png",
+      "run": "generated_82fa8d36c3abdcfa-run.png"
+    }
+  },
+  "generated_37e08e151c9c802e": {
+    "id": "generated_37e08e151c9c802e",
+    "description": "Polish-Lithuanian Commonwealth, 1612, garrison infantry in Moscow: period infantry wearing a dark coat and cap, carrying a matchlock musket and bandolier.",
+    "display_name": "Quân đồn trú Ba Lan",
+    "years": [
+      1612,
+      1612
+    ],
+    "views": {
+      "side": "generated_37e08e151c9c802e.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_37e08e151c9c802e-variant-march.png",
+          "fire": "generated_37e08e151c9c802e-variant-fire.png",
+          "run": "generated_37e08e151c9c802e-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_37e08e151c9c802e-fire.png",
+      "march": "generated_37e08e151c9c802e.png",
+      "run": "generated_37e08e151c9c802e-run.png"
+    }
+  },
+  "generated_99c604a7a13f1675": {
+    "id": "generated_99c604a7a13f1675",
+    "description": "Polish-Lithuanian Commonwealth, 1612, Kremlin garrison infantry: period infantry wearing a dark coat and cap, carrying a matchlock musket and bandolier.",
+    "display_name": "Quân đồn trú Ba Lan",
+    "years": [
+      1612,
+      1612
+    ],
+    "views": {
+      "side": "generated_99c604a7a13f1675.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_99c604a7a13f1675-variant-march.png",
+          "fire": "generated_99c604a7a13f1675-variant-fire.png",
+          "run": "generated_99c604a7a13f1675-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_99c604a7a13f1675-fire.png",
+      "march": "generated_99c604a7a13f1675.png",
+      "run": "generated_99c604a7a13f1675-run.png"
+    }
+  },
+  "generated_ef43c35f58035949": {
+    "id": "generated_ef43c35f58035949",
+    "description": "Russian Empire, 1799, Suvorov’s campaign infantry: dark green coat, black bicorne, light-colored trousers, leather crossbelts, and flintlock musket with bayonet.",
+    "display_name": "Bộ binh Nga",
+    "years": [
+      1799,
+      1799
+    ],
+    "views": {
+      "side": "generated_ef43c35f58035949.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_ef43c35f58035949-fire.png",
+      "march": "generated_ef43c35f58035949.png",
+      "melee": "generated_ef43c35f58035949-melee.png",
+      "run": "generated_ef43c35f58035949-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "fire": "generated_ef43c35f58035949-variant-fire.png",
+          "march": "generated_ef43c35f58035949-variant-march.png",
+          "melee": "generated_ef43c35f58035949-variant-melee.png"
+        }
+      }
+    ]
+  },
+  "generated_9205d8844fccbed4": {
+    "id": "generated_9205d8844fccbed4",
+    "description": "Russian Empire, 1807, Russian line infantry at Friedland: dark green coat with colored facings, shako, dark trousers, leather crossbelts, and flintlock musket with bayonet.",
+    "display_name": "Bộ binh Nga",
+    "years": [
+      1807,
+      1807
+    ],
+    "views": {
+      "side": "generated_9205d8844fccbed4.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_9205d8844fccbed4-variant-march.png",
+          "melee": "generated_9205d8844fccbed4-variant-melee.png",
+          "run": "generated_9205d8844fccbed4-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_9205d8844fccbed4-melee.png",
+      "march": "generated_9205d8844fccbed4.png",
+      "run": "generated_9205d8844fccbed4-run.png"
+    }
+  },
+  "generated_87cf83576f42c47c": {
+    "id": "generated_87cf83576f42c47c",
+    "description": "French Empire, 1807, French line infantry at Friedland: dark blue coat with white lapels and red facings, shako, white trousers, leather crossbelts, and Charleville-pattern flintlock musket with bayonet.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1807,
+      1807
+    ],
+    "views": {
+      "side": "generated_87cf83576f42c47c.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_87cf83576f42c47c-variant-march.png",
+          "fire": "generated_87cf83576f42c47c-variant-fire.png",
+          "melee": "generated_87cf83576f42c47c-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_87cf83576f42c47c-fire.png",
+      "march": "generated_87cf83576f42c47c.png",
+      "melee": "generated_87cf83576f42c47c-melee.png"
+    }
+  },
+  "generated_dc1551aed686e871": {
+    "id": "generated_dc1551aed686e871",
+    "description": "Russian Empire, 1812, retreating Russian line infantry: dark green coat with colored facings, shako, dark trousers, leather crossbelts, and flintlock musket with bayonet.",
+    "display_name": "Bộ binh Nga",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_dc1551aed686e871.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_dc1551aed686e871-variant-march.png",
+          "fire": "generated_dc1551aed686e871-variant-fire.png",
+          "melee": "generated_dc1551aed686e871-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_dc1551aed686e871-fire.png",
+      "march": "generated_dc1551aed686e871.png",
+      "melee": "generated_dc1551aed686e871-melee.png"
+    }
+  },
+  "generated_d6c96a2cd09cb89a": {
+    "id": "generated_d6c96a2cd09cb89a",
+    "description": "French Empire, 1812, French line infantry at Borodino: dark blue coat with white lapels and red facings, shako, white trousers, leather crossbelts, and Charleville-pattern flintlock musket with bayonet.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_d6c96a2cd09cb89a.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_d6c96a2cd09cb89a-variant-march.png",
+          "melee": "generated_d6c96a2cd09cb89a-variant-melee.png",
+          "run": "generated_d6c96a2cd09cb89a-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_d6c96a2cd09cb89a-fire.png",
+      "march": "generated_d6c96a2cd09cb89a.png",
+      "melee": "generated_d6c96a2cd09cb89a-melee.png",
+      "run": "generated_d6c96a2cd09cb89a-run.png"
+    }
+  },
+  "generated_27766b2fea7b1284": {
+    "id": "generated_27766b2fea7b1284",
+    "description": "Russian Empire, 1812, Russian line infantry at Borodino: dark green coat with colored facings, shako, dark trousers, leather crossbelts, and flintlock musket with bayonet.",
+    "display_name": "Bộ binh Nga",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_27766b2fea7b1284.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_27766b2fea7b1284-variant-march.png",
+          "run": "generated_27766b2fea7b1284-variant-run.png",
+          "fire": "generated_27766b2fea7b1284-variant-fire.png",
+          "melee": "generated_27766b2fea7b1284-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_27766b2fea7b1284-run.png",
+      "fire": "generated_27766b2fea7b1284-fire.png",
+      "march": "generated_27766b2fea7b1284.png",
+      "melee": "generated_27766b2fea7b1284-melee.png"
+    }
+  },
+  "generated_d608baed2e9d4d4a": {
+    "id": "generated_d608baed2e9d4d4a",
+    "description": "French Empire, 1812, French line infantry occupying Moscow: dark blue coat with white lapels and red facings, shako, white trousers, leather crossbelts, and Charleville-pattern flintlock musket with bayonet.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_d608baed2e9d4d4a.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_d608baed2e9d4d4a-variant-march.png",
+          "fire": "generated_d608baed2e9d4d4a-variant-fire.png",
+          "melee": "generated_d608baed2e9d4d4a-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_d608baed2e9d4d4a-fire.png",
+      "march": "generated_d608baed2e9d4d4a.png",
+      "melee": "generated_d608baed2e9d4d4a-melee.png",
+      "run": "generated_d608baed2e9d4d4a-run.png"
+    }
+  },
+  "generated_f5d1b9af28c5e988": {
+    "id": "generated_f5d1b9af28c5e988",
+    "description": "French Empire, 1812, retreating French infantry: dark blue coat with white lapels and red facings, shako, white trousers, leather crossbelts, and Charleville-pattern flintlock musket with bayonet.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_f5d1b9af28c5e988.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_f5d1b9af28c5e988-variant-march.png",
+          "fire": "generated_f5d1b9af28c5e988-variant-fire.png",
+          "melee": "generated_f5d1b9af28c5e988-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_f5d1b9af28c5e988-fire.png",
+      "march": "generated_f5d1b9af28c5e988.png",
+      "melee": "generated_f5d1b9af28c5e988-melee.png",
+      "run": "generated_f5d1b9af28c5e988-run.png"
+    }
+  },
+  "generated_f86cdc2f4a3bb1ef": {
+    "id": "generated_f86cdc2f4a3bb1ef",
+    "description": "Russian Empire, 1814, Russian line infantry entering Paris: dark green coat with colored facings, shako, dark trousers, leather crossbelts, and flintlock musket with bayonet.",
+    "display_name": "Bộ binh Nga",
+    "years": [
+      1814,
+      1814
+    ],
+    "views": {
+      "side": "generated_f86cdc2f4a3bb1ef.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_f86cdc2f4a3bb1ef-variant-march.png",
+          "fire": "generated_f86cdc2f4a3bb1ef-variant-fire.png",
+          "melee": "generated_f86cdc2f4a3bb1ef-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_f86cdc2f4a3bb1ef-fire.png",
+      "march": "generated_f86cdc2f4a3bb1ef.png",
+      "melee": "generated_f86cdc2f4a3bb1ef-melee.png"
+    }
+  },
+  "generated_e3505fcc0b58b881": {
+    "id": "generated_e3505fcc0b58b881",
+    "description": "Ancient Greek Spartan hoplite, 480 BCE: bronze Corinthian helmet, red cloak over a linen or bronze cuirass, greaves, and round aspis shield; armed with a dory spear and short xiphos. Exact uniform details are not specified by the narration.",
+    "display_name": "Hoplite Sparta",
+    "years": [
+      -480,
+      -480
+    ],
+    "views": {
+      "side": "generated_e3505fcc0b58b881.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_dfe9351215d0c886": {
+    "id": "generated_dfe9351215d0c886",
+    "description": "Seljuk Turkish cavalry, 1071, Manzikert: mounted Turkic horse archer in a conical helmet, layered tunic and mail armor, carrying a composite bow. The narration identifies the Seljuk Turks but does not specify uniform colors or finer equipment details.",
+    "display_name": "Kỵ binh Seljuk",
+    "years": [
+      1071,
+      1071
+    ],
+    "views": {
+      "side": "generated_dfe9351215d0c886.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_c5ef6203fe6b16cf": {
+    "id": "generated_c5ef6203fe6b16cf",
+    "description": "Greek mercenary infantry, Macedonian campaign in Asia Minor, 334 BCE: Greek hoplite-style helmet, cuirass, shield, and spear; precise clothing and equipment are not stated.",
+    "display_name": "Lính đánh thuê Hy Lạp",
+    "years": [
+      -334,
+      -334
+    ],
+    "views": {
+      "side": "generated_c5ef6203fe6b16cf.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_ccc7e8d86d95013c": {
+    "id": "generated_ccc7e8d86d95013c",
+    "description": "Crusader infantry, 1095, First Crusade: western European mail-clad foot soldier wearing a conical iron helmet and mail hauberk over a tunic, with shield and spear. Specific colors and facings are not established by the narration.",
+    "display_name": "Bộ binh Thập tự",
+    "years": [
+      1095,
+      1095
+    ],
+    "views": {
+      "side": "generated_ccc7e8d86d95013c.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_90f256ff9d5f05e1": {
+    "id": "generated_90f256ff9d5f05e1",
+    "description": "People in Peter the Hermit's crusading following, 1096, near Constantinople: the narration describes a crowd arriving after riots, not a specific military branch or equipment.",
+    "display_name": "Đoàn Thập tự của Peter",
+    "years": [
+      1096,
+      1096
+    ],
+    "views": {
+      "side": "generated_90f256ff9d5f05e1.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_1e314b3eeb3c0828": {
+    "id": "generated_1e314b3eeb3c0828",
+    "description": "Greek infantry prisoners, 334 BCE: hoplite-style helmet, cuirass, shield, and spear; no more specific unit or uniform is established.",
+    "display_name": "Tù binh Hy Lạp",
+    "years": [
+      -334,
+      -334
+    ],
+    "views": {
+      "side": "generated_1e314b3eeb3c0828.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_f900788d24c1eb87": {
+    "id": "generated_f900788d24c1eb87",
+    "description": "Crusader infantry, 1097, Nicaea: western European mail-clad foot soldier with conical iron helmet, mail hauberk, shield and spear. No particular colors or insignia are supported by the text.",
+    "display_name": "Bộ binh Thập tự",
+    "years": [
+      1097,
+      1097
+    ],
+    "views": {
+      "side": "generated_f900788d24c1eb87.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_6d9e79352ef2f48a": {
+    "id": "generated_6d9e79352ef2f48a",
+    "description": "Persian garrison infantry at Halicarnassus, 334 BCE: period Persian infantry with spear and shield; specific clothing, headgear, and equipment are not supplied.",
+    "display_name": "Quân đồn trú Ba Tư",
+    "years": [
+      -334,
+      -334
+    ],
+    "views": {
+      "side": "generated_6d9e79352ef2f48a.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_24f5260636bef595": {
+    "id": "generated_24f5260636bef595",
+    "description": "Crusader infantry, 1097, Dorylaeum: western European mail-clad foot soldier in a conical iron helmet, mail hauberk, shield and spear. The text does not specify color or insignia.",
+    "display_name": "Bộ binh Thập tự",
+    "years": [
+      1097,
+      1097
+    ],
+    "views": {
+      "side": "generated_24f5260636bef595.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_4336ffede1c433e2": {
+    "id": "generated_4336ffede1c433e2",
+    "description": "Persian royal army, 333 BCE: ancient Persian infantry with spear, bow, and shield; exact headgear, clothing, and unit are not specified.",
+    "display_name": "Quân Ba Tư",
+    "years": [
+      -333,
+      -333
+    ],
+    "views": {
+      "side": "generated_4336ffede1c433e2.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_0ff9370a083a6a05": {
+    "id": "generated_0ff9370a083a6a05",
+    "description": "Crusader cavalry, 1097, Dorylaeum: western European mounted knight in a conical iron helmet and mail hauberk, with shield and lance; horse in period tack. The narration confirms horses but does not state colors or armor details.",
+    "display_name": "Kỵ binh Thập tự",
+    "years": [
+      1097,
+      1097
+    ],
+    "views": {
+      "side": "generated_0ff9370a083a6a05.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_48b8598fe9cfaaa4": {
+    "id": "generated_48b8598fe9cfaaa4",
+    "description": "Crusader infantry, 1098, Antioch: western European mail-clad foot soldier with conical iron helmet, mail hauberk, shield and spear. No precise colors or insignia are supported.",
+    "display_name": "Bộ binh Thập tự",
+    "years": [
+      1098,
+      1098
+    ],
+    "views": {
+      "side": "generated_48b8598fe9cfaaa4.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_134074ee358dfc96": {
+    "id": "generated_134074ee358dfc96",
+    "description": "Ancient Macedonian infantryman, 338 BCE: linen or bronze cuirass, helmet, shield, and sarissa pike; specific headgear, coat colors, and equipment are not established by this narration.",
+    "display_name": "Bộ binh Macedonia",
+    "years": [
+      -338,
+      -338
+    ],
+    "views": {
+      "side": "generated_134074ee358dfc96.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_d2620212146abdc4": {
+    "id": "generated_d2620212146abdc4",
+    "description": "Ancient Greek infantryman, 338 BCE: helmet, cuirass, shield, and spear; faction-specific uniform and equipment details are not established by this narration.",
+    "display_name": "Bộ binh Hy Lạp",
+    "years": [
+      -338,
+      -338
+    ],
+    "views": {
+      "side": "generated_d2620212146abdc4.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_83f5f03b33026db7": {
+    "id": "generated_83f5f03b33026db7",
+    "description": "Macedonian infantry, 333 BCE: helmet, cuirass, shield, and sarissa pike; specific uniform details are not given.",
+    "display_name": "Bộ binh Macedonia",
+    "years": [
+      -333,
+      -333
+    ],
+    "views": {
+      "side": "generated_83f5f03b33026db7.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_25601046e9abc4cd": {
+    "id": "generated_25601046e9abc4cd",
+    "description": "Persian army of Darius III, 333 BCE: ancient Persian infantry equipped with spear, bow, and shield; exact uniform and equipment are not detailed.",
+    "display_name": "Quân Ba Tư của Darius",
+    "years": [
+      -333,
+      -333
+    ],
+    "views": {
+      "side": "generated_25601046e9abc4cd.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_9ad0dfa7d7062776": {
+    "id": "generated_9ad0dfa7d7062776",
+    "description": "Macedonian infantry, 333 BCE: helmet, cuirass, shield, and sarissa pike; precise clothing and equipment are not given.",
+    "display_name": "Bộ binh Macedonia",
+    "years": [
+      -333,
+      -333
+    ],
+    "views": {
+      "side": "generated_9ad0dfa7d7062776.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_131092090d6e5508": {
+    "id": "generated_131092090d6e5508",
+    "description": "Macedonian siege infantry at Gaza, 332 BCE: helmet, cuirass, shield, and spear or pike; the narration does not specify siege equipment or uniform details.",
+    "display_name": "Bộ binh vây thành Macedonia",
+    "years": [
+      -332,
+      -332
+    ],
+    "views": {
+      "side": "generated_131092090d6e5508.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_40c974c7faed9618": {
+    "id": "generated_40c974c7faed9618",
+    "description": "1071, Great Seljuk Turks: mounted horse archer. Felt or fur-trimmed cap, knee-length overlapping coat in muted earth tones, trousers, leather riding boots and a belt carrying a quiver and bow case. Little or no body armor. Primary weapon is a composite recurve bow, with a sword as sidearm; light saddle with stirrups.",
+    "display_name": "Kỵ cung Seljuk",
+    "years": [
+      1071,
+      1071
+    ],
+    "views": {
+      "side": "generated_40c974c7faed9618.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_40c974c7faed9618-fire.png",
+      "march": "generated_40c974c7faed9618.png",
+      "melee": "generated_40c974c7faed9618-melee.png",
+      "run": "generated_40c974c7faed9618-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_40c974c7faed9618-variant-march.png",
+          "run": "generated_40c974c7faed9618-variant-run.png",
+          "fire": "generated_40c974c7faed9618-variant-fire.png",
+          "melee": "generated_40c974c7faed9618-variant-melee.png"
+        }
+      }
+    ]
+  },
+  "generated_ad9918755a1ec1c0": {
+    "id": "generated_ad9918755a1ec1c0",
+    "description": "480 BC, Sparta: hoplite infantryman. Bronze Corinthian helmet, crimson sleeveless tunic and cloak, bronze or layered linen cuirass, bronze greaves, bare legs, bare feet or simple sandals. Large round bronze-faced aspis without insignia, long thrusting spear (dory), short sword.",
+    "display_name": "Bộ binh hoplite Sparta",
+    "years": [
+      -480,
+      -480
+    ],
+    "views": {
+      "side": "generated_ad9918755a1ec1c0.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "melee": "generated_ad9918755a1ec1c0-melee.png",
+      "march": "generated_ad9918755a1ec1c0.png",
+      "run": "generated_ad9918755a1ec1c0-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_ad9918755a1ec1c0-variant-march.png",
+          "melee": "generated_ad9918755a1ec1c0-variant-melee.png",
+          "run": "generated_ad9918755a1ec1c0-variant-run.png"
+        }
+      }
+    ]
+  },
+  "generated_daa84eca570c535d": {
+    "id": "generated_daa84eca570c535d",
+    "description": "June 1812, French Empire: mounted Imperial Guard Chasseur à Cheval escort. Black fur colpack; dark green hussar-style dolman; red fur-trimmed pelisse; no armor; reinforced riding trousers; black hussar boots; curved light-cavalry sabre and carbine; light-cavalry saddle with dark green shabraque.",
+    "display_name": "Kỵ binh Cận vệ Pháp",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_daa84eca570c535d.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_daa84eca570c535d-variant-march.png",
+          "melee": "generated_daa84eca570c535d-variant-melee.png",
+          "run": "generated_daa84eca570c535d-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_daa84eca570c535d-melee.png",
+      "march": "generated_daa84eca570c535d.png",
+      "run": "generated_daa84eca570c535d-run.png"
+    }
+  },
+  "generated_e54c3ee477c690a3": {
+    "id": "generated_e54c3ee477c690a3",
+    "description": "1095, Western European (Frankish) knight answering the call to Jerusalem: conical iron helmet with nasal over a mail coif, knee-length split mail hauberk over a muted wool tunic, close-fitting hose and leather shoes with spurs, sword belt, kite shield, lance and straight double-edged sword. No uniform crusader surcoat.",
+    "display_name": "Hiệp sĩ Frank",
+    "years": [
+      1095,
+      1095
+    ],
+    "views": {
+      "side": "generated_e54c3ee477c690a3.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "melee": "generated_e54c3ee477c690a3-melee.png",
+      "march": "generated_e54c3ee477c690a3.png",
+      "run": "generated_e54c3ee477c690a3-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "melee": "generated_e54c3ee477c690a3-variant-melee.png",
+          "run": "generated_e54c3ee477c690a3-variant-run.png",
+          "march": "generated_e54c3ee477c690a3-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_295ced40c500aae9": {
+    "id": "generated_295ced40c500aae9",
+    "description": "Summer 1812, Russian Empire, First Western Army line infantry on the march. Black kiver; dark green double-breasted coat with red collar and cuffs; white summer trousers; black boots or gaiters; white crossbelts, rolled grey greatcoat; no armor; smoothbore flintlock musket with socket bayonet.",
+    "display_name": "Bộ binh Nga",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_295ced40c500aae9.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_295ced40c500aae9-variant-march.png",
+          "fire": "generated_295ced40c500aae9-variant-fire.png",
+          "melee": "generated_295ced40c500aae9-variant-melee.png",
+          "run": "generated_295ced40c500aae9-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_295ced40c500aae9-fire.png",
+      "march": "generated_295ced40c500aae9.png",
+      "melee": "generated_295ced40c500aae9-melee.png",
+      "run": "generated_295ced40c500aae9-run.png"
+    }
+  },
+  "generated_67aa76dc5b6c6c5a": {
+    "id": "generated_67aa76dc5b6c6c5a",
+    "description": "338 BC, Macedon under Philip II: Companion heavy cavalryman. Bronze Boeotian helmet, reddish-brown short-sleeved tunic, short cloak, bronze or linen cuirass, bare legs, leather boots. Long cornel-wood cavalry lance (xyston) and curved sword. Saddlecloth, leather bridle, no stirrups.",
+    "display_name": "Kỵ binh Bạn hữu Macedonia",
+    "years": [
+      -338,
+      -338
+    ],
+    "views": {
+      "side": "generated_67aa76dc5b6c6c5a.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "melee": "generated_67aa76dc5b6c6c5a-melee.png",
+      "march": "generated_67aa76dc5b6c6c5a.png",
+      "run": "generated_67aa76dc5b6c6c5a-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_67aa76dc5b6c6c5a-variant-march.png",
+          "melee": "generated_67aa76dc5b6c6c5a-variant-melee.png",
+          "run": "generated_67aa76dc5b6c6c5a-variant-run.png"
+        }
+      }
+    ]
+  },
+  "generated_c70fe2110bcf5a57": {
+    "id": "generated_c70fe2110bcf5a57",
+    "description": "1096, People's Crusade led by Peter the Hermit: poorly equipped armed pilgrim on foot. Bare head or simple wool hood, coarse undyed or brown wool tunic, hose, plain leather shoes, rope or leather belt. No body armor. Primary weapon is a simple spear.",
+    "display_name": "Bộ binh đoàn Phêrô Ẩn Sĩ",
+    "years": [
+      1096,
+      1096
+    ],
+    "views": {
+      "side": "generated_c70fe2110bcf5a57.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "melee": "generated_c70fe2110bcf5a57-melee.png",
+      "march": "generated_c70fe2110bcf5a57.png",
+      "run": "generated_c70fe2110bcf5a57-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "melee": "generated_c70fe2110bcf5a57-variant-melee.png",
+          "run": "generated_c70fe2110bcf5a57-variant-run.png",
+          "march": "generated_c70fe2110bcf5a57-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_eea5ccbcf09eba85": {
+    "id": "generated_eea5ccbcf09eba85",
+    "description": "335 BC, Macedon, Danube and Illyrian campaign: phalanx infantryman. Bronze Phrygian-style helmet, off-white or dull red short tunic, light linen or leather corselet, bronze greaves, bare legs, sandals or low boots. Long pike (sarissa), small round shield, short sword on a shoulder strap.",
+    "display_name": "Bộ binh phalanx Macedonia",
+    "years": [
+      -335,
+      -335
+    ],
+    "views": {
+      "side": "generated_eea5ccbcf09eba85.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_eea5ccbcf09eba85-variant-march.png",
+          "melee": "generated_eea5ccbcf09eba85-variant-melee.png",
+          "run": "generated_eea5ccbcf09eba85-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_eea5ccbcf09eba85-melee.png",
+      "march": "generated_eea5ccbcf09eba85.png",
+      "run": "generated_eea5ccbcf09eba85-run.png"
+    }
+  },
+  "generated_fa4d3989aaa7f850": {
+    "id": "generated_fa4d3989aaa7f850",
+    "description": "July 1812, Kingdom of Saxony line infantry, VII Corps. Black shako; white coat with regimental facings; pale or grey campaign trousers; black gaiters and shoes; white belts; no armor; smoothbore flintlock musket with bayonet.",
+    "display_name": "Bộ binh Sachsen",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_fa4d3989aaa7f850.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_fa4d3989aaa7f850-variant-march.png",
+          "fire": "generated_fa4d3989aaa7f850-variant-fire.png",
+          "melee": "generated_fa4d3989aaa7f850-variant-melee.png",
+          "run": "generated_fa4d3989aaa7f850-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_fa4d3989aaa7f850-fire.png",
+      "march": "generated_fa4d3989aaa7f850.png",
+      "melee": "generated_fa4d3989aaa7f850-melee.png",
+      "run": "generated_fa4d3989aaa7f850-run.png"
+    }
+  },
+  "generated_171f2fddaa7d8701": {
+    "id": "generated_171f2fddaa7d8701",
+    "description": "1097, First Crusade infantry at Nicaea: simple conical iron helmet, padded or plain wool tunic in muted colors, some with a short mail shirt, hose, leather shoes, waist belt, wooden shield and spear.",
+    "display_name": "Bộ binh Thập tự quân",
+    "years": [
+      1097,
+      1097
+    ],
+    "views": {
+      "side": "generated_171f2fddaa7d8701.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "melee": "generated_171f2fddaa7d8701-melee.png",
+      "march": "generated_171f2fddaa7d8701.png",
+      "run": "generated_171f2fddaa7d8701-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_171f2fddaa7d8701-variant-march.png",
+          "run": "generated_171f2fddaa7d8701-variant-run.png",
+          "melee": "generated_171f2fddaa7d8701-variant-melee.png"
+        }
+      }
+    ]
+  },
+  "generated_2b28e324d47eaaef": {
+    "id": "generated_2b28e324d47eaaef",
+    "description": "July 1812, Russian Empire, Third Western Army line infantry. Black kiver; dark green double-breasted coat with red collar and cuffs; white summer trousers; black boots or gaiters; white crossbelts; no armor; flintlock musket with socket bayonet.",
+    "display_name": "Bộ binh Nga",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_2b28e324d47eaaef.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_2b28e324d47eaaef-variant-march.png",
+          "melee": "generated_2b28e324d47eaaef-variant-melee.png",
+          "run": "generated_2b28e324d47eaaef-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_2b28e324d47eaaef-fire.png",
+      "march": "generated_2b28e324d47eaaef.png",
+      "melee": "generated_2b28e324d47eaaef-melee.png",
+      "run": "generated_2b28e324d47eaaef-run.png"
+    }
+  },
+  "generated_d0bd35a518a72ace": {
+    "id": "generated_d0bd35a518a72ace",
+    "description": "334 BC, Macedon, Asia Minor: Companion heavy cavalryman riding with the king. Bronze Boeotian helmet, reddish-purple tunic, short cloak, bronze or linen cuirass, bare legs, leather boots. Xyston lance and curved sword. Saddlecloth, leather bridle, no stirrups.",
+    "display_name": "Kỵ binh Macedonia",
+    "years": [
+      -334,
+      -334
+    ],
+    "views": {
+      "side": "generated_d0bd35a518a72ace.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_d0bd35a518a72ace-variant-march.png",
+          "melee": "generated_d0bd35a518a72ace-variant-melee.png",
+          "run": "generated_d0bd35a518a72ace-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_d0bd35a518a72ace-melee.png",
+      "march": "generated_d0bd35a518a72ace.png",
+      "run": "generated_d0bd35a518a72ace-run.png"
+    }
+  },
+  "generated_55810564f1ccbc7b": {
+    "id": "generated_55810564f1ccbc7b",
+    "description": "1097, Seljuk Turks of Rum under Kilij Arslan I: mounted horse archer with felt or fur-trimmed cap, knee-length overlapping coat in muted colors, trousers, riding boots, belt with quiver and bow case, little armor, composite bow and sword, light saddle with stirrups.",
+    "display_name": "Kỵ cung Seljuk xứ Rum",
+    "years": [
+      1097,
+      1097
+    ],
+    "views": {
+      "side": "generated_55810564f1ccbc7b.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_55810564f1ccbc7b-fire.png",
+      "march": "generated_55810564f1ccbc7b.png",
+      "melee": "generated_55810564f1ccbc7b-melee.png",
+      "run": "generated_55810564f1ccbc7b-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "fire": "generated_55810564f1ccbc7b-variant-fire.png",
+          "march": "generated_55810564f1ccbc7b-variant-march.png",
+          "run": "generated_55810564f1ccbc7b-variant-run.png",
+          "melee": "generated_55810564f1ccbc7b-variant-melee.png"
+        }
+      }
+    ]
+  },
+  "generated_20cafe2784316269": {
+    "id": "generated_20cafe2784316269",
+    "description": "August 1812, Russian Empire line infantry under Barclay. Black kiver; dark green double-breasted coat with red collar and cuffs; white summer trousers; black boots or gaiters; white crossbelts, rolled grey greatcoat; no armor; flintlock musket with bayonet.",
+    "display_name": "Bộ binh Nga",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_20cafe2784316269.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_20cafe2784316269-variant-march.png",
+          "fire": "generated_20cafe2784316269-variant-fire.png",
+          "melee": "generated_20cafe2784316269-variant-melee.png",
+          "run": "generated_20cafe2784316269-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_20cafe2784316269-fire.png",
+      "march": "generated_20cafe2784316269.png",
+      "melee": "generated_20cafe2784316269-melee.png",
+      "run": "generated_20cafe2784316269-run.png"
+    }
+  },
+  "generated_24948f0061e00cb3": {
+    "id": "generated_24948f0061e00cb3",
+    "description": "August 1812, Russian Empire line infantry marching north of Smolensk. Dusty black kiver; dark green coat with red collar and cuffs; white summer trousers; black boots or gaiters; white crossbelts and knapsack; no armor; flintlock musket with bayonet.",
+    "display_name": "Bộ binh Nga hành quân",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_24948f0061e00cb3.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_24948f0061e00cb3-variant-march.png",
+          "fire": "generated_24948f0061e00cb3-variant-fire.png",
+          "melee": "generated_24948f0061e00cb3-variant-melee.png",
+          "run": "generated_24948f0061e00cb3-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_24948f0061e00cb3-fire.png",
+      "march": "generated_24948f0061e00cb3.png",
+      "melee": "generated_24948f0061e00cb3-melee.png",
+      "run": "generated_24948f0061e00cb3-run.png"
+    }
+  },
+  "generated_689a74cf9e36355c": {
+    "id": "generated_689a74cf9e36355c",
+    "description": "1097, Seljuk Turks of Rum: light horse archer withdrawing into hill country. Felt or fur-trimmed cap, muted knee-length coat, trousers, riding boots, quiver belt, little armor, composite bow and sword, stirruped saddle.",
+    "display_name": "Kỵ binh Kilij Arslan",
+    "years": [
+      1097,
+      1097
+    ],
+    "views": {
+      "side": "generated_689a74cf9e36355c.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_689a74cf9e36355c-fire.png",
+      "march": "generated_689a74cf9e36355c.png",
+      "melee": "generated_689a74cf9e36355c-melee.png",
+      "run": "generated_689a74cf9e36355c-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "fire": "generated_689a74cf9e36355c-variant-fire.png",
+          "march": "generated_689a74cf9e36355c-variant-march.png",
+          "run": "generated_689a74cf9e36355c-variant-run.png",
+          "melee": "generated_689a74cf9e36355c-variant-melee.png"
+        }
+      }
+    ]
+  },
+  "generated_904d0423877666c5": {
+    "id": "generated_904d0423877666c5",
+    "description": "334 BC, Macedon, Granicus: phalanx infantryman. Bronze Phrygian-style helmet, dull red or off-white short tunic, linen or leather corselet, bronze greaves, bare legs, sandals or low boots. Sarissa pike, small round shield, short sword.",
+    "display_name": "Bộ binh phalanx Macedonia",
+    "years": [
+      -334,
+      -334
+    ],
+    "views": {
+      "side": "generated_904d0423877666c5.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_904d0423877666c5-variant-march.png",
+          "melee": "generated_904d0423877666c5-variant-melee.png",
+          "run": "generated_904d0423877666c5-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_904d0423877666c5-melee.png",
+      "march": "generated_904d0423877666c5.png",
+      "run": "generated_904d0423877666c5-run.png"
+    }
+  },
+  "generated_4a9c7c754dcd3f27": {
+    "id": "generated_4a9c7c754dcd3f27",
+    "description": "1097, First Crusade mounted knight on the march across Anatolia: conical nasal helmet, mail coif and hauberk over a muted tunic, hose, leather shoes with spurs, sword belt, kite shield, lance and straight sword; high-fronted and high-backed saddle with stirrups.",
+    "display_name": "Đạo kỵ binh Thập tự quân",
+    "years": [
+      1097,
+      1097
+    ],
+    "views": {
+      "side": "generated_4a9c7c754dcd3f27.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "melee": "generated_4a9c7c754dcd3f27-melee.png",
+      "march": "generated_4a9c7c754dcd3f27.png",
+      "run": "generated_4a9c7c754dcd3f27-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_4a9c7c754dcd3f27-variant-march.png",
+          "run": "generated_4a9c7c754dcd3f27-variant-run.png",
+          "melee": "generated_4a9c7c754dcd3f27-variant-melee.png"
+        }
+      }
+    ]
+  },
+  "generated_f198769cf6531806": {
+    "id": "generated_f198769cf6531806",
+    "description": "August 1812, French Empire line Chasseurs à Cheval under Murat. Black shako; dark green coat with regimental facings; no armor; green riding breeches or reinforced overalls; black light-cavalry boots; white belts; curved sabre and carbine; light saddle with sheepskin cover.",
+    "display_name": "Kỵ binh nhẹ Pháp",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_f198769cf6531806.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_f198769cf6531806-variant-march.png",
+          "melee": "generated_f198769cf6531806-variant-melee.png",
+          "run": "generated_f198769cf6531806-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_f198769cf6531806-melee.png",
+      "march": "generated_f198769cf6531806.png",
+      "run": "generated_f198769cf6531806-run.png"
+    }
+  },
+  "generated_043c3415cf592c83": {
+    "id": "generated_043c3415cf592c83",
+    "description": "334 BC, Macedon, Asia Minor: phalanx infantryman. Bronze Phrygian-style helmet, dull red or off-white short tunic, linen or leather corselet, bronze greaves, sandals or low boots. Sarissa pike, small round shield, short sword.",
+    "display_name": "Bộ binh Macedonia",
+    "years": [
+      -334,
+      -334
+    ],
+    "views": {
+      "side": "generated_043c3415cf592c83.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_043c3415cf592c83-variant-march.png",
+          "melee": "generated_043c3415cf592c83-variant-melee.png",
+          "run": "generated_043c3415cf592c83-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_043c3415cf592c83-melee.png",
+      "march": "generated_043c3415cf592c83.png",
+      "run": "generated_043c3415cf592c83-run.png"
+    }
+  },
+  "generated_0403bb8384e412fd": {
+    "id": "generated_0403bb8384e412fd",
+    "description": "August 1812, Russian Empire infantry formed in a marching square near Krasny. Black kiver; dark green coat or grey greatcoat; white summer trousers; black boots or gaiters; crossbelts; no armor; flintlock musket with socket bayonet.",
+    "display_name": "Bộ binh Nga lập phương trận",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_0403bb8384e412fd.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_0403bb8384e412fd-variant-march.png",
+          "fire": "generated_0403bb8384e412fd-variant-fire.png",
+          "melee": "generated_0403bb8384e412fd-variant-melee.png",
+          "run": "generated_0403bb8384e412fd-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_0403bb8384e412fd-fire.png",
+      "march": "generated_0403bb8384e412fd.png",
+      "melee": "generated_0403bb8384e412fd-melee.png",
+      "run": "generated_0403bb8384e412fd-run.png"
+    }
+  },
+  "generated_9dcb87a2b35dbb26": {
+    "id": "generated_9dcb87a2b35dbb26",
+    "description": "1097, First Crusade relief cavalry at Dorylaeum: conical nasal helmet, mail hauberk and coif, muted wool underclothes, hose, spurred leather shoes, sword belt, kite shield, couched or hand-held lance and straight sword; sweating, foam-flecked horse with war saddle and stirrups.",
+    "display_name": "Kỵ sĩ của Godfrey và Raymond",
+    "years": [
+      1097,
+      1097
+    ],
+    "views": {
+      "side": "generated_9dcb87a2b35dbb26.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "melee": "generated_9dcb87a2b35dbb26-melee.png",
+      "march": "generated_9dcb87a2b35dbb26.png",
+      "run": "generated_9dcb87a2b35dbb26-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_9dcb87a2b35dbb26-variant-march.png",
+          "melee": "generated_9dcb87a2b35dbb26-variant-melee.png",
+          "run": "generated_9dcb87a2b35dbb26-variant-run.png"
+        }
+      }
+    ]
+  },
+  "generated_4ad6d89c94659d55": {
+    "id": "generated_4ad6d89c94659d55",
+    "description": "August 1812, French Empire line infantry assaulting Smolensk. Black shako; dark blue coat with white lapels and red collar and cuffs; off-white campaign trousers; black gaiters and shoes; white crossbelts; no armor; Charleville-pattern flintlock musket with bayonet.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_4ad6d89c94659d55.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_4ad6d89c94659d55-variant-march.png",
+          "fire": "generated_4ad6d89c94659d55-variant-fire.png",
+          "melee": "generated_4ad6d89c94659d55-variant-melee.png",
+          "run": "generated_4ad6d89c94659d55-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_4ad6d89c94659d55-fire.png",
+      "march": "generated_4ad6d89c94659d55.png",
+      "melee": "generated_4ad6d89c94659d55-melee.png",
+      "run": "generated_4ad6d89c94659d55-run.png"
+    }
+  },
+  "generated_aaa00e68747032a6": {
+    "id": "generated_aaa00e68747032a6",
+    "description": "1098, Turkish coalition army under Kerbogha of Mosul: mounted archer with pointed cap or conical helmet, long overlapping coat in muted colors, optional mail or lamellar cuirass, trousers, riding boots, quiver belt, composite bow and sword, stirruped saddle.",
+    "display_name": "Kỵ binh của Kerbogha",
+    "years": [
+      1098,
+      1098
+    ],
+    "views": {
+      "side": "generated_aaa00e68747032a6.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_aaa00e68747032a6-fire.png",
+      "march": "generated_aaa00e68747032a6.png",
+      "melee": "generated_aaa00e68747032a6-melee.png",
+      "run": "generated_aaa00e68747032a6-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "fire": "generated_aaa00e68747032a6-variant-fire.png",
+          "march": "generated_aaa00e68747032a6-variant-march.png",
+          "melee": "generated_aaa00e68747032a6-variant-melee.png",
+          "run": "generated_aaa00e68747032a6-variant-run.png"
+        }
+      }
+    ]
+  },
+  "generated_d2886dad7abfdf8e": {
+    "id": "generated_d2886dad7abfdf8e",
+    "description": "334 BC, Greek mercenary in Persian service: hoplite infantryman. Bronze pilos helmet, plain off-white or dull red tunic, linen cuirass, bare legs, sandals. Large round aspis without insignia, thrusting spear, short sword.",
+    "display_name": "Lính đánh thuê Hy Lạp phe Ba Tư",
+    "years": [
+      -334,
+      -334
+    ],
+    "views": {
+      "side": "generated_d2886dad7abfdf8e.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_d2886dad7abfdf8e-variant-march.png",
+          "melee": "generated_d2886dad7abfdf8e-variant-melee.png",
+          "run": "generated_d2886dad7abfdf8e-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_d2886dad7abfdf8e-melee.png",
+      "march": "generated_d2886dad7abfdf8e.png",
+      "run": "generated_d2886dad7abfdf8e-run.png"
+    }
+  },
+  "generated_4149f6963380e432": {
+    "id": "generated_4149f6963380e432",
+    "description": "September 1812, French Empire line infantry storming the Shevardino outwork. Black shako; dark blue coat with white lapels and red collar and cuffs; worn campaign trousers; black gaiters and shoes; white crossbelts; no armor; Charleville-pattern flintlock musket with bayonet.",
+    "display_name": "Bộ binh Pháp công đồn",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_4149f6963380e432.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_4149f6963380e432-variant-march.png",
+          "fire": "generated_4149f6963380e432-variant-fire.png",
+          "melee": "generated_4149f6963380e432-variant-melee.png",
+          "run": "generated_4149f6963380e432-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_4149f6963380e432-fire.png",
+      "march": "generated_4149f6963380e432.png",
+      "melee": "generated_4149f6963380e432-melee.png",
+      "run": "generated_4149f6963380e432-run.png"
+    }
+  },
+  "generated_731af87c59dac6d1": {
+    "id": "generated_731af87c59dac6d1",
+    "description": "1098, northern French crusader knight of Stephen of Blois leaving the Antioch front: conical nasal helmet, mail hauberk, travel-worn wool cloak and tunic in muted colors, hose, spurred leather shoes, sword belt, kite shield, lance and sword, riding horse with stirruped saddle.",
+    "display_name": "Đoàn kỵ sĩ Stephen xứ Blois",
+    "years": [
+      1098,
+      1098
+    ],
+    "views": {
+      "side": "generated_731af87c59dac6d1.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_731af87c59dac6d1-variant-march.png",
+          "run": "generated_731af87c59dac6d1-variant-run.png",
+          "melee": "generated_731af87c59dac6d1-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_731af87c59dac6d1-melee.png",
+      "march": "generated_731af87c59dac6d1.png",
+      "run": "generated_731af87c59dac6d1-run.png"
+    }
+  },
+  "generated_5fb2e3e3b00c6ef5": {
+    "id": "generated_5fb2e3e3b00c6ef5",
+    "description": "1098, First Crusade infantry on the night march at Antioch: conical iron helmet or cloth coif, worn muted wool tunic, some mail, hose, leather shoes, belt, spear and wooden shield.",
+    "display_name": "Bộ binh đánh úp Antioch",
+    "years": [
+      1098,
+      1098
+    ],
+    "views": {
+      "side": "generated_5fb2e3e3b00c6ef5.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "run": "generated_5fb2e3e3b00c6ef5-variant-run.png",
+          "march": "generated_5fb2e3e3b00c6ef5-variant-march.png",
+          "melee": "generated_5fb2e3e3b00c6ef5-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_5fb2e3e3b00c6ef5-melee.png",
+      "march": "generated_5fb2e3e3b00c6ef5.png",
+      "run": "generated_5fb2e3e3b00c6ef5-run.png"
+    }
+  },
+  "generated_2e55c02ed2c60ed2": {
+    "id": "generated_2e55c02ed2c60ed2",
+    "description": "September 1812, Kingdom of Saxony Garde du Corps heavy cavalry at the Great Redoubt. Black leather helmet with brass fittings and dark crest; pale yellow kollet with blue facings; no cuirass; light or grey riding breeches; tall black boots; straight heavy-cavalry sword; heavy horse with military saddle and shabraque.",
+    "display_name": "Kỵ binh nặng Sachsen",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_2e55c02ed2c60ed2.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_2e55c02ed2c60ed2-variant-march.png",
+          "melee": "generated_2e55c02ed2c60ed2-variant-melee.png",
+          "run": "generated_2e55c02ed2c60ed2-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_2e55c02ed2c60ed2-melee.png",
+      "march": "generated_2e55c02ed2c60ed2.png",
+      "run": "generated_2e55c02ed2c60ed2-run.png"
+    }
+  },
+  "generated_6edb31848ec715c0": {
+    "id": "generated_6edb31848ec715c0",
+    "description": "334 BC, Persian-held Halicarnassus under Memnon: Greek mercenary hoplite defending the city. Bronze pilos helmet, plain tunic, linen cuirass, bare legs, sandals. Large round aspis without insignia, thrusting spear, short sword.",
+    "display_name": "Lính thủ thành của Memnon",
+    "years": [
+      -334,
+      -334
+    ],
+    "views": {
+      "side": "generated_6edb31848ec715c0.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_6edb31848ec715c0-variant-march.png",
+          "melee": "generated_6edb31848ec715c0-variant-melee.png",
+          "run": "generated_6edb31848ec715c0-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_6edb31848ec715c0-melee.png",
+      "march": "generated_6edb31848ec715c0.png",
+      "run": "generated_6edb31848ec715c0-run.png"
+    }
+  },
+  "generated_36596d1a4dd6a95b": {
+    "id": "generated_36596d1a4dd6a95b",
+    "description": "September 1812, Russian Empire line infantry defending the Great Redoubt. Black kiver; dark green double-breasted coat with red collar and cuffs; white summer trousers; black boots or gaiters; white crossbelts; no armor; flintlock musket with socket bayonet.",
+    "display_name": "Quân Nga giữ đồn",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_36596d1a4dd6a95b.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_36596d1a4dd6a95b-variant-march.png",
+          "fire": "generated_36596d1a4dd6a95b-variant-fire.png",
+          "melee": "generated_36596d1a4dd6a95b-variant-melee.png",
+          "run": "generated_36596d1a4dd6a95b-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_36596d1a4dd6a95b-fire.png",
+      "march": "generated_36596d1a4dd6a95b.png",
+      "melee": "generated_36596d1a4dd6a95b-melee.png",
+      "run": "generated_36596d1a4dd6a95b-run.png"
+    }
+  },
+  "generated_49e2ae5951cf5ab1": {
+    "id": "generated_49e2ae5951cf5ab1",
+    "description": "1098, Kerbogha's Turkish coalition army arriving at Antioch: cavalryman with conical helmet or pointed cap, long muted coat, mail or lamellar on better-equipped men, trousers, riding boots, quiver belt, composite bow and sword, stirruped saddle.",
+    "display_name": "Quân Kerbogha",
+    "years": [
+      1098,
+      1098
+    ],
+    "views": {
+      "side": "generated_49e2ae5951cf5ab1.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_49e2ae5951cf5ab1-variant-march.png",
+          "fire": "generated_49e2ae5951cf5ab1-variant-fire.png",
+          "melee": "generated_49e2ae5951cf5ab1-variant-melee.png",
+          "run": "generated_49e2ae5951cf5ab1-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_49e2ae5951cf5ab1-fire.png",
+      "march": "generated_49e2ae5951cf5ab1.png",
+      "melee": "generated_49e2ae5951cf5ab1-melee.png",
+      "run": "generated_49e2ae5951cf5ab1-run.png"
+    }
+  },
+  "generated_f28e634163be8cb9": {
+    "id": "generated_f28e634163be8cb9",
+    "description": "333 BC, Achaemenid Persia: royal guard spearman. Soft cap or fabric headband, long-sleeved patterned robe or tunic in deep purple and saffron tones, trousers where visible, soft leather shoes. Long spear with rounded metal butt, short akinakes dagger on the belt.",
+    "display_name": "Cận vệ hoàng gia Ba Tư",
+    "years": [
+      -333,
+      -333
+    ],
+    "views": {
+      "side": "generated_f28e634163be8cb9.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_f28e634163be8cb9-variant-march.png",
+          "melee": "generated_f28e634163be8cb9-variant-melee.png",
+          "run": "generated_f28e634163be8cb9-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_f28e634163be8cb9-melee.png",
+      "march": "generated_f28e634163be8cb9.png",
+      "run": "generated_f28e634163be8cb9-run.png"
+    }
+  },
+  "generated_73f543dbbadcb3e0": {
+    "id": "generated_73f543dbbadcb3e0",
+    "description": "September 1812, Russian Empire line infantry withdrawing from Borodino. Black kiver; dark green coat or grey greatcoat; campaign-worn white trousers; black boots; crossbelts; no armor; flintlock musket with bayonet.",
+    "display_name": "Bộ binh Nga rút lui",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_73f543dbbadcb3e0.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_73f543dbbadcb3e0-variant-march.png",
+          "fire": "generated_73f543dbbadcb3e0-variant-fire.png",
+          "melee": "generated_73f543dbbadcb3e0-variant-melee.png",
+          "run": "generated_73f543dbbadcb3e0-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_73f543dbbadcb3e0-fire.png",
+      "march": "generated_73f543dbbadcb3e0.png",
+      "melee": "generated_73f543dbbadcb3e0-melee.png",
+      "run": "generated_73f543dbbadcb3e0-run.png"
+    }
+  },
+  "generated_dc4cae0d46de4368": {
+    "id": "generated_dc4cae0d46de4368",
+    "description": "1098, mounted crusader noble riding west through Anatolia: conical nasal helmet, mail hauberk, travel-stained muted cloak and tunic, hose, spurred leather shoes, sword belt and straight sword, stirruped saddle.",
+    "display_name": "Stephen xứ Blois trên đường về",
+    "years": [
+      1098,
+      1098
+    ],
+    "views": {
+      "side": "generated_dc4cae0d46de4368.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_dc4cae0d46de4368-variant-march.png",
+          "melee": "generated_dc4cae0d46de4368-variant-melee.png",
+          "run": "generated_dc4cae0d46de4368-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_dc4cae0d46de4368-melee.png",
+      "march": "generated_dc4cae0d46de4368.png",
+      "run": "generated_dc4cae0d46de4368-run.png"
+    }
+  },
+  "generated_b6bef5b5c691f922": {
+    "id": "generated_b6bef5b5c691f922",
+    "description": "333 BC, Macedon, Issus campaign: phalanx infantryman on the march. Bronze Phrygian-style helmet, dull red or off-white tunic, linen or leather corselet, greaves, sandals or low boots. Sarissa pike, small round shield slung for marching, short sword.",
+    "display_name": "Bộ binh Macedonia hành quân",
+    "years": [
+      -333,
+      -333
+    ],
+    "views": {
+      "side": "generated_b6bef5b5c691f922.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_b6bef5b5c691f922-variant-march.png",
+          "melee": "generated_b6bef5b5c691f922-variant-melee.png",
+          "run": "generated_b6bef5b5c691f922-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_b6bef5b5c691f922-melee.png",
+      "march": "generated_b6bef5b5c691f922.png",
+      "run": "generated_b6bef5b5c691f922-run.png"
+    }
+  },
+  "generated_4372e3442193cf99": {
+    "id": "generated_4372e3442193cf99",
+    "description": "September 1812, French Empire line infantry at Borodino. Black shako; dark blue coat with white lapels and red collar and cuffs; worn campaign trousers; black gaiters and shoes; white crossbelts; no armor; Charleville-pattern musket with bayonet.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_4372e3442193cf99.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_4372e3442193cf99-variant-march.png",
+          "fire": "generated_4372e3442193cf99-variant-fire.png",
+          "melee": "generated_4372e3442193cf99-variant-melee.png",
+          "run": "generated_4372e3442193cf99-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_4372e3442193cf99-fire.png",
+      "march": "generated_4372e3442193cf99.png",
+      "melee": "generated_4372e3442193cf99-melee.png",
+      "run": "generated_4372e3442193cf99-run.png"
+    }
+  },
+  "generated_2e60b4b71f22b253": {
+    "id": "generated_2e60b4b71f22b253",
+    "description": "1098, Byzantine army of Alexios I: armored cavalryman with rounded or conical iron helmet, lamellar cuirass over mail or padded garment, muted knee-length tunic, trousers, riding boots, sword belt, shield, lance and straight spathion sword; stirruped saddle.",
+    "display_name": "Kỵ binh Byzantine của Alexios",
+    "years": [
+      1098,
+      1098
+    ],
+    "views": {
+      "side": "generated_2e60b4b71f22b253.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "run": "generated_2e60b4b71f22b253-variant-run.png",
+          "march": "generated_2e60b4b71f22b253-variant-march.png",
+          "melee": "generated_2e60b4b71f22b253-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_2e60b4b71f22b253-melee.png",
+      "march": "generated_2e60b4b71f22b253.png",
+      "run": "generated_2e60b4b71f22b253-run.png"
+    }
+  },
+  "generated_c20c570dd30f8c11": {
+    "id": "generated_c20c570dd30f8c11",
+    "description": "September 1812, Russian Empire line infantry at Borodino. Black kiver; dark green double-breasted coat with red collar and cuffs; white summer trousers; black boots or gaiters; white crossbelts; no armor; flintlock musket with bayonet.",
+    "display_name": "Bộ binh Nga",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_c20c570dd30f8c11.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_c20c570dd30f8c11-variant-march.png",
+          "fire": "generated_c20c570dd30f8c11-variant-fire.png",
+          "melee": "generated_c20c570dd30f8c11-variant-melee.png",
+          "run": "generated_c20c570dd30f8c11-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_c20c570dd30f8c11-fire.png",
+      "march": "generated_c20c570dd30f8c11.png",
+      "melee": "generated_c20c570dd30f8c11-melee.png",
+      "run": "generated_c20c570dd30f8c11-run.png"
+    }
+  },
+  "generated_97bddbb79cb4eaab": {
+    "id": "generated_97bddbb79cb4eaab",
+    "description": "333 BC, Macedon, Issus campaign: light cavalry scout. Simple bronze helmet, short tunic, cloak for November weather, bare legs, leather boots. Cavalry spear and sword. Saddlecloth, leather bridle, no stirrups.",
+    "display_name": "Kỵ binh trinh sát Macedonia",
+    "years": [
+      -333,
+      -333
+    ],
+    "views": {
+      "side": "generated_97bddbb79cb4eaab.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_97bddbb79cb4eaab-variant-march.png",
+          "melee": "generated_97bddbb79cb4eaab-variant-melee.png",
+          "run": "generated_97bddbb79cb4eaab-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_97bddbb79cb4eaab-melee.png",
+      "march": "generated_97bddbb79cb4eaab.png",
+      "run": "generated_97bddbb79cb4eaab-run.png"
+    }
+  },
+  "generated_255e3f7440620864": {
+    "id": "generated_255e3f7440620864",
+    "description": "1098, First Crusade foot soldier holding Antioch: simple conical helmet, patched muted wool tunic, some mail, hose, worn leather shoes, belt, spear and wooden shield.",
+    "display_name": "Quân Thập tự ở Antioch",
+    "years": [
+      1098,
+      1098
+    ],
+    "views": {
+      "side": "generated_255e3f7440620864.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_255e3f7440620864-variant-march.png",
+          "melee": "generated_255e3f7440620864-variant-melee.png",
+          "run": "generated_255e3f7440620864-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_255e3f7440620864-melee.png",
+      "march": "generated_255e3f7440620864.png",
+      "run": "generated_255e3f7440620864-run.png"
+    }
+  },
+  "generated_b08b8173843c4f4a": {
+    "id": "generated_b08b8173843c4f4a",
+    "description": "September 1812, Russian Empire line infantry marching through Moscow. Black kiver; dark green coat with red collar and cuffs or grey greatcoat; campaign trousers; black boots; crossbelts and knapsack; no armor; shouldered flintlock musket.",
+    "display_name": "Bộ binh Nga qua Moskva",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_b08b8173843c4f4a.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_b08b8173843c4f4a-variant-march.png",
+          "fire": "generated_b08b8173843c4f4a-variant-fire.png",
+          "run": "generated_b08b8173843c4f4a-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_b08b8173843c4f4a-fire.png",
+      "march": "generated_b08b8173843c4f4a.png",
+      "run": "generated_b08b8173843c4f4a-run.png"
+    }
+  },
+  "generated_9f9a381d816c1cdd": {
+    "id": "generated_9f9a381d816c1cdd",
+    "description": "1098, First Crusade infantry sortie from Antioch: conical nasal helmet or mail coif, mail hauberk for better-equipped men and plain tunics for others, muted worn cloth, hose, leather shoes, belt, long shield and spear, with swords carried by some.",
+    "display_name": "Đội hình Thập tự quân xuất thành",
+    "years": [
+      1098,
+      1098
+    ],
+    "views": {
+      "side": "generated_9f9a381d816c1cdd.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_9f9a381d816c1cdd-variant-march.png",
+          "run": "generated_9f9a381d816c1cdd-variant-run.png",
+          "melee": "generated_9f9a381d816c1cdd-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_9f9a381d816c1cdd-melee.png",
+      "march": "generated_9f9a381d816c1cdd.png",
+      "run": "generated_9f9a381d816c1cdd-run.png"
+    }
+  },
+  "generated_dd81b45fa0058725": {
+    "id": "generated_dd81b45fa0058725",
+    "description": "333 BC, Achaemenid Persia, Issus: heavy cavalryman. Soft cloth hood or metal helmet, long-sleeved coloured tunic, scale or linen cuirass, trousers, soft leather shoes. Javelins or thrusting spear and curved sword. Fringed saddlecloth, no stirrups.",
+    "display_name": "Kỵ binh Ba Tư",
+    "years": [
+      -333,
+      -333
+    ],
+    "views": {
+      "side": "generated_dd81b45fa0058725.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_dd81b45fa0058725-variant-march.png",
+          "melee": "generated_dd81b45fa0058725-variant-melee.png",
+          "run": "generated_dd81b45fa0058725-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_dd81b45fa0058725-melee.png",
+      "march": "generated_dd81b45fa0058725.png",
+      "run": "generated_dd81b45fa0058725-run.png"
+    }
+  },
+  "generated_86674b4b09d9445c": {
+    "id": "generated_86674b4b09d9445c",
+    "description": "September–October 1812, Russian Empire Don Cossack light cavalry. Dark fur cap or cloth-topped shako; dark blue collarless or low-collared coat; no armor; loose dark blue trousers with red stripe; black boots; waist sash; long lance, sabre and pistol; small steppe horse with high cushioned saddle.",
+    "display_name": "Kỵ binh Cossack",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_86674b4b09d9445c.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_86674b4b09d9445c-variant-march.png",
+          "fire": "generated_86674b4b09d9445c-variant-fire.png",
+          "melee": "generated_86674b4b09d9445c-variant-melee.png",
+          "run": "generated_86674b4b09d9445c-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_86674b4b09d9445c-fire.png",
+      "march": "generated_86674b4b09d9445c.png",
+      "melee": "generated_86674b4b09d9445c-melee.png",
+      "run": "generated_86674b4b09d9445c-run.png"
+    }
+  },
+  "generated_a51fcbdafeddec39": {
+    "id": "generated_a51fcbdafeddec39",
+    "description": "333 BC, Macedon, Pinarus River: phalanx infantryman. Bronze Phrygian-style helmet, dull red or off-white tunic, linen or leather corselet, bronze greaves, sandals or low boots. Sarissa pike, small round shield, short sword.",
+    "display_name": "Bộ binh phalanx Macedonia",
+    "years": [
+      -333,
+      -333
+    ],
+    "views": {
+      "side": "generated_a51fcbdafeddec39.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_a51fcbdafeddec39-variant-march.png",
+          "melee": "generated_a51fcbdafeddec39-variant-melee.png",
+          "run": "generated_a51fcbdafeddec39-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_a51fcbdafeddec39-melee.png",
+      "march": "generated_a51fcbdafeddec39.png",
+      "run": "generated_a51fcbdafeddec39-run.png"
+    }
+  },
+  "generated_df3e6ef5b4d37d63": {
+    "id": "generated_df3e6ef5b4d37d63",
+    "description": "1098, mounted troops of the emirs in Kerbogha's coalition withdrawing from the field: conical helmet or pointed cap, long muted coat, limited mail or lamellar, trousers, riding boots, quiver belt, composite bow and sword, stirruped saddle.",
+    "display_name": "Kỵ binh các emir rút lui",
+    "years": [
+      1098,
+      1098
+    ],
+    "views": {
+      "side": "generated_df3e6ef5b4d37d63.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "fire": "generated_df3e6ef5b4d37d63-variant-fire.png",
+          "melee": "generated_df3e6ef5b4d37d63-variant-melee.png",
+          "run": "generated_df3e6ef5b4d37d63-variant-run.png",
+          "march": "generated_df3e6ef5b4d37d63-variant-march.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_df3e6ef5b4d37d63-fire.png",
+      "march": "generated_df3e6ef5b4d37d63.png",
+      "melee": "generated_df3e6ef5b4d37d63-melee.png",
+      "run": "generated_df3e6ef5b4d37d63-run.png"
+    }
+  },
+  "generated_14271484e492dad9": {
+    "id": "generated_14271484e492dad9",
+    "description": "October 1812, Russian Empire Cossack light cavalry raiding Murat's camp. Dark fur cap; dark blue coat; no armor; loose dark blue trousers; black boots; waist sash; lance and sabre; small steppe horse with high cushioned saddle.",
+    "display_name": "Kỵ binh Nga tập kích",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_14271484e492dad9.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_14271484e492dad9-variant-march.png",
+          "melee": "generated_14271484e492dad9-variant-melee.png",
+          "run": "generated_14271484e492dad9-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_14271484e492dad9-melee.png",
+      "march": "generated_14271484e492dad9.png",
+      "run": "generated_14271484e492dad9-run.png"
+    }
+  },
+  "generated_513a14a90aff1255": {
+    "id": "generated_513a14a90aff1255",
+    "description": "Late 1098, First Crusade infantry in Syria: simple iron helmet, weathered muted wool tunic, some mail, hose, leather shoes, belt, spear and wooden shield.",
+    "display_name": "Bộ binh Thập tự ở Maarat",
+    "years": [
+      1098,
+      1098
+    ],
+    "views": {
+      "side": "generated_513a14a90aff1255.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "melee": "generated_513a14a90aff1255-variant-melee.png",
+          "run": "generated_513a14a90aff1255-variant-run.png",
+          "march": "generated_513a14a90aff1255-variant-march.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_513a14a90aff1255-melee.png",
+      "march": "generated_513a14a90aff1255.png",
+      "run": "generated_513a14a90aff1255-run.png"
+    }
+  },
+  "generated_ab9c1abb97bbc526": {
+    "id": "generated_ab9c1abb97bbc526",
+    "description": "333 BC, Achaemenid Persia, Pinarus River: infantry spearman. Soft cloth cap or hood, long-sleeved coloured tunic, light fabric armour, trousers, soft leather shoes. Spear, shield, akinakes dagger.",
+    "display_name": "Bộ binh Ba Tư",
+    "years": [
+      -333,
+      -333
+    ],
+    "views": {
+      "side": "generated_ab9c1abb97bbc526.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_ab9c1abb97bbc526-variant-march.png",
+          "melee": "generated_ab9c1abb97bbc526-variant-melee.png",
+          "run": "generated_ab9c1abb97bbc526-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_ab9c1abb97bbc526-melee.png",
+      "march": "generated_ab9c1abb97bbc526.png",
+      "run": "generated_ab9c1abb97bbc526-run.png"
+    }
+  },
+  "generated_1c1f2a117631d313": {
+    "id": "generated_1c1f2a117631d313",
+    "description": "October 1812, French Empire line infantry of Ney's III Corps on review. Black shako; dark blue coat with white lapels and red collar and cuffs; campaign-worn trousers; black gaiters and shoes; white crossbelts; no armor; Charleville-pattern musket with bayonet.",
+    "display_name": "Quân đoàn của Ney",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_1c1f2a117631d313.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_1c1f2a117631d313-variant-march.png",
+          "fire": "generated_1c1f2a117631d313-variant-fire.png",
+          "melee": "generated_1c1f2a117631d313-variant-melee.png",
+          "run": "generated_1c1f2a117631d313-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_1c1f2a117631d313-fire.png",
+      "march": "generated_1c1f2a117631d313.png",
+      "melee": "generated_1c1f2a117631d313-melee.png",
+      "run": "generated_1c1f2a117631d313-run.png"
+    }
+  },
+  "generated_9d8b42e78d2a778c": {
+    "id": "generated_9d8b42e78d2a778c",
+    "description": "1099, First Crusade infantry marching south toward Jerusalem: conical helmet or cloth coif, sun-faded muted tunic, occasional mail, hose, worn leather shoes, belt with water skin, spear and shield.",
+    "display_name": "Đoàn quân Thập tự nam tiến",
+    "years": [
+      1099,
+      1099
+    ],
+    "views": {
+      "side": "generated_9d8b42e78d2a778c.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_9d8b42e78d2a778c-variant-march.png",
+          "run": "generated_9d8b42e78d2a778c-variant-run.png",
+          "melee": "generated_9d8b42e78d2a778c-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_9d8b42e78d2a778c-melee.png",
+      "march": "generated_9d8b42e78d2a778c.png",
+      "run": "generated_9d8b42e78d2a778c-run.png"
+    }
+  },
+  "generated_671fd00e4aeb1816": {
+    "id": "generated_671fd00e4aeb1816",
+    "description": "332 BC, Macedon, siege of Gaza: hypaspist assault infantryman. Bronze helmet, short reddish tunic, linen cuirass, bronze greaves, sandals or low boots. Round shield, thrusting spear, short sword.",
+    "display_name": "Bộ binh xung kích Macedonia",
+    "years": [
+      -332,
+      -332
+    ],
+    "views": {
+      "side": "generated_671fd00e4aeb1816.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_671fd00e4aeb1816-variant-march.png",
+          "melee": "generated_671fd00e4aeb1816-variant-melee.png",
+          "run": "generated_671fd00e4aeb1816-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_671fd00e4aeb1816-melee.png",
+      "march": "generated_671fd00e4aeb1816.png",
+      "run": "generated_671fd00e4aeb1816-run.png"
+    }
+  },
+  "generated_84bd3bcbce0a88ea": {
+    "id": "generated_84bd3bcbce0a88ea",
+    "description": "October 1812, French Empire line infantry leaving Moscow. Black shako; dark blue coat or grey-brown greatcoat; worn mixed campaign trousers; gaiters and shoes; crossbelts and loaded knapsack; no armor; Charleville-pattern musket.",
+    "display_name": "Bộ binh Pháp rời Moskva",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_84bd3bcbce0a88ea.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_84bd3bcbce0a88ea-variant-march.png",
+          "fire": "generated_84bd3bcbce0a88ea-variant-fire.png",
+          "run": "generated_84bd3bcbce0a88ea-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_84bd3bcbce0a88ea-fire.png",
+      "march": "generated_84bd3bcbce0a88ea.png",
+      "run": "generated_84bd3bcbce0a88ea-run.png"
+    }
+  },
+  "generated_2014f120a517b673": {
+    "id": "generated_2014f120a517b673",
+    "description": "1099, First Crusade assault infantry at Jerusalem: conical nasal helmet, mail hauberk or plain padded garment, muted dusty tunic, hose, leather shoes, sword belt, shield and straight sword, with one wooden scaling ladder.",
+    "display_name": "Bộ binh công thành bằng thang",
+    "years": [
+      1099,
+      1099
+    ],
+    "views": {
+      "side": "generated_2014f120a517b673.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_2014f120a517b673-variant-march.png",
+          "melee": "generated_2014f120a517b673-variant-melee.png",
+          "run": "generated_2014f120a517b673-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_2014f120a517b673-melee.png",
+      "march": "generated_2014f120a517b673.png",
+      "run": "generated_2014f120a517b673-run.png"
+    }
+  },
+  "generated_f260e14ce4d025fe": {
+    "id": "generated_f260e14ce4d025fe",
+    "description": "331 BC, Macedon, Gaugamela: Companion heavy cavalryman. Bronze Boeotian helmet, reddish-purple tunic, short cloak, bronze or linen cuirass, bare legs, leather boots. Xyston lance and curved sword. Saddlecloth, no stirrups.",
+    "display_name": "Kỵ binh Bạn hữu Macedonia",
+    "years": [
+      -331,
+      -331
+    ],
+    "views": {
+      "side": "generated_f260e14ce4d025fe.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_f260e14ce4d025fe-variant-march.png",
+          "melee": "generated_f260e14ce4d025fe-variant-melee.png",
+          "run": "generated_f260e14ce4d025fe-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_f260e14ce4d025fe-melee.png",
+      "march": "generated_f260e14ce4d025fe.png",
+      "run": "generated_f260e14ce4d025fe-run.png"
+    }
+  },
+  "generated_2646857582ca7901": {
+    "id": "generated_2646857582ca7901",
+    "description": "October 1812, French Empire line infantry on the southern route. Black shako; dark blue coat or grey-brown greatcoat; worn campaign trousers; gaiters and shoes; crossbelts and knapsack; no armor; Charleville-pattern musket with bayonet.",
+    "display_name": "Bộ binh Pháp hành quân",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_2646857582ca7901.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_2646857582ca7901-variant-march.png",
+          "fire": "generated_2646857582ca7901-variant-fire.png",
+          "melee": "generated_2646857582ca7901-variant-melee.png",
+          "run": "generated_2646857582ca7901-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_2646857582ca7901-fire.png",
+      "march": "generated_2646857582ca7901.png",
+      "melee": "generated_2646857582ca7901-melee.png",
+      "run": "generated_2646857582ca7901-run.png"
+    }
+  },
+  "generated_a59cd69bba823882": {
+    "id": "generated_a59cd69bba823882",
+    "description": "1099, First Crusade work party hauling siege materials: bare head or cloth coif, dusty undyed or brown wool tunic, hose, leather shoes, tool belt, no heavy armor, a knife as sidearm; carrying beams, rope, nails and hammers.",
+    "display_name": "Đội chở gỗ công thành",
+    "years": [
+      1099,
+      1099
+    ],
+    "views": {
+      "side": "generated_a59cd69bba823882.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_a59cd69bba823882-variant-march.png",
+          "run": "generated_a59cd69bba823882-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_a59cd69bba823882-run.png"
+    }
+  },
+  "generated_821488b638115e36": {
+    "id": "generated_821488b638115e36",
+    "description": "331 BC, Achaemenid Persia, Gaugamela: heavy cavalryman. Soft hood or metal helmet, long-sleeved coloured tunic, scale armour, trousers, soft leather shoes. Spear and curved sword. Fringed saddlecloth, no stirrups.",
+    "display_name": "Kỵ binh Ba Tư",
+    "years": [
+      -331,
+      -331
+    ],
+    "views": {
+      "side": "generated_821488b638115e36.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_821488b638115e36-variant-march.png",
+          "melee": "generated_821488b638115e36-variant-melee.png",
+          "run": "generated_821488b638115e36-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_821488b638115e36-melee.png",
+      "march": "generated_821488b638115e36.png",
+      "run": "generated_821488b638115e36-run.png"
+    }
+  },
+  "generated_ccf3b4edd6b39c62": {
+    "id": "generated_ccf3b4edd6b39c62",
+    "description": "October 1812, French Empire advance-guard line infantry at Maloyaroslavets. Black shako; dark blue coat or grey greatcoat; worn campaign trousers; black gaiters and shoes; crossbelts; no armor; Charleville-pattern musket with bayonet.",
+    "display_name": "Tiền quân Pháp",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_ccf3b4edd6b39c62.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_ccf3b4edd6b39c62-variant-march.png",
+          "fire": "generated_ccf3b4edd6b39c62-variant-fire.png",
+          "melee": "generated_ccf3b4edd6b39c62-variant-melee.png",
+          "run": "generated_ccf3b4edd6b39c62-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_ccf3b4edd6b39c62-fire.png",
+      "march": "generated_ccf3b4edd6b39c62.png",
+      "melee": "generated_ccf3b4edd6b39c62-melee.png",
+      "run": "generated_ccf3b4edd6b39c62-run.png"
+    }
+  },
+  "generated_71d27efcc691fa48": {
+    "id": "generated_71d27efcc691fa48",
+    "description": "1099, First Crusade mobile siege tower at Jerusalem: tall multi-level timber frame on wheels, protected by wickerwork and hides, internal ladders, upper fighting platform and a drop bridge, moved by manpower; shown being dismantled, shifted east and reassembled.",
+    "display_name": "Tháp công thành của Godfrey",
+    "years": [
+      1099,
+      1099
+    ],
+    "views": {
+      "side": "generated_71d27efcc691fa48.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_71d27efcc691fa48-variant-march.png",
+          "run": "generated_71d27efcc691fa48-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_71d27efcc691fa48-run.png"
+    }
+  },
+  "generated_abf3a1cd92ae0fe9": {
+    "id": "generated_abf3a1cd92ae0fe9",
+    "description": "331 BC, Achaemenid Persia, retreat into the Zagros: mounted soldier. Soft cloth hood, long-sleeved tunic, trousers, soft leather shoes, travel cloak. Spear and akinakes dagger. Saddlecloth, no stirrups.",
+    "display_name": "Kỵ binh Ba Tư rút lui",
+    "years": [
+      -331,
+      -331
+    ],
+    "views": {
+      "side": "generated_abf3a1cd92ae0fe9.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_abf3a1cd92ae0fe9-variant-march.png",
+          "melee": "generated_abf3a1cd92ae0fe9-variant-melee.png",
+          "run": "generated_abf3a1cd92ae0fe9-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_abf3a1cd92ae0fe9-melee.png",
+      "march": "generated_abf3a1cd92ae0fe9.png",
+      "run": "generated_abf3a1cd92ae0fe9-run.png"
+    }
+  },
+  "generated_24dac24604caf4ff": {
+    "id": "generated_24dac24604caf4ff",
+    "description": "Late October 1812, French Empire line infantry retreating. Battered black shako; grey-brown greatcoat over dark blue coat; patched trousers; worn shoes and gaiters; crossbelts and knapsack; no armor; Charleville-pattern musket.",
+    "display_name": "Bộ binh Pháp rút lui",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_24dac24604caf4ff.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_24dac24604caf4ff-variant-march.png",
+          "fire": "generated_24dac24604caf4ff-variant-fire.png",
+          "run": "generated_24dac24604caf4ff-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_24dac24604caf4ff-fire.png",
+      "march": "generated_24dac24604caf4ff.png",
+      "run": "generated_24dac24604caf4ff-run.png"
+    }
+  },
+  "generated_ade90b8c7c4055ae": {
+    "id": "generated_ade90b8c7c4055ae",
+    "description": "1099, First Crusade wheeled siege tower standing before the walls of Jerusalem at dawn: multi-storey timber frame, wicker and hide protection, upper platform for armed men and a drop bridge.",
+    "display_name": "Tháp công thành của Godfrey",
+    "years": [
+      1099,
+      1099
+    ],
+    "views": {
+      "side": "generated_ade90b8c7c4055ae.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_ade90b8c7c4055ae-variant-march.png",
+          "run": "generated_ade90b8c7c4055ae-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_ade90b8c7c4055ae-run.png"
+    }
+  },
+  "generated_484574e935b39e9c": {
+    "id": "generated_484574e935b39e9c",
+    "description": "331 BC, Macedonian triumphal entry into Babylon: light two-wheeled horse-drawn chariot with spoked wheels, carrying a driver and the Macedonian king in a tunic, cuirass and cloak with a sheathed sword. Ceremonial use, not a combat charge.",
+    "display_name": "Chiến xa nhập thành Babylon",
+    "years": [
+      -331,
+      -331
+    ],
+    "views": {
+      "side": "generated_484574e935b39e9c.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_484574e935b39e9c-variant-march.png",
+          "melee": "generated_484574e935b39e9c-variant-melee.png",
+          "run": "generated_484574e935b39e9c-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_484574e935b39e9c-melee.png",
+      "march": "generated_484574e935b39e9c.png",
+      "run": "generated_484574e935b39e9c-run.png"
+    }
+  },
+  "generated_6aa14f033c747b8c": {
+    "id": "generated_6aa14f033c747b8c",
+    "description": "October 1812, Russian Empire line infantry under Kutuzov withdrawing. Black kiver; grey greatcoat over dark green coat; dark or worn campaign trousers; black boots; crossbelts; no armor; flintlock musket with bayonet.",
+    "display_name": "Quân Nga của Kutuzov",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_6aa14f033c747b8c.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_6aa14f033c747b8c-variant-march.png",
+          "fire": "generated_6aa14f033c747b8c-variant-fire.png",
+          "melee": "generated_6aa14f033c747b8c-variant-melee.png",
+          "run": "generated_6aa14f033c747b8c-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_6aa14f033c747b8c-fire.png",
+      "march": "generated_6aa14f033c747b8c.png",
+      "melee": "generated_6aa14f033c747b8c-melee.png",
+      "run": "generated_6aa14f033c747b8c-run.png"
+    }
+  },
+  "generated_e63c32ddd7718c15": {
+    "id": "generated_e63c32ddd7718c15",
+    "description": "1099, Italo-Norman crusader knight Tancred in Jerusalem: conical nasal helmet, mail coif and hauberk, muted tunic, hose, leather shoes with spurs, sword belt, straight sword and kite shield; holding a plain banner with no asserted heraldry.",
+    "display_name": "Hiệp sĩ Tancred",
+    "years": [
+      1099,
+      1099
+    ],
+    "views": {
+      "side": "generated_e63c32ddd7718c15.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_e63c32ddd7718c15-variant-march.png",
+          "run": "generated_e63c32ddd7718c15-variant-run.png",
+          "melee": "generated_e63c32ddd7718c15-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_e63c32ddd7718c15-melee.png",
+      "march": "generated_e63c32ddd7718c15.png",
+      "run": "generated_e63c32ddd7718c15-run.png"
+    }
+  },
+  "generated_718fc805d665c5b0": {
+    "id": "generated_718fc805d665c5b0",
+    "description": "330 BC, Macedonian service: military messenger on a racing dromedary camel. Plain cloth head covering, light short tunic, travel cloak, sandals, no heavy armour. Sheathed short sword. Padded camel saddle and rope reins.",
+    "display_name": "Sứ giả cưỡi lạc đà",
+    "years": [
+      -330,
+      -330
+    ],
+    "views": {
+      "side": "generated_718fc805d665c5b0.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_718fc805d665c5b0-variant-march.png",
+          "melee": "generated_718fc805d665c5b0-variant-melee.png",
+          "run": "generated_718fc805d665c5b0-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_718fc805d665c5b0-melee.png",
+      "march": "generated_718fc805d665c5b0.png",
+      "run": "generated_718fc805d665c5b0-run.png"
+    }
+  },
+  "generated_82827878bedc7f02": {
+    "id": "generated_82827878bedc7f02",
+    "description": "1099, First Crusade soldier in Jerusalem after the fighting: bareheaded, clean plain undyed wool or linen tunic, hose, leather shoes, simple belt, no armor, sheathed knife.",
+    "display_name": "Thập tự quân thay áo sạch",
+    "years": [
+      1099,
+      1099
+    ],
+    "views": {
+      "side": "generated_82827878bedc7f02.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_82827878bedc7f02-variant-march.png",
+          "run": "generated_82827878bedc7f02-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_82827878bedc7f02-run.png"
+    }
+  },
+  "generated_cb610176fb8e966e": {
+    "id": "generated_cb610176fb8e966e",
+    "description": "Late October 1812, French Empire retreating infantry column. Battered black shako; grey-brown greatcoat over dark blue coat; patched trousers; worn shoes and gaiters; crossbelts and packs; no armor; Charleville-pattern musket.",
+    "display_name": "Đoàn quân Pháp",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_cb610176fb8e966e.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_cb610176fb8e966e-variant-march.png",
+          "fire": "generated_cb610176fb8e966e-variant-fire.png",
+          "run": "generated_cb610176fb8e966e-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_cb610176fb8e966e-fire.png",
+      "march": "generated_cb610176fb8e966e.png",
+      "run": "generated_cb610176fb8e966e-run.png"
+    }
+  },
+  "generated_7874988e93b100f9": {
+    "id": "generated_7874988e93b100f9",
+    "description": "November 1812, Duchy of Warsaw infantry of Poniatowski's V Corps. Black square-topped czapka; dark blue coat under grey greatcoat; worn campaign trousers; black boots or gaiters; white crossbelts; no armor; French-pattern flintlock musket with bayonet.",
+    "display_name": "Bộ binh Ba Lan",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_7874988e93b100f9.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_7874988e93b100f9-variant-march.png",
+          "fire": "generated_7874988e93b100f9-variant-fire.png",
+          "melee": "generated_7874988e93b100f9-variant-melee.png",
+          "run": "generated_7874988e93b100f9-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_7874988e93b100f9-fire.png",
+      "march": "generated_7874988e93b100f9.png",
+      "melee": "generated_7874988e93b100f9-melee.png",
+      "run": "generated_7874988e93b100f9-run.png"
+    }
+  },
+  "generated_da30ac2c42ae9bd0": {
+    "id": "generated_da30ac2c42ae9bd0",
+    "description": "330 BC, Macedonian service: military messengers riding racing dromedary camels at speed across desert. Plain cloth head coverings, light tunics, travel cloaks, sandals, no heavy armour. Sheathed short swords, padded camel saddles.",
+    "display_name": "Sứ giả cưỡi lạc đà",
+    "years": [
+      -330,
+      -330
+    ],
+    "views": {
+      "side": "generated_da30ac2c42ae9bd0.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_da30ac2c42ae9bd0-variant-march.png",
+          "melee": "generated_da30ac2c42ae9bd0-variant-melee.png",
+          "run": "generated_da30ac2c42ae9bd0-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_da30ac2c42ae9bd0-melee.png",
+      "march": "generated_da30ac2c42ae9bd0.png",
+      "run": "generated_da30ac2c42ae9bd0-run.png"
+    }
+  },
+  "generated_4210ecef14eb5c53": {
+    "id": "generated_4210ecef14eb5c53",
+    "description": "1099, First Crusade soldier-pilgrim at Jericho and the Jordan: bareheaded, plain muted wool tunic, hose, leather shoes, belt with sheathed sword, no armor, carrying a palm branch.",
+    "display_name": "Thập tự quân hành hương",
+    "years": [
+      1099,
+      1099
+    ],
+    "views": {
+      "side": "generated_4210ecef14eb5c53.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_4210ecef14eb5c53-variant-march.png",
+          "melee": "generated_4210ecef14eb5c53-variant-melee.png",
+          "run": "generated_4210ecef14eb5c53-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_4210ecef14eb5c53-melee.png",
+      "march": "generated_4210ecef14eb5c53.png",
+      "run": "generated_4210ecef14eb5c53-run.png"
+    }
+  },
+  "generated_b7602770dc94c185": {
+    "id": "generated_b7602770dc94c185",
+    "description": "Baldwin of Boulogne coming from Edessa (historically crowned in 1100): mounted Frankish noble with conical nasal helmet, mail hauberk, muted cloak and tunic, hose, spurred leather shoes, sword belt, straight sword and kite shield, stirruped saddle. No heraldry.",
+    "display_name": "Baldwin xứ Edessa",
+    "years": [
+      1099,
+      1099
+    ],
+    "views": {
+      "side": "generated_b7602770dc94c185.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_b7602770dc94c185-variant-march.png",
+          "run": "generated_b7602770dc94c185-variant-run.png",
+          "melee": "generated_b7602770dc94c185-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_b7602770dc94c185-melee.png",
+      "march": "generated_b7602770dc94c185.png",
+      "run": "generated_b7602770dc94c185-run.png"
+    }
+  },
+  "generated_3be81e5de2bb27cc": {
+    "id": "generated_3be81e5de2bb27cc",
+    "description": "November 1812, Russian Empire line infantry at Vyazma. Black kiver; grey greatcoat over dark green coat; dark or grey campaign trousers; black boots; crossbelts; no armor; flintlock musket with socket bayonet.",
+    "display_name": "Bộ binh Nga",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_3be81e5de2bb27cc.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_3be81e5de2bb27cc-variant-march.png",
+          "fire": "generated_3be81e5de2bb27cc-variant-fire.png",
+          "melee": "generated_3be81e5de2bb27cc-variant-melee.png",
+          "run": "generated_3be81e5de2bb27cc-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_3be81e5de2bb27cc-fire.png",
+      "march": "generated_3be81e5de2bb27cc.png",
+      "melee": "generated_3be81e5de2bb27cc-melee.png",
+      "run": "generated_3be81e5de2bb27cc-run.png"
+    }
+  },
+  "generated_b3d7603aad8a0bf0": {
+    "id": "generated_b3d7603aad8a0bf0",
+    "description": "334–330 BC, Macedon: veteran senior cavalry commander on horseback. Bronze helmet, short tunic, cloak, bronze cuirass, bare legs, leather boots. Cavalry spear and sword. Saddlecloth, leather bridle, no stirrups.",
+    "display_name": "Lão tướng kỵ binh Macedonia",
+    "years": [
+      -330,
+      -330
+    ],
+    "views": {
+      "side": "generated_b3d7603aad8a0bf0.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_b3d7603aad8a0bf0-variant-march.png",
+          "melee": "generated_b3d7603aad8a0bf0-variant-melee.png",
+          "run": "generated_b3d7603aad8a0bf0-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_b3d7603aad8a0bf0-melee.png",
+      "march": "generated_b3d7603aad8a0bf0.png",
+      "run": "generated_b3d7603aad8a0bf0-run.png"
+    }
+  },
+  "generated_ddd52e9474a4119e": {
+    "id": "generated_ddd52e9474a4119e",
+    "description": "Early 1100s, Italo-Norman knight of Bohemond: conical nasal helmet, mail coif and hauberk, muted tunic, hose, spurred leather shoes, sword belt, kite shield, lance and straight sword, stirruped war saddle.",
+    "display_name": "Hiệp sĩ Norman của Bohemond",
+    "years": [
+      1103,
+      1103
+    ],
+    "views": {
+      "side": "generated_ddd52e9474a4119e.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_ddd52e9474a4119e-variant-march.png",
+          "run": "generated_ddd52e9474a4119e-variant-run.png",
+          "melee": "generated_ddd52e9474a4119e-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_ddd52e9474a4119e-melee.png",
+      "march": "generated_ddd52e9474a4119e.png",
+      "run": "generated_ddd52e9474a4119e-run.png"
+    }
+  },
+  "generated_deb2c6a280a7663e": {
+    "id": "generated_deb2c6a280a7663e",
+    "description": "1815 Ligny campaign, Prussian cavalry trooper. Covered shako, dark blue Litewka coat, grey overalls, black boots, leather belts, no armor. Curved cavalry sabre; mounted with plain saddlecloth and bridle.",
+    "display_name": "Kỵ binh Phổ",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_deb2c6a280a7663e.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_deb2c6a280a7663e-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_45cdc02d541cd7f1": {
+    "id": "generated_45cdc02d541cd7f1",
+    "description": "November 1812, French Empire infantry in disorder on the Smolensk road. Battered shako or cloth forage cap; grey-brown greatcoat and improvised wraps; patched trousers; worn shoes or wrapped boots; no armor; Charleville-pattern musket.",
+    "display_name": "Tàn quân Pháp",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_45cdc02d541cd7f1.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_45cdc02d541cd7f1-fire.png",
+      "march": "generated_45cdc02d541cd7f1.png",
+      "run": "generated_45cdc02d541cd7f1-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "fire": "generated_45cdc02d541cd7f1-variant-fire.png",
+          "march": "generated_45cdc02d541cd7f1-variant-march.png",
+          "run": "generated_45cdc02d541cd7f1-variant-run.png"
+        }
+      }
+    ]
+  },
+  "generated_7e38bf2208d30d98": {
+    "id": "generated_7e38bf2208d30d98",
+    "description": "330 BC, Macedonian army at Ecbatana: infantryman. Bronze Phrygian-style helmet, dull red or off-white tunic, linen or leather corselet, greaves, sandals or low boots. Spear, small round shield, short sword.",
+    "display_name": "Bộ binh Macedonia ở Ecbatana",
+    "years": [
+      -330,
+      -330
+    ],
+    "views": {
+      "side": "generated_7e38bf2208d30d98.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_7e38bf2208d30d98-variant-march.png",
+          "melee": "generated_7e38bf2208d30d98-variant-melee.png",
+          "run": "generated_7e38bf2208d30d98-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_7e38bf2208d30d98-melee.png",
+      "march": "generated_7e38bf2208d30d98.png",
+      "run": "generated_7e38bf2208d30d98-run.png"
+    }
+  },
+  "generated_6e3c40a2091d5112": {
+    "id": "generated_6e3c40a2091d5112",
+    "description": "November 1812, Kingdom of Italy infantry of Eugène's IV Corps. Black shako; grey-brown greatcoat concealing the regimental coat; worn campaign trousers; gaiters and shoes; crossbelts and knapsack; no armor; French-pattern flintlock musket with bayonet.",
+    "display_name": "Bộ binh Ý",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_6e3c40a2091d5112.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_6e3c40a2091d5112-variant-march.png",
+          "fire": "generated_6e3c40a2091d5112-variant-fire.png",
+          "melee": "generated_6e3c40a2091d5112-variant-melee.png",
+          "run": "generated_6e3c40a2091d5112-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_6e3c40a2091d5112-fire.png",
+      "march": "generated_6e3c40a2091d5112.png",
+      "melee": "generated_6e3c40a2091d5112-melee.png",
+      "run": "generated_6e3c40a2091d5112-run.png"
+    }
+  },
+  "generated_92b133eda8ba78b2": {
+    "id": "generated_92b133eda8ba78b2",
+    "description": "1815 Ligny, French cuirassier. Steel helmet with brass comb and black horsehair mane, dark blue coat, steel breastplate and backplate, tall black boots. Straight heavy cavalry sword; military saddle with square saddlecloth.",
+    "display_name": "Thiết kỵ Pháp",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_92b133eda8ba78b2.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_92b133eda8ba78b2-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_8d2ad11b955b221f": {
+    "id": "generated_8d2ad11b955b221f",
+    "description": "1144, Turkish army of Zengi, governor of Mosul: armored cavalryman with conical helmet, mail or lamellar under or over a long muted coat, trousers, riding boots, sword belt and quiver, composite bow, sword and shield, stirruped saddle.",
+    "display_name": "Kỵ binh Zengi",
+    "years": [
+      1144,
+      1144
+    ],
+    "views": {
+      "side": "generated_8d2ad11b955b221f.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "fire": "generated_8d2ad11b955b221f-variant-fire.png",
+          "melee": "generated_8d2ad11b955b221f-variant-melee.png",
+          "run": "generated_8d2ad11b955b221f-variant-run.png",
+          "march": "generated_8d2ad11b955b221f-variant-march.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_8d2ad11b955b221f-fire.png",
+      "march": "generated_8d2ad11b955b221f.png",
+      "melee": "generated_8d2ad11b955b221f-melee.png",
+      "run": "generated_8d2ad11b955b221f-run.png"
+    }
+  },
+  "generated_27fb9d53340cebfd": {
+    "id": "generated_27fb9d53340cebfd",
+    "description": "327 BC, Indian mercenary at Massaga: infantry archer. Cloth turban or tied hair, light cotton upper garment, wrapped lower cloth, sandals or bare feet, little body armour. Long bamboo bow, arrows in a quiver, sword on the belt.",
+    "display_name": "Lính đánh thuê Ấn Độ",
+    "years": [
+      -327,
+      -327
+    ],
+    "views": {
+      "side": "generated_27fb9d53340cebfd.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_27fb9d53340cebfd-variant-march.png",
+          "fire": "generated_27fb9d53340cebfd-variant-fire.png",
+          "melee": "generated_27fb9d53340cebfd-variant-melee.png",
+          "run": "generated_27fb9d53340cebfd-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_27fb9d53340cebfd-fire.png",
+      "march": "generated_27fb9d53340cebfd.png",
+      "melee": "generated_27fb9d53340cebfd-melee.png",
+      "run": "generated_27fb9d53340cebfd-run.png"
+    }
+  },
+  "generated_3a9cebb0dc10bcf6": {
+    "id": "generated_3a9cebb0dc10bcf6",
+    "description": "November 1812, French Empire infantry leaving Smolensk in column. Battered black shako; grey-brown greatcoat over dark blue coat; patched trousers; worn shoes or boots; crossbelts and packs; no armor; Charleville-pattern musket.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_3a9cebb0dc10bcf6.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_3a9cebb0dc10bcf6-variant-march.png",
+          "fire": "generated_3a9cebb0dc10bcf6-variant-fire.png",
+          "run": "generated_3a9cebb0dc10bcf6-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_3a9cebb0dc10bcf6-fire.png",
+      "march": "generated_3a9cebb0dc10bcf6.png",
+      "run": "generated_3a9cebb0dc10bcf6-run.png"
+    }
+  },
+  "generated_50606c56621eaa53": {
+    "id": "generated_50606c56621eaa53",
+    "description": "1815 Hougoumont, French light infantry officer (Legros). Shako, dark blue coat, dark blue trousers, black gaiters or boots, officer's belt, no armor. Primary weapon: axe.",
+    "display_name": "Sĩ quan khinh binh Pháp",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_50606c56621eaa53.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_50606c56621eaa53-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_7875bc313ffefb08": {
+    "id": "generated_7875bc313ffefb08",
+    "description": "1187, Ayyubid army of Saladin: cavalryman with iron helmet or turban-wrapped cap, mail or lamellar beneath or over a long coat in muted colors, trousers, leather riding boots, sword belt, round shield, lance and sword, stirruped saddle.",
+    "display_name": "Kỵ binh Saladin",
+    "years": [
+      1187,
+      1187
+    ],
+    "views": {
+      "side": "generated_7875bc313ffefb08.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_7875bc313ffefb08-variant-march.png",
+          "run": "generated_7875bc313ffefb08-variant-run.png",
+          "melee": "generated_7875bc313ffefb08-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_7875bc313ffefb08-melee.png",
+      "march": "generated_7875bc313ffefb08.png",
+      "run": "generated_7875bc313ffefb08-run.png"
+    }
+  },
+  "generated_5098ffe3b955e739": {
+    "id": "generated_5098ffe3b955e739",
+    "description": "327 BC, Macedon, Indian campaign: hypaspist infantryman. Bronze helmet, short reddish tunic, linen cuirass, greaves, sandals or low boots. Round shield, thrusting spear, short sword.",
+    "display_name": "Bộ binh cận vệ Macedonia",
+    "years": [
+      -327,
+      -327
+    ],
+    "views": {
+      "side": "generated_5098ffe3b955e739.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_5098ffe3b955e739-variant-march.png",
+          "melee": "generated_5098ffe3b955e739-variant-melee.png",
+          "run": "generated_5098ffe3b955e739-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_5098ffe3b955e739-melee.png",
+      "march": "generated_5098ffe3b955e739.png",
+      "run": "generated_5098ffe3b955e739-run.png"
+    }
+  },
+  "generated_944486b5484b1a7e": {
+    "id": "generated_944486b5484b1a7e",
+    "description": "1815 Waterloo, Netherlands (Dutch-Belgian) infantryman. Shako, dark blue coat, campaign trousers, gaiters and shoes, crossbelts, no armor. Smoothbore musket with bayonet.",
+    "display_name": "Bộ binh Hà Lan – Bỉ",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_944486b5484b1a7e.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_944486b5484b1a7e-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_e2d1184e9f340b98": {
+    "id": "generated_e2d1184e9f340b98",
+    "description": "November 1812, French Empire Old Guard foot grenadiers. Tall black bearskin; long dark blue greatcoat, red epaulettes where visible; dark or grey winter trousers; black boots or gaiters; white belts; no armor; Guard flintlock musket with bayonet and short sabre.",
+    "display_name": "Cận vệ Già",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_e2d1184e9f340b98.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_e2d1184e9f340b98-variant-march.png",
+          "fire": "generated_e2d1184e9f340b98-variant-fire.png",
+          "melee": "generated_e2d1184e9f340b98-variant-melee.png",
+          "run": "generated_e2d1184e9f340b98-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_e2d1184e9f340b98-fire.png",
+      "march": "generated_e2d1184e9f340b98.png",
+      "melee": "generated_e2d1184e9f340b98-melee.png",
+      "run": "generated_e2d1184e9f340b98-run.png"
+    }
+  },
+  "generated_8967ed4e3a337595": {
+    "id": "generated_8967ed4e3a337595",
+    "description": "326 BC, Macedon, Jhelum crossing: Companion heavy cavalryman. Bronze Boeotian helmet, reddish tunic, short cloak, linen or bronze cuirass, bare legs, leather boots. Xyston lance and curved sword. Saddlecloth, no stirrups.",
+    "display_name": "Kỵ binh Macedonia",
+    "years": [
+      -326,
+      -326
+    ],
+    "views": {
+      "side": "generated_8967ed4e3a337595.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_8967ed4e3a337595-variant-march.png",
+          "melee": "generated_8967ed4e3a337595-variant-melee.png",
+          "run": "generated_8967ed4e3a337595-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_8967ed4e3a337595-melee.png",
+      "march": "generated_8967ed4e3a337595.png",
+      "run": "generated_8967ed4e3a337595-run.png"
+    }
+  },
+  "generated_e7cdb80a529cf609": {
+    "id": "generated_e7cdb80a529cf609",
+    "description": "November 1812, French Empire infantry of Ney's III Corps rear guard. Battered black shako; grey-brown greatcoat over dark blue coat; patched trousers; worn boots or shoes; crossbelts; no armor; Charleville-pattern musket with bayonet.",
+    "display_name": "Hậu quân của Ney",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_e7cdb80a529cf609.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_e7cdb80a529cf609-variant-march.png",
+          "fire": "generated_e7cdb80a529cf609-variant-fire.png",
+          "melee": "generated_e7cdb80a529cf609-variant-melee.png",
+          "run": "generated_e7cdb80a529cf609-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_e7cdb80a529cf609-fire.png",
+      "march": "generated_e7cdb80a529cf609.png",
+      "melee": "generated_e7cdb80a529cf609-melee.png",
+      "run": "generated_e7cdb80a529cf609-run.png"
+    }
+  },
+  "generated_3fe74a1ed0af8bac": {
+    "id": "generated_3fe74a1ed0af8bac",
+    "description": "1815 Waterloo, French line lancer. Brass crested helmet, dark green coat with regimental facings, campaign overalls, boots, white belts, no armor. Lance and light cavalry sabre; military saddle with saddlecloth.",
+    "display_name": "Kỵ binh thương Pháp",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_3fe74a1ed0af8bac.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_3fe74a1ed0af8bac-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_38771af2b402def9": {
+    "id": "generated_38771af2b402def9",
+    "description": "326 BC, army of Porus: heavy war chariot, wooden body with two spoked wheels, drawn by four horses, carrying drivers, archers and shield bearers. Crew in cloth turbans, cotton garments and light protection, armed with long bows and javelins.",
+    "display_name": "Chiến xa của Porus",
+    "years": [
+      -326,
+      -326
+    ],
+    "views": {
+      "side": "generated_38771af2b402def9.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_38771af2b402def9-variant-march.png",
+          "fire": "generated_38771af2b402def9-variant-fire.png",
+          "run": "generated_38771af2b402def9-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_38771af2b402def9-fire.png",
+      "march": "generated_38771af2b402def9.png",
+      "run": "generated_38771af2b402def9-run.png"
+    }
+  },
+  "generated_9d907fc7b4331919": {
+    "id": "generated_9d907fc7b4331919",
+    "description": "1815 Waterloo, French Marshal Ney, mounted commander. Bicorne hat, dark blue marshal's coat with gold embroidery, light breeches, tall riding boots, sash, no armor. Sword; officer's horse furniture.",
+    "display_name": "Thống chế Ney",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_9d907fc7b4331919.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_9d907fc7b4331919-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_5cdbe03d0331ca66": {
+    "id": "generated_5cdbe03d0331ca66",
+    "description": "November 1812, French Empire infantry with Ney moving through forest. Battered shako or forage cap; grey-brown greatcoat with improvised wraps; patched trousers; worn or wrapped footwear; no armor; Charleville-pattern musket.",
+    "display_name": "Quân của Ney",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_5cdbe03d0331ca66.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_5cdbe03d0331ca66-variant-march.png",
+          "fire": "generated_5cdbe03d0331ca66-variant-fire.png",
+          "run": "generated_5cdbe03d0331ca66-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_5cdbe03d0331ca66-fire.png",
+      "march": "generated_5cdbe03d0331ca66.png",
+      "run": "generated_5cdbe03d0331ca66-run.png"
+    }
+  },
+  "generated_5610d04bfa1ff2bf": {
+    "id": "generated_5610d04bfa1ff2bf",
+    "description": "326 BC, Macedonian river fleet in India: wooden oared river galley with a fabric awning on deck sheltering the wounded king on a couch, rowers in plain short tunics, a few armed guards with spears.",
+    "display_name": "Thuyền chèo Macedonia",
+    "years": [
+      -326,
+      -326
+    ],
+    "views": {
+      "side": "generated_5610d04bfa1ff2bf.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_5610d04bfa1ff2bf-variant-march.png",
+          "melee": "generated_5610d04bfa1ff2bf-variant-melee.png",
+          "run": "generated_5610d04bfa1ff2bf-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_5610d04bfa1ff2bf-melee.png",
+      "march": "generated_5610d04bfa1ff2bf.png",
+      "run": "generated_5610d04bfa1ff2bf-run.png"
+    }
+  },
+  "generated_d0763703f0c608f2": {
+    "id": "generated_d0763703f0c608f2",
+    "description": "1815 Waterloo, French line lancer. Brass crested helmet, dark green coat, campaign overalls, boots, white belts, no armor. Lance, with sabre and pistol; military saddle with saddlecloth.",
+    "display_name": "Kỵ binh thương Pháp",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_d0763703f0c608f2.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_d0763703f0c608f2-fire.png",
+      "march": "generated_d0763703f0c608f2.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_d0763703f0c608f2-variant-march.png",
+          "fire": "generated_d0763703f0c608f2-variant-fire.png"
+        }
+      }
+    ]
+  },
+  "generated_b90cce305eca3587": {
+    "id": "generated_b90cce305eca3587",
+    "description": "November 1812, French Empire survivors of Ney's III Corps following a frozen stream. Battered shako or forage cap; grey-brown greatcoat and wraps; patched trousers; worn or wrapped footwear; no armor; Charleville-pattern musket.",
+    "display_name": "Quân của Ney",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_b90cce305eca3587.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_b90cce305eca3587-variant-march.png",
+          "fire": "generated_b90cce305eca3587-variant-fire.png",
+          "run": "generated_b90cce305eca3587-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_b90cce305eca3587-fire.png",
+      "march": "generated_b90cce305eca3587.png",
+      "run": "generated_b90cce305eca3587-run.png"
+    }
+  },
+  "generated_47973a726260d409": {
+    "id": "generated_47973a726260d409",
+    "description": "326 BC, Macedon, Indian campaign: infantrymen standing on the riverbank. Bronze helmets, worn short tunics, linen or leather corselets, sandals or low boots. Spears, round shields, short swords.",
+    "display_name": "Binh sĩ Macedonia bên sông",
+    "years": [
+      -326,
+      -326
+    ],
+    "views": {
+      "side": "generated_47973a726260d409.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_47973a726260d409-variant-march.png",
+          "melee": "generated_47973a726260d409-variant-melee.png",
+          "run": "generated_47973a726260d409-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_47973a726260d409-melee.png",
+      "march": "generated_47973a726260d409.png",
+      "run": "generated_47973a726260d409-run.png"
+    }
+  },
+  "generated_27989cabcc6bf20b": {
+    "id": "generated_27989cabcc6bf20b",
+    "description": "1815 Waterloo, British Royal Artillery gunners. Shako, dark blue coat with red facings, grey trousers, short gaiters and shoes, white belts, no armor. Crewing a 9-pounder smoothbore field gun with rammer and sponge.",
+    "display_name": "Pháo binh Anh",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_27989cabcc6bf20b.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_27989cabcc6bf20b-fire.png",
+      "march": "generated_27989cabcc6bf20b.png"
+    }
+  },
+  "generated_33a50bb0b5401f4c": {
+    "id": "generated_33a50bb0b5401f4c",
+    "description": "November 1812, French Empire survivors of Ney's III Corps in a defensive square. Battered shako or forage cap; grey-brown greatcoat and wraps; patched trousers; worn or wrapped footwear; no armor; Charleville-pattern musket with bayonet.",
+    "display_name": "Phương trận của Ney",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_33a50bb0b5401f4c.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_33a50bb0b5401f4c-variant-march.png",
+          "fire": "generated_33a50bb0b5401f4c-variant-fire.png",
+          "melee": "generated_33a50bb0b5401f4c-variant-melee.png",
+          "run": "generated_33a50bb0b5401f4c-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_33a50bb0b5401f4c-fire.png",
+      "march": "generated_33a50bb0b5401f4c.png",
+      "melee": "generated_33a50bb0b5401f4c-melee.png",
+      "run": "generated_33a50bb0b5401f4c-run.png"
+    }
+  },
+  "generated_1e514232b50be6b6": {
+    "id": "generated_1e514232b50be6b6",
+    "description": "1815 Waterloo, French mounted staff officer carrying Ney's message. Bicorne hat, dark blue staff coat, breeches or overalls, riding boots, sash or belt, no armor. Sabre; officer's saddle and bridle.",
+    "display_name": "Sĩ quan liên lạc Pháp",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_1e514232b50be6b6.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_7cf881f6de361ad3": {
+    "id": "generated_7cf881f6de361ad3",
+    "description": "322 BC, Macedonian funeral convoy: ornate four-wheeled carriage built like a small columned temple, holding a golden coffin and pulled by 64 mules. Escorting Macedonian infantry with bronze helmets, short tunics, cloaks, sandals or boots, spears and round shields.",
+    "display_name": "Xe tang và đội hộ tống",
+    "years": [
+      -322,
+      -322
+    ],
+    "views": {
+      "side": "generated_7cf881f6de361ad3.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_7cf881f6de361ad3-variant-march.png",
+          "melee": "generated_7cf881f6de361ad3-variant-melee.png",
+          "run": "generated_7cf881f6de361ad3-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_7cf881f6de361ad3-melee.png",
+      "march": "generated_7cf881f6de361ad3.png",
+      "run": "generated_7cf881f6de361ad3-run.png"
+    }
+  },
+  "generated_1b3a40e6437e7650": {
+    "id": "generated_1b3a40e6437e7650",
+    "description": "November 20, 1812, French Empire exhausted survivors of Ney's III Corps. Battered shako or forage cap; torn grey-brown greatcoat; patched trousers; wrapped or worn footwear; no armor; Charleville-pattern musket.",
+    "display_name": "Tàn quân của Ney",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_1b3a40e6437e7650.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_1b3a40e6437e7650-variant-march.png",
+          "fire": "generated_1b3a40e6437e7650-variant-fire.png",
+          "run": "generated_1b3a40e6437e7650-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_1b3a40e6437e7650-fire.png",
+      "march": "generated_1b3a40e6437e7650.png",
+      "run": "generated_1b3a40e6437e7650-run.png"
+    }
+  },
+  "generated_35b74ac6a52f95b1": {
+    "id": "generated_35b74ac6a52f95b1",
+    "description": "1815 Waterloo, Netherlands infantryman of Chassé's division. Shako, dark blue coat, campaign trousers, gaiters and shoes, crossbelts, no armor. Musket with fixed bayonet.",
+    "display_name": "Bộ binh của tướng Chassé",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_35b74ac6a52f95b1.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_adcc202d971f32aa": {
+    "id": "generated_adcc202d971f32aa",
+    "description": "November 1812, French Empire infantry marching toward Minsk. Battered black shako; grey-brown greatcoat over dark blue coat; patched trousers; worn shoes or boots; crossbelts and pack; no armor; Charleville-pattern musket.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_adcc202d971f32aa.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_adcc202d971f32aa-variant-march.png",
+          "fire": "generated_adcc202d971f32aa-variant-fire.png",
+          "run": "generated_adcc202d971f32aa-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_adcc202d971f32aa-fire.png",
+      "march": "generated_adcc202d971f32aa.png",
+      "run": "generated_adcc202d971f32aa-run.png"
+    }
+  },
+  "generated_2adad5d834e11df6": {
+    "id": "generated_2adad5d834e11df6",
+    "description": "1815 Waterloo, British cavalry commander Lord Uxbridge, mounted, in hussar dress. Fur cap, braided hussar jacket and pelisse, overalls, riding boots, no armor. Cavalry sabre; officer's hussar horse furniture.",
+    "display_name": "Tư lệnh kỵ binh Uxbridge",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_2adad5d834e11df6.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_28a8a9031934ed86": {
+    "id": "generated_28a8a9031934ed86",
+    "description": "November 1812, Russian Empire line infantry of Chichagov's army from the Turkish frontier. Black kiver; grey greatcoat over dark green coat; grey or dark campaign trousers; black boots; crossbelts; no armor; flintlock musket with bayonet.",
+    "display_name": "Quân Nga của Chichagov",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_28a8a9031934ed86.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_28a8a9031934ed86-variant-march.png",
+          "fire": "generated_28a8a9031934ed86-variant-fire.png",
+          "run": "generated_28a8a9031934ed86-variant-run.png",
+          "melee": "generated_28a8a9031934ed86-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_28a8a9031934ed86-fire.png",
+      "march": "generated_28a8a9031934ed86.png",
+      "melee": "generated_28a8a9031934ed86-melee.png",
+      "run": "generated_28a8a9031934ed86-run.png"
+    }
+  },
+  "generated_ed52193d215e6bdf": {
+    "id": "generated_ed52193d215e6bdf",
+    "description": "November 1812, Russian Empire Jäger light infantry of Chichagov's army. Black kiver; grey greatcoat over dark green coat; dark green or grey trousers; black boots; black belts; no armor; flintlock musket with bayonet.",
+    "display_name": "Khinh binh Nga",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_ed52193d215e6bdf.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_ed52193d215e6bdf-variant-march.png",
+          "fire": "generated_ed52193d215e6bdf-variant-fire.png",
+          "melee": "generated_ed52193d215e6bdf-variant-melee.png",
+          "run": "generated_ed52193d215e6bdf-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_ed52193d215e6bdf-fire.png",
+      "march": "generated_ed52193d215e6bdf.png",
+      "melee": "generated_ed52193d215e6bdf-melee.png",
+      "run": "generated_ed52193d215e6bdf-run.png"
+    }
+  },
+  "generated_fe69ac1235c80c78": {
+    "id": "generated_fe69ac1235c80c78",
+    "description": "June 1815, British aide-de-camp carrying the victory dispatch to London. Bicorne hat, scarlet staff coat, grey overalls, riding boots, sword belt, no armor. Officer's sword; dispatch case.",
+    "display_name": "Thiếu tá Henry Percy",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_fe69ac1235c80c78.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_e840ae7c629c4be5": {
+    "id": "generated_e840ae7c629c4be5",
+    "description": "November 1812, Russian Empire line infantry of Chichagov's army marching south. Black kiver; grey greatcoat over dark green coat; grey or dark trousers; black boots; crossbelts and pack; no armor; flintlock musket.",
+    "display_name": "Quân Nga của Chichagov",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_e840ae7c629c4be5.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_e840ae7c629c4be5-variant-march.png",
+          "fire": "generated_e840ae7c629c4be5-variant-fire.png",
+          "run": "generated_e840ae7c629c4be5-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_e840ae7c629c4be5-fire.png",
+      "march": "generated_e840ae7c629c4be5.png",
+      "run": "generated_e840ae7c629c4be5-run.png"
+    }
+  },
+  "generated_10b39677e213dfa8": {
+    "id": "generated_10b39677e213dfa8",
+    "description": "June 1815, French commander Napoleon returning to Paris. Black bicorne, grey overcoat over dark green chasseur uniform, white breeches, black riding boots, no armor. Sword.",
+    "display_name": "Hoàng đế Napoléon",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_10b39677e213dfa8.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_16ecc18e72b8e4fb": {
+    "id": "generated_16ecc18e72b8e4fb",
+    "description": "November 1812, French Empire infantry defending the far bank of the Berezina. Battered black shako; grey-brown greatcoat over dark blue coat; patched trousers; worn boots or shoes; crossbelts; no armor; Charleville-pattern musket with bayonet.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_16ecc18e72b8e4fb.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_16ecc18e72b8e4fb-variant-march.png",
+          "fire": "generated_16ecc18e72b8e4fb-variant-fire.png",
+          "melee": "generated_16ecc18e72b8e4fb-variant-melee.png",
+          "run": "generated_16ecc18e72b8e4fb-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_16ecc18e72b8e4fb-fire.png",
+      "march": "generated_16ecc18e72b8e4fb.png",
+      "melee": "generated_16ecc18e72b8e4fb-melee.png",
+      "run": "generated_16ecc18e72b8e4fb-run.png"
+    }
+  },
+  "generated_2d71e789bcb07f07": {
+    "id": "generated_2d71e789bcb07f07",
+    "description": "July 1815, French Navy sailing frigate at Rochefort. Wooden hull, three masts with square sails, single main gun deck of smoothbore cannon, anchored near the coast.",
+    "display_name": "Khinh hạm Pháp",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_2d71e789bcb07f07.png"
+    },
+    "review": "unverified AI illustration"
+  },
+  "generated_d6bd4a9985a83529": {
+    "id": "generated_d6bd4a9985a83529",
+    "description": "November 1812, Russian Empire line infantry of Chichagov's army. Black kiver; grey greatcoat over dark green coat; grey or dark trousers; black boots; crossbelts; no armor; flintlock musket with socket bayonet.",
+    "display_name": "Quân Nga của Chichagov",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_d6bd4a9985a83529.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_d6bd4a9985a83529-variant-march.png",
+          "fire": "generated_d6bd4a9985a83529-variant-fire.png",
+          "melee": "generated_d6bd4a9985a83529-variant-melee.png",
+          "run": "generated_d6bd4a9985a83529-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_d6bd4a9985a83529-fire.png",
+      "march": "generated_d6bd4a9985a83529.png",
+      "melee": "generated_d6bd4a9985a83529-melee.png",
+      "run": "generated_d6bd4a9985a83529-run.png"
+    }
+  },
+  "generated_90afc86f45633948": {
+    "id": "generated_90afc86f45633948",
+    "description": "November 1812, French Empire infantry marching at night in snow. Battered black shako; grey-brown greatcoat over dark blue coat; patched trousers; worn boots or shoes; crossbelts; no armor; Charleville-pattern musket.",
+    "display_name": "Bộ binh Pháp trong bão tuyết",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_90afc86f45633948.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_90afc86f45633948-variant-march.png",
+          "fire": "generated_90afc86f45633948-variant-fire.png",
+          "run": "generated_90afc86f45633948-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_90afc86f45633948-fire.png",
+      "march": "generated_90afc86f45633948.png",
+      "run": "generated_90afc86f45633948-run.png"
+    }
+  },
+  "generated_9f421099f49a90c0": {
+    "id": "generated_9f421099f49a90c0",
+    "description": "November 1812, French Empire infantry stumbling into enemy lines in snow. Battered black shako; grey-brown greatcoat over dark blue coat; patched trousers; worn boots or shoes; crossbelts; no armor; Charleville-pattern musket.",
+    "display_name": "Bộ binh Pháp lạc đường",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_9f421099f49a90c0.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_9f421099f49a90c0-variant-march.png",
+          "fire": "generated_9f421099f49a90c0-variant-fire.png",
+          "run": "generated_9f421099f49a90c0-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_9f421099f49a90c0-fire.png",
+      "march": "generated_9f421099f49a90c0.png",
+      "run": "generated_9f421099f49a90c0-run.png"
+    }
+  },
+  "generated_628bc45c808427f6": {
+    "id": "generated_628bc45c808427f6",
+    "description": "November 1812, Russian Empire line infantry of Wittgenstein's corps. Black kiver; grey greatcoat over dark green coat; grey or dark trousers; black boots; crossbelts; no armor; flintlock musket with bayonet.",
+    "display_name": "Quân Nga của Wittgenstein",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_628bc45c808427f6.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_628bc45c808427f6-variant-march.png",
+          "fire": "generated_628bc45c808427f6-variant-fire.png",
+          "melee": "generated_628bc45c808427f6-variant-melee.png",
+          "run": "generated_628bc45c808427f6-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_628bc45c808427f6-fire.png",
+      "march": "generated_628bc45c808427f6.png",
+      "melee": "generated_628bc45c808427f6-melee.png",
+      "run": "generated_628bc45c808427f6-run.png"
+    }
+  },
+  "generated_f1580bf5e00b7232": {
+    "id": "generated_f1580bf5e00b7232",
+    "description": "December 1812, French Empire mounted Imperial Guard Chasseur escort in winter. Black fur colpack; dark green uniform under a heavy riding cloak; no armor; reinforced riding trousers; black boots; curved sabre and carbine; light-cavalry saddle with green shabraque.",
+    "display_name": "Kỵ binh Cận vệ hộ tống",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_f1580bf5e00b7232.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_f1580bf5e00b7232-variant-march.png",
+          "melee": "generated_f1580bf5e00b7232-variant-melee.png",
+          "run": "generated_f1580bf5e00b7232-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_f1580bf5e00b7232-melee.png",
+      "march": "generated_f1580bf5e00b7232.png",
+      "run": "generated_f1580bf5e00b7232-run.png"
+    }
+  },
+  "generated_ec96f92644d4cb65": {
+    "id": "generated_ec96f92644d4cb65",
+    "description": "December 1812, French Empire imperial travelling transport: enclosed horse-drawn carriage body on sledge runners for the snow stage, dark painted panels, small glazed windows, luggage stowage, team in leather harness; unarmored and without mounted weapons.",
+    "display_name": "Xe trượt của Hoàng đế",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_ec96f92644d4cb65.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_ec96f92644d4cb65-variant-march.png",
+          "run": "generated_ec96f92644d4cb65-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_ec96f92644d4cb65-run.png"
+    }
+  },
+  "generated_3263dff695be635f": {
+    "id": "generated_3263dff695be635f",
+    "description": "December 1812, French Empire retreating infantry remnants. Battered shako, forage cap or cloth wraps; torn grey-brown greatcoat; patched trousers; worn or wrapped footwear; no armor; Charleville-pattern musket.",
+    "display_name": "Tàn quân Pháp",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_3263dff695be635f.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_3263dff695be635f-variant-march.png",
+          "fire": "generated_3263dff695be635f-variant-fire.png",
+          "run": "generated_3263dff695be635f-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_3263dff695be635f-fire.png",
+      "march": "generated_3263dff695be635f.png",
+      "run": "generated_3263dff695be635f-run.png"
+    }
+  },
+  "generated_bfbc0ac5be884796": {
+    "id": "generated_bfbc0ac5be884796",
+    "description": "December 1812, French Empire ragged survivor of the retreat. Battered forage cap; torn, scorched grey-brown greatcoat; patched trousers; worn or wrapped boots; singed beard, red eyes; no armor or visible insignia; Charleville-pattern musket.",
+    "display_name": "Người lính Pháp sống sót",
+    "years": [
+      1812,
+      1812
+    ],
+    "views": {
+      "side": "generated_bfbc0ac5be884796.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_bfbc0ac5be884796-variant-march.png",
+          "fire": "generated_bfbc0ac5be884796-variant-fire.png",
+          "run": "generated_bfbc0ac5be884796-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_bfbc0ac5be884796-fire.png",
+      "march": "generated_bfbc0ac5be884796.png",
+      "run": "generated_bfbc0ac5be884796-run.png"
+    }
+  },
+  "generated_b67793d20e967fd8": {
+    "id": "generated_b67793d20e967fd8",
+    "description": "October 1813, French Empire line infantry at Leipzig. Black shako, possibly with weather cover; dark blue short-tailed habit-veste with white lapels, or grey greatcoat; grey or off-white campaign trousers; gaiters and shoes; white crossbelts; no armor; Charleville-pattern musket with bayonet.",
+    "display_name": "Bộ binh Pháp 1813",
+    "years": [
+      1813,
+      1813
+    ],
+    "views": {
+      "side": "generated_b67793d20e967fd8.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_b67793d20e967fd8-variant-march.png",
+          "fire": "generated_b67793d20e967fd8-variant-fire.png",
+          "melee": "generated_b67793d20e967fd8-variant-melee.png",
+          "run": "generated_b67793d20e967fd8-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_b67793d20e967fd8-fire.png",
+      "march": "generated_b67793d20e967fd8.png",
+      "melee": "generated_b67793d20e967fd8-melee.png",
+      "run": "generated_b67793d20e967fd8-run.png"
+    }
+  },
+  "generated_3ad2d11e13280b41": {
+    "id": "generated_3ad2d11e13280b41",
+    "description": "October 1813, Russian Empire line infantry of the Allied coalition at Leipzig. Black kiver; dark green double-breasted coat with red collar and cuffs, or grey greatcoat; dark or grey campaign trousers; black boots; white crossbelts; no armor; flintlock musket with socket bayonet.",
+    "display_name": "Bộ binh Nga 1813",
+    "years": [
+      1813,
+      1813
+    ],
+    "views": {
+      "side": "generated_3ad2d11e13280b41.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_3ad2d11e13280b41-variant-march.png",
+          "fire": "generated_3ad2d11e13280b41-variant-fire.png",
+          "melee": "generated_3ad2d11e13280b41-variant-melee.png",
+          "run": "generated_3ad2d11e13280b41-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_3ad2d11e13280b41-fire.png",
+      "march": "generated_3ad2d11e13280b41.png",
+      "melee": "generated_3ad2d11e13280b41-melee.png",
+      "run": "generated_3ad2d11e13280b41-run.png"
+    }
+  },
+  "generated_f5578f1b0bee9754": {
+    "id": "generated_f5578f1b0bee9754",
+    "description": "1095–1096, Latin Christian poor pilgrims of the First Crusade movement (People's Crusade context). Vehicle: late 11th-century European peasant ox cart, a simple open wooden cart drawn by yoked oxen, carrying children and modest household bundles. Civilian transport, not a fighting vehicle: no armor or mounted weapons. Accompanying adults wear plain undyed or earth-toned wool tunics, simple hoods or cloaks and basic leather shoes, with no military uniform or insignia.",
+    "display_name": "Xe bò đoàn hành hương",
+    "years": [
+      1095,
+      1095
+    ],
+    "views": {
+      "side": "generated_f5578f1b0bee9754.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "run": "generated_f5578f1b0bee9754-variant-run.png",
+          "march": "generated_f5578f1b0bee9754-variant-march.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_f5578f1b0bee9754-run.png"
+    }
+  },
+  "generated_152e926f2d38d57b": {
+    "id": "generated_152e926f2d38d57b",
+    "description": "Spartan hoplite infantry, Second Persian War, Thermopylae, 480 BC. Bronze Corinthian helmet; crimson wool tunic (no coat or trousers); bronze cuirass; bronze greaves; bare feet or simple sandals. Large round bronze-faced aspis shield with no specific emblem. Primary weapon: dory thrusting spear with an iron head and bronze butt-spike; short iron sword on a shoulder baldric as sidearm.",
+    "display_name": "Bộ binh hoplite Sparta",
+    "years": [
+      -480,
+      -480
+    ],
+    "views": {
+      "side": "generated_152e926f2d38d57b.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_152e926f2d38d57b-variant-march.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_152e926f2d38d57b-melee.png",
+      "march": "generated_152e926f2d38d57b.png"
+    }
+  },
+  "generated_9685fb9636426022": {
+    "id": "generated_9685fb9636426022",
+    "description": "Macedonian Companion cavalryman of Philip II's army, Chaeronea campaign, 338 BC. Bronze Boeotian helmet; short wool tunic and cloak in subdued colour, with no insignia; bronze or layered linen cuirass; no trousers; leather boots. Primary weapon: xyston cavalry lance; sword on a baldric as sidearm. Horse with a cloth saddle pad, bridle and reins, without stirrups or a rigid saddle.",
+    "display_name": "Kỵ binh Companion Macedonia",
+    "years": [
+      -338,
+      -338
+    ],
+    "views": {
+      "side": "generated_9685fb9636426022.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_9685fb9636426022-variant-march.png",
+          "melee": "generated_9685fb9636426022-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_9685fb9636426022-melee.png",
+      "march": "generated_9685fb9636426022.png"
+    }
+  },
+  "generated_82f280075d08c8f5": {
+    "id": "generated_82f280075d08c8f5",
+    "description": "Macedonian Companion cavalryman of Alexander III's army, 331 BC, Persian campaign. Bronze Boeotian helmet. Short-sleeved tunic in muted off-white with a dull yellow-ochre cloak (colors are a representative reconstruction). Bronze muscled cuirass with a leather belt. Bare legs without trousers, leather riding boots. Primary weapon is a long cornel-wood xyston lance with iron head and butt-spike, with a short sword as sidearm. Horse has a cloth saddle pad and leather bridle, with no stirrups or rigid saddle. No unit insignia.",
+    "display_name": "Kỵ binh Companion Macedonia",
+    "years": [
+      -331,
+      -331
+    ],
+    "views": {
+      "side": "generated_82f280075d08c8f5.png"
+    },
+    "review": "unverified AI illustration"
+  }
+}

@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "description": "Waterloo 1815 units in the order required by the C++ renderer",
+  "views": {
+    "oblique": {
+      "use": "Preferred for confrontations",
+      "native_facing": "right",
+      "opponent": "mirror horizontally"
+    },
+    "high": {
+      "use": "Map route with arbitrary heading",
+      "native_facing": "north"
+    },
+    "rear": {
+      "use": "View from behind"
+    },
+    "side": {
+      "use": "Legacy profile",
+      "native_facing": "right"
+    }
+  },
+  "formations": {
+    "compact": {
+      "line_infantry": [
+        4,
+        2
+      ],
+      "specialist_infantry": [
+        4,
+        2
+      ],
+      "cavalry": [
+        3,
+        2
+      ],
+      "artillery": [
+        2,
+        1
+      ]
+    },
+    "regular": {
+      "line_infantry": [
+        6,
+        3
+      ],
+      "specialist_infantry": [
+        6,
+        3
+      ],
+      "cavalry": [
+        5,
+        2
+      ],
+      "artillery": [
+        3,
+        1
+      ]
+    },
+    "counts_are_illustrative": true
+  },
+  "flags": {
+    "placement": "long edge for oblique; trailing heading for overhead",
+    "historical_flag_validation": "editorial review required"
+  },
+  "units": [
+    {
+      "id": "french_line_musket",
+      "faction": "france",
+      "role": "line_infantry",
+      "years": [
+        1815,
+        1815
+      ],
+      "views": {
+        "side": "french_line_musket.png",
+        "rear": "rear/french_line_musket.png",
+        "high": "high/french_line_musket.png",
+        "oblique": "oblique/french_line_musket.png"
+      },
+      "poses": {
+        "fire": {
+          "oblique": "animation/french_line_musket_fire.png"
+        },
+        "march": {
+          "oblique": "animation/french_line_musket_march.png"
+        },
+        "aim": {
+          "oblique": "animation/french_line_musket_aim.png"
+        },
+        "reload": {
+          "oblique": "animation/french_line_musket_reload.png"
+        },
+        "run": {
+          "oblique": "infantry_actions/french_line_musket_run.png"
+        }
+      },
+      "variants": [
+        {
+          "poses": {
+            "march": {
+              "oblique": "variants/french_line_musket_v1_march.png"
+            },
+            "aim": {
+              "oblique": "variants/french_line_musket_v1_aim.png"
+            },
+            "fire": {
+              "oblique": "variants/french_line_musket_v1_fire.png"
+            },
+            "reload": {
+              "oblique": "variants/french_line_musket_v1_reload.png"
+            }
+          }
+        },
+        {
+          "poses": {
+            "march": {
+              "oblique": "variants/french_line_musket_v2_march.png"
+            },
+            "aim": {
+              "oblique": "variants/french_line_musket_v2_aim.png"
+            },
+            "fire": {
+              "oblique": "variants/french_line_musket_v2_fire.png"
+            },
+            "reload": {
+              "oblique": "variants/french_line_musket_v2_reload.png"
+            }
+          }
+        }
+      ],
+      "animated_actions": [
+        "fire",
+        "melee"
+      ],
+      "display_name": "Bộ binh tuyến Pháp",
+      "sequences": {
+        "melee": {
+          "aim": {
+            "oblique": "infantry_actions/french_line_musket_melee.png"
+          },
+          "fire": {
+            "oblique": "infantry_actions/french_line_musket_melee.png"
+          },
+          "reload": {
+            "oblique": "infantry_actions/french_line_musket_melee.png"
+          },
+          "march": {
+            "oblique": "animation/french_line_musket_march.png"
+          }
+        }
+      }
+    },
+    {
+      "id": "french_guard_musket",
+      "faction": "france",
+      "role": "specialist_infantry",
+      "years": [
+        1815,
+        1815
+      ],
+      "views": {
+        "side": "french_guard_musket.png",
+        "rear": "rear/french_guard_musket.png",
+        "high": "high/french_guard_musket.png",
+        "oblique": "oblique/french_guard_musket.png"
+      },
+      "display_name": "Cận vệ Pháp"
+    },
+    {
+      "id": "french_cuirassier",
+      "faction": "france",
+      "role": "cavalry",
+      "years": [
+        1815,
+        1815
+      ],
+      "views": {
+        "side": "french_cuirassier.png",
+        "rear": "rear/french_cuirassier.png",
+        "high": "high/french_cuirassier.png",
+        "oblique": "oblique/french_cuirassier.png"
+      },
+      "poses": {
+        "march": {
+          "oblique": "animation_other/french_cuirassier_march.png"
+        },
+        "aim": {
+          "oblique": "animation_other/french_cuirassier_aim.png"
+        },
+        "fire": {
+          "oblique": "animation_other/french_cuirassier_fire.png"
+        },
+        "reload": {
+          "oblique": "animation_other/french_cuirassier_reload.png"
+        },
+        "run": {
+          "oblique": "animation_other/french_cuirassier_run.png"
+        }
+      },
+      "animated_actions": [
+        "melee"
+      ],
+      "display_name": "Kỵ binh giáp nặng Pháp"
+    },
+    {
+      "id": "french_field_gun",
+      "faction": "france",
+      "role": "artillery",
+      "years": [
+        1815,
+        1815
+      ],
+      "views": {
+        "side": "french_field_gun.png",
+        "rear": "rear/french_field_gun.png",
+        "high": "high/french_field_gun.png",
+        "oblique": "oblique/french_field_gun.png"
+      },
+      "poses": {
+        "march": {
+          "oblique": "animation_other/french_field_gun_march.png"
+        },
+        "aim": {
+          "oblique": "animation_other/french_field_gun_aim.png"
+        },
+        "fire": {
+          "oblique": "animation_other/french_field_gun_fire.png"
+        },
+        "reload": {
+          "oblique": "animation_other/french_field_gun_reload.png"
+        },
+        "run": {
+          "oblique": "animation_other/french_field_gun_run.png"
+        }
+      },
+      "animated_actions": [
+        "fire"
+      ],
+      "display_name": "Pháo binh Pháp"
+    },
+    {
+      "id": "british_line_musket",
+      "faction": "britain",
+      "role": "line_infantry",
+      "years": [
+        1815,
+        1815
+      ],
+      "views": {
+        "side": "british_line_musket.png",
+        "rear": "rear/british_line_musket.png",
+        "high": "high/british_line_musket.png",
+        "oblique": "oblique/british_line_musket.png"
+      },
+      "poses": {
+        "fire": {
+          "oblique": "animation/british_line_musket_fire.png"
+        },
+        "march": {
+          "oblique": "animation/british_line_musket_march.png"
+        },
+        "aim": {
+          "oblique": "animation/british_line_musket_aim.png"
+        },
+        "reload": {
+          "oblique": "animation/british_line_musket_reload.png"
+        },
+        "run": {
+          "oblique": "infantry_actions/british_line_musket_run.png"
+        }
+      },
+      "variants": [
+        {
+          "poses": {
+            "march": {
+              "oblique": "variants/british_line_musket_v1_march.png"
+            },
+            "aim": {
+              "oblique": "variants/british_line_musket_v1_aim.png"
+            },
+            "fire": {
+              "oblique": "variants/british_line_musket_v1_fire.png"
+            },
+            "reload": {
+              "oblique": "variants/british_line_musket_v1_reload.png"
+            }
+          }
+        },
+        {
+          "poses": {
+            "march": {
+              "oblique": "variants/british_line_musket_v2_march.png"
+            },
+            "aim": {
+              "oblique": "variants/british_line_musket_v2_aim.png"
+            },
+            "fire": {
+              "oblique": "variants/british_line_musket_v2_fire.png"
+            },
+            "reload": {
+              "oblique": "variants/british_line_musket_v2_reload.png"
+            }
+          }
+        }
+      ],
+      "animated_actions": [
+        "fire",
+        "melee"
+      ],
+      "display_name": "Bộ binh tuyến Anh",
+      "sequences": {
+        "melee": {
+          "aim": {
+            "oblique": "infantry_actions/british_line_musket_melee.png"
+          },
+          "fire": {
+            "oblique": "infantry_actions/british_line_musket_melee.png"
+          },
+          "reload": {
+            "oblique": "infantry_actions/british_line_musket_melee.png"
+          },
+          "march": {
+            "oblique": "animation/british_line_musket_march.png"
+          }
+        }
+      }
+    },
+    {
+      "id": "british_rifles",
+      "faction": "britain",
+      "role": "specialist_infantry",
+      "years": [
+        1815,
+        1815
+      ],
+      "views": {
+        "side": "british_rifles.png",
+        "rear": "rear/british_rifles.png",
+        "high": "high/british_rifles.png",
+        "oblique": "oblique/british_rifles.png"
+      },
+      "display_name": "Lính súng trường Anh"
+    },
+    {
+      "id": "british_scots_greys",
+      "faction": "britain",
+      "role": "cavalry",
+      "years": [
+        1815,
+        1815
+      ],
+      "views": {
+        "side": "british_scots_greys.png",
+        "rear": "rear/british_scots_greys.png",
+        "high": "high/british_scots_greys.png",
+        "oblique": "oblique/british_scots_greys.png"
+      },
+      "poses": {
+        "march": {
+          "oblique": "animation_other/british_scots_greys_march.png"
+        },
+        "aim": {
+          "oblique": "animation_other/british_scots_greys_aim.png"
+        },
+        "fire": {
+          "oblique": "animation_other/british_scots_greys_fire.png"
+        },
+        "reload": {
+          "oblique": "animation_other/british_scots_greys_reload.png"
+        },
+        "run": {
+          "oblique": "animation_other/british_scots_greys_run.png"
+        }
+      },
+      "animated_actions": [
+        "melee"
+      ],
+      "display_name": "Kỵ binh Scots Greys"
+    },
+    {
+      "id": "british_field_gun",
+      "faction": "britain",
+      "role": "artillery",
+      "years": [
+        1815,
+        1815
+      ],
+      "views": {
+        "side": "british_field_gun.png",
+        "rear": "rear/british_field_gun.png",
+        "high": "high/british_field_gun.png",
+        "oblique": "oblique/british_field_gun.png"
+      },
+      "poses": {
+        "march": {
+          "oblique": "animation_other/british_field_gun_march.png"
+        },
+        "aim": {
+          "oblique": "animation_other/british_field_gun_aim.png"
+        },
+        "fire": {
+          "oblique": "animation_other/british_field_gun_fire.png"
+        },
+        "reload": {
+          "oblique": "animation_other/british_field_gun_reload.png"
+        },
+        "run": {
+          "oblique": "animation_other/british_field_gun_run.png"
+        }
+      },
+      "animated_actions": [
+        "fire"
+      ],
+      "display_name": "Pháo binh Anh"
+    },
+    {
+      "id": "prussian_line_musket",
+      "faction": "prussia",
+      "role": "line_infantry",
+      "years": [
+        1815,
+        1815
+      ],
+      "views": {
+        "side": "prussian_line_musket.png",
+        "rear": "rear/prussian_line_musket.png",
+        "high": "high/prussian_line_musket.png",
+        "oblique": "oblique/prussian_line_musket.png"
+      },
+      "display_name": "Bộ binh tuyến Phổ"
+    },
+    {
+      "id": "prussian_landwehr_musket",
+      "faction": "prussia",
+      "role": "specialist_infantry",
+      "years": [
+        1815,
+        1815
+      ],
+      "views": {
+        "side": "prussian_landwehr_musket.png",
+        "rear": "rear/prussian_landwehr_musket.png",
+        "high": "high/prussian_landwehr_musket.png",
+        "oblique": "oblique/prussian_landwehr_musket.png"
+      },
+      "display_name": "Dân binh Landwehr Phổ",
+      "poses": {
+        "run": {
+          "oblique": "infantry_actions/prussian_landwehr_musket_run.png"
+        },
+        "aim": {
+          "oblique": "infantry_actions/prussian_landwehr_fire_codex_alpha.png"
+        },
+        "fire": {
+          "oblique": "infantry_actions/prussian_landwehr_fire_codex_alpha.png"
+        },
+        "reload": {
+          "oblique": "infantry_actions/prussian_landwehr_fire_codex_alpha.png"
+        },
+        "march": {
+          "oblique": "oblique/prussian_landwehr_musket.png"
+        }
+      },
+      "animated_actions": [
+        "fire",
+        "melee"
+      ],
+      "sequences": {
+        "melee": {
+          "aim": {
+            "oblique": "infantry_actions/prussian_landwehr_musket_melee.png"
+          },
+          "fire": {
+            "oblique": "infantry_actions/prussian_landwehr_musket_melee.png"
+          },
+          "reload": {
+            "oblique": "infantry_actions/prussian_landwehr_musket_melee.png"
+          },
+          "march": {
+            "oblique": "oblique/prussian_landwehr_musket.png"
+          }
+        }
+      },
+      "fire_provenance": "Codex automatic action-pose workflow with transparent alpha and cutout validation"
+    },
+    {
+      "id": "prussian_uhlan",
+      "faction": "prussia",
+      "role": "cavalry",
+      "years": [
+        1815,
+        1815
+      ],
+      "views": {
+        "side": "prussian_uhlan.png",
+        "rear": "rear/prussian_uhlan.png",
+        "high": "high/prussian_uhlan.png",
+        "oblique": "oblique/prussian_uhlan.png"
+      },
+      "display_name": "Kỵ binh thương Phổ"
+    },
+    {
+      "id": "prussian_field_gun",
+      "faction": "prussia",
+      "role": "artillery",
+      "years": [
+        1815,
+        1815
+      ],
+      "views": {
+        "side": "prussian_field_gun.png",
+        "rear": "rear/prussian_field_gun.png",
+        "high": "high/prussian_field_gun.png",
+        "oblique": "oblique/prussian_field_gun.png"
+      },
+      "display_name": "Pháo binh Phổ"
+    }
+  ]
+}
