@@ -1800,8 +1800,7 @@
         "poses": {
           "march": "generated_2b28e324d47eaaef-variant-march.png",
           "melee": "generated_2b28e324d47eaaef-variant-melee.png",
-          "run": "generated_2b28e324d47eaaef-variant-run.png",
-          "fire": "generated_2b28e324d47eaaef-variant-fire.png"
+          "run": "generated_2b28e324d47eaaef-variant-run.png"
         }
       }
     ],
@@ -4844,13 +4843,16 @@
     "variants": [
       {
         "poses": {
-          "march": "generated_152e926f2d38d57b-variant-march.png"
+          "march": "generated_152e926f2d38d57b-variant-march.png",
+          "melee": "generated_152e926f2d38d57b-variant-melee.png",
+          "run": "generated_152e926f2d38d57b-variant-run.png"
         }
       }
     ],
     "poses": {
       "melee": "generated_152e926f2d38d57b-melee.png",
-      "march": "generated_152e926f2d38d57b.png"
+      "march": "generated_152e926f2d38d57b.png",
+      "run": "generated_152e926f2d38d57b-run.png"
     }
   },
   "generated_9685fb9636426022": {
@@ -4869,13 +4871,15 @@
       {
         "poses": {
           "march": "generated_9685fb9636426022-variant-march.png",
-          "melee": "generated_9685fb9636426022-variant-melee.png"
+          "melee": "generated_9685fb9636426022-variant-melee.png",
+          "run": "generated_9685fb9636426022-variant-run.png"
         }
       }
     ],
     "poses": {
       "melee": "generated_9685fb9636426022-melee.png",
-      "march": "generated_9685fb9636426022.png"
+      "march": "generated_9685fb9636426022.png",
+      "run": "generated_9685fb9636426022-run.png"
     }
   },
   "generated_82f280075d08c8f5": {
@@ -4889,6 +4893,47 @@
     "views": {
       "side": "generated_82f280075d08c8f5.png"
     },
-    "review": "unverified AI illustration"
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_82f280075d08c8f5-variant-march.png",
+          "melee": "generated_82f280075d08c8f5-variant-melee.png",
+          "run": "generated_82f280075d08c8f5-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_82f280075d08c8f5-melee.png",
+      "march": "generated_82f280075d08c8f5.png",
+      "run": "generated_82f280075d08c8f5-run.png"
+    }
+  },
+  "generated_5b774e04940ee08d": {
+    "id": "generated_5b774e04940ee08d",
+    "description": "Macedonian phalangite (pezhetairos) of Alexander III's army, 330 BC, Persian campaign. Bronze Phrygian-style crested-apex helmet without a plume. Short off-white tunic (representative color). Layered linen cuirass, bronze greaves and a small round bronze-faced shield slung at the shoulder. Leather waist belt, bare thighs without trousers, leather sandal-boots. Primary weapon is a two-handed sarissa pike with a short sword as sidearm. No unit insignia.",
+    "display_name": "Bộ binh trường thương Macedonia",
+    "years": [
+      -330,
+      -330
+    ],
+    "views": {
+      "side": "generated_5b774e04940ee08d.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_5b774e04940ee08d-variant-march.png",
+          "melee": "generated_5b774e04940ee08d-variant-melee.png",
+          "run": "generated_5b774e04940ee08d-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_5b774e04940ee08d-melee.png",
+      "march": "generated_5b774e04940ee08d.png",
+      "run": "generated_5b774e04940ee08d-run.png"
+    }
   }
 }
