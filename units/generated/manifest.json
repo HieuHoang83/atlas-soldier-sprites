@@ -1800,7 +1800,8 @@
         "poses": {
           "march": "generated_2b28e324d47eaaef-variant-march.png",
           "melee": "generated_2b28e324d47eaaef-variant-melee.png",
-          "run": "generated_2b28e324d47eaaef-variant-run.png"
+          "run": "generated_2b28e324d47eaaef-variant-run.png",
+          "fire": "generated_2b28e324d47eaaef-variant-fire.png"
         }
       }
     ],
