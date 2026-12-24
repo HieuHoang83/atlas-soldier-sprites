@@ -4936,5 +4936,2449 @@
       "march": "generated_5b774e04940ee08d.png",
       "run": "generated_5b774e04940ee08d-run.png"
     }
+  },
+  "generated_bff25fe95673a390": {
+    "id": "generated_bff25fe95673a390",
+    "description": "1209, Mongol Empire, Western Xia campaign: mounted horse archer. Rounded iron or felt-and-fur cap with ear flaps; dark brown wrap-over knee-length deel; leather lamellar cuirass; loose trousers; leather boots; waist belt with bowcase and quiver. Composite bow, sabre. Steppe pony with high wooden saddle and simple stirrups.",
+    "display_name": "Kỵ cung Mông Cổ",
+    "years": [
+      1209,
+      1209
+    ],
+    "views": {
+      "side": "generated_bff25fe95673a390.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_bff25fe95673a390-variant-march.png",
+          "fire": "generated_bff25fe95673a390-variant-fire.png",
+          "melee": "generated_bff25fe95673a390-variant-melee.png",
+          "run": "generated_bff25fe95673a390-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_bff25fe95673a390-fire.png",
+      "march": "generated_bff25fe95673a390.png",
+      "melee": "generated_bff25fe95673a390-melee.png",
+      "run": "generated_bff25fe95673a390-run.png"
+    }
+  },
+  "generated_56c0a0cb04a8892a": {
+    "id": "generated_56c0a0cb04a8892a",
+    "description": "1209, Mongol Empire, siege of the Western Xia capital: cavalry trooper. Rounded iron helmet with leather neck guard; blue-grey wrap-over deel; leather lamellar armor; loose trousers; leather boots; belt with quiver and bowcase. Composite bow, light lance. Steppe horse with high saddle.",
+    "display_name": "Kỵ binh Mông Cổ",
+    "years": [
+      1209,
+      1209
+    ],
+    "views": {
+      "side": "generated_56c0a0cb04a8892a.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_56c0a0cb04a8892a-variant-march.png",
+          "fire": "generated_56c0a0cb04a8892a-variant-fire.png",
+          "melee": "generated_56c0a0cb04a8892a-variant-melee.png",
+          "run": "generated_56c0a0cb04a8892a-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_56c0a0cb04a8892a-fire.png",
+      "march": "generated_56c0a0cb04a8892a.png",
+      "melee": "generated_56c0a0cb04a8892a-melee.png",
+      "run": "generated_56c0a0cb04a8892a-run.png"
+    }
+  },
+  "generated_31747a1dd6c73eaf": {
+    "id": "generated_31747a1dd6c73eaf",
+    "description": "1211, Mongol Empire, Jin campaign: horse archer. Fur-trimmed felt cap; brown wrap-over deel; leather lamellar cuirass; loose trousers; leather boots; belt with quiver and bowcase. Composite bow, sabre. Steppe pony with high wooden saddle.",
+    "display_name": "Kỵ cung Mông Cổ",
+    "years": [
+      1211,
+      1211
+    ],
+    "views": {
+      "side": "generated_31747a1dd6c73eaf.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_31747a1dd6c73eaf-variant-march.png",
+          "fire": "generated_31747a1dd6c73eaf-variant-fire.png",
+          "melee": "generated_31747a1dd6c73eaf-variant-melee.png",
+          "run": "generated_31747a1dd6c73eaf-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_31747a1dd6c73eaf-fire.png",
+      "march": "generated_31747a1dd6c73eaf.png",
+      "melee": "generated_31747a1dd6c73eaf-melee.png",
+      "run": "generated_31747a1dd6c73eaf-run.png"
+    }
+  },
+  "generated_4dfabe3a8c44b9dc": {
+    "id": "generated_4dfabe3a8c44b9dc",
+    "description": "1211, Mongol Empire, Yehuling: assault cavalryman. Iron helmet with neck guard; dark deel; iron-and-leather lamellar cuirass; loose trousers; leather boots; weapon belt. Lance, with sabre and cased composite bow. Steppe horse with high saddle and stirrups.",
+    "display_name": "Kỵ binh xung kích Mông Cổ",
+    "years": [
+      1211,
+      1211
+    ],
+    "views": {
+      "side": "generated_4dfabe3a8c44b9dc.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_4dfabe3a8c44b9dc-variant-march.png",
+          "fire": "generated_4dfabe3a8c44b9dc-variant-fire.png",
+          "melee": "generated_4dfabe3a8c44b9dc-variant-melee.png",
+          "run": "generated_4dfabe3a8c44b9dc-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_4dfabe3a8c44b9dc-fire.png",
+      "march": "generated_4dfabe3a8c44b9dc.png",
+      "melee": "generated_4dfabe3a8c44b9dc-melee.png",
+      "run": "generated_4dfabe3a8c44b9dc-run.png"
+    }
+  },
+  "generated_510b1eda8f40fbe9": {
+    "id": "generated_510b1eda8f40fbe9",
+    "description": "1214, Mongol Empire, return against the Jin near Zhongdu: horse archer. Fur-brimmed cap with ear flaps; dark blue wrap-over deel; leather lamellar cuirass; loose trousers; leather boots; belt with quiver. Composite bow, sabre. Steppe horse with high saddle.",
+    "display_name": "Kỵ cung Mông Cổ",
+    "years": [
+      1214,
+      1214
+    ],
+    "views": {
+      "side": "generated_510b1eda8f40fbe9.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_510b1eda8f40fbe9-variant-march.png",
+          "fire": "generated_510b1eda8f40fbe9-variant-fire.png",
+          "melee": "generated_510b1eda8f40fbe9-variant-melee.png",
+          "run": "generated_510b1eda8f40fbe9-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_510b1eda8f40fbe9-fire.png",
+      "march": "generated_510b1eda8f40fbe9.png",
+      "melee": "generated_510b1eda8f40fbe9-melee.png",
+      "run": "generated_510b1eda8f40fbe9-run.png"
+    }
+  },
+  "generated_9c84c70a768a8004": {
+    "id": "generated_9c84c70a768a8004",
+    "description": "1219, Mongol Empire, Otrar siege, Khwarezm campaign: dismounted archer. Rounded iron helmet with leather neck guard; brown wrap-over deel; leather lamellar cuirass; loose trousers; leather boots; belt with quiver. Composite bow, sabre.",
+    "display_name": "Cung thủ Mông Cổ vây thành",
+    "years": [
+      1219,
+      1219
+    ],
+    "views": {
+      "side": "generated_9c84c70a768a8004.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_9c84c70a768a8004-variant-march.png",
+          "fire": "generated_9c84c70a768a8004-variant-fire.png",
+          "melee": "generated_9c84c70a768a8004-variant-melee.png",
+          "run": "generated_9c84c70a768a8004-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_9c84c70a768a8004-fire.png",
+      "march": "generated_9c84c70a768a8004.png",
+      "melee": "generated_9c84c70a768a8004-melee.png",
+      "run": "generated_9c84c70a768a8004-run.png"
+    }
+  },
+  "generated_8358fba681737882": {
+    "id": "generated_8358fba681737882",
+    "description": "1219, Mongol Empire, Kyzylkum crossing: horse archer. Fur-brimmed felt cap; tan wrap-over deel; light leather lamellar; loose trousers; leather boots; belt with quiver, bowcase and water skin. Composite bow. Steppe pony with high saddle and packed gear.",
+    "display_name": "Kỵ cung Mông Cổ vượt sa mạc",
+    "years": [
+      1219,
+      1219
+    ],
+    "views": {
+      "side": "generated_8358fba681737882.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_8358fba681737882-variant-march.png",
+          "fire": "generated_8358fba681737882-variant-fire.png",
+          "run": "generated_8358fba681737882-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_8358fba681737882-fire.png",
+      "march": "generated_8358fba681737882.png",
+      "run": "generated_8358fba681737882-run.png"
+    }
+  },
+  "generated_6e72af9362280cf0": {
+    "id": "generated_6e72af9362280cf0",
+    "description": "1220, Mongol Empire, Samarkand: cavalry trooper. Iron helmet with neck guard; dark brown deel; lamellar cuirass; loose trousers; leather boots; weapon belt. Composite bow, sabre. Steppe horse with high saddle.",
+    "display_name": "Kỵ binh Mông Cổ",
+    "years": [
+      1220,
+      1220
+    ],
+    "views": {
+      "side": "generated_6e72af9362280cf0.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_6e72af9362280cf0-variant-march.png",
+          "fire": "generated_6e72af9362280cf0-variant-fire.png",
+          "melee": "generated_6e72af9362280cf0-variant-melee.png",
+          "run": "generated_6e72af9362280cf0-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_6e72af9362280cf0-fire.png",
+      "march": "generated_6e72af9362280cf0.png",
+      "melee": "generated_6e72af9362280cf0-melee.png",
+      "run": "generated_6e72af9362280cf0-run.png"
+    }
+  },
+  "generated_572a175b68f9a302": {
+    "id": "generated_572a175b68f9a302",
+    "description": "1220, Mongol Empire, pursuit under Jebe and Subutai: light horse archer. Fur-trimmed cap; grey-brown wrap-over deel; light leather armor; loose trousers; leather boots; belt with quiver and bowcase. Composite bow, sabre. Steppe horse with high saddle and stirrups.",
+    "display_name": "Khinh kỵ Mông Cổ truy kích",
+    "years": [
+      1220,
+      1220
+    ],
+    "views": {
+      "side": "generated_572a175b68f9a302.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_572a175b68f9a302-variant-march.png",
+          "fire": "generated_572a175b68f9a302-variant-fire.png",
+          "melee": "generated_572a175b68f9a302-variant-melee.png",
+          "run": "generated_572a175b68f9a302-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_572a175b68f9a302-fire.png",
+      "march": "generated_572a175b68f9a302.png",
+      "melee": "generated_572a175b68f9a302-melee.png",
+      "run": "generated_572a175b68f9a302-run.png"
+    }
+  },
+  "generated_f149ab41ee5c2640": {
+    "id": "generated_f149ab41ee5c2640",
+    "description": "1220–1221, Mongol Empire, Gurganj siege: dismounted assault warrior. Iron helmet with leather neck guard; dark deel; lamellar cuirass; loose trousers; leather boots; weapon belt. Sabre and round shield, cased composite bow.",
+    "display_name": "Chiến binh Mông Cổ công thành",
+    "years": [
+      1220,
+      1220
+    ],
+    "views": {
+      "side": "generated_f149ab41ee5c2640.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_f149ab41ee5c2640-variant-march.png",
+          "fire": "generated_f149ab41ee5c2640-variant-fire.png",
+          "melee": "generated_f149ab41ee5c2640-variant-melee.png",
+          "run": "generated_f149ab41ee5c2640-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_f149ab41ee5c2640-fire.png",
+      "march": "generated_f149ab41ee5c2640.png",
+      "melee": "generated_f149ab41ee5c2640-melee.png",
+      "run": "generated_f149ab41ee5c2640-run.png"
+    }
+  },
+  "generated_0e2543b33a0d581a": {
+    "id": "generated_0e2543b33a0d581a",
+    "description": "1221, Mongol Empire, pursuit through Afghanistan: horse archer. Rounded iron helmet; brown wrap-over deel; leather lamellar cuirass; loose trousers; leather boots; belt with quiver. Composite bow, sabre. Steppe horse with high saddle.",
+    "display_name": "Kỵ cung Mông Cổ",
+    "years": [
+      1221,
+      1221
+    ],
+    "views": {
+      "side": "generated_0e2543b33a0d581a.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_0e2543b33a0d581a-variant-march.png",
+          "fire": "generated_0e2543b33a0d581a-variant-fire.png",
+          "melee": "generated_0e2543b33a0d581a-variant-melee.png",
+          "run": "generated_0e2543b33a0d581a-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_0e2543b33a0d581a-fire.png",
+      "march": "generated_0e2543b33a0d581a.png",
+      "melee": "generated_0e2543b33a0d581a-melee.png",
+      "run": "generated_0e2543b33a0d581a-run.png"
+    }
+  },
+  "generated_e19376a366b7b6e1": {
+    "id": "generated_e19376a366b7b6e1",
+    "description": "1221, Mongol Empire, Battle of the Indus: horse archer. Iron helmet with neck guard; dark blue deel; lamellar cuirass; loose trousers; leather boots; belt with quiver and bowcase. Composite bow. Steppe horse with high saddle.",
+    "display_name": "Kỵ cung Mông Cổ",
+    "years": [
+      1221,
+      1221
+    ],
+    "views": {
+      "side": "generated_e19376a366b7b6e1.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_e19376a366b7b6e1-variant-march.png",
+          "fire": "generated_e19376a366b7b6e1-variant-fire.png",
+          "run": "generated_e19376a366b7b6e1-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_e19376a366b7b6e1-fire.png",
+      "march": "generated_e19376a366b7b6e1.png",
+      "run": "generated_e19376a366b7b6e1-run.png"
+    }
+  },
+  "generated_be938380b429846f": {
+    "id": "generated_be938380b429846f",
+    "description": "1221–1222, Mongol Empire, western reconnaissance under Jebe and Subutai: long-range horse archer. Fur-brimmed cap; brown deel; leather lamellar; loose trousers; leather boots; belt with quiver and bowcase. Composite bow, sabre. Steppe horse with high saddle and travel gear.",
+    "display_name": "Kỵ cung Mông Cổ viễn chinh",
+    "years": [
+      1221,
+      1221
+    ],
+    "views": {
+      "side": "generated_be938380b429846f.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_be938380b429846f-variant-march.png",
+          "fire": "generated_be938380b429846f-variant-fire.png",
+          "melee": "generated_be938380b429846f-variant-melee.png",
+          "run": "generated_be938380b429846f-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_be938380b429846f-fire.png",
+      "march": "generated_be938380b429846f.png",
+      "melee": "generated_be938380b429846f-melee.png",
+      "run": "generated_be938380b429846f-run.png"
+    }
+  },
+  "generated_b59aab2b9d2a77df": {
+    "id": "generated_b59aab2b9d2a77df",
+    "description": "December 1237, Mongol Empire, Ryazan, Rus' campaign: winter cavalryman. Fur hat with ear flaps or iron helmet; thick fur-lined deel; lamellar cuirass; heavy trousers; felt-lined leather boots; weapon belt. Composite bow, sabre. Shaggy steppe horse with high saddle.",
+    "display_name": "Kỵ binh Mông Cổ mùa đông",
+    "years": [
+      1237,
+      1237
+    ],
+    "views": {
+      "side": "generated_b59aab2b9d2a77df.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_b59aab2b9d2a77df-variant-march.png",
+          "fire": "generated_b59aab2b9d2a77df-variant-fire.png",
+          "melee": "generated_b59aab2b9d2a77df-variant-melee.png",
+          "run": "generated_b59aab2b9d2a77df-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_b59aab2b9d2a77df-fire.png",
+      "march": "generated_b59aab2b9d2a77df.png",
+      "melee": "generated_b59aab2b9d2a77df-melee.png",
+      "run": "generated_b59aab2b9d2a77df-run.png"
+    }
+  },
+  "generated_a9d3cf26ae542c02": {
+    "id": "generated_a9d3cf26ae542c02",
+    "description": "1238, Mongol Empire, Kozelsk siege: dismounted archer. Iron helmet with neck guard; padded dark deel; lamellar cuirass; heavy trousers; leather boots; belt with quiver. Composite bow, sabre.",
+    "display_name": "Cung thủ Mông Cổ",
+    "years": [
+      1238,
+      1238
+    ],
+    "views": {
+      "side": "generated_a9d3cf26ae542c02.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_a9d3cf26ae542c02-variant-march.png",
+          "fire": "generated_a9d3cf26ae542c02-variant-fire.png",
+          "melee": "generated_a9d3cf26ae542c02-variant-melee.png",
+          "run": "generated_a9d3cf26ae542c02-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_a9d3cf26ae542c02-fire.png",
+      "march": "generated_a9d3cf26ae542c02.png",
+      "melee": "generated_a9d3cf26ae542c02-melee.png",
+      "run": "generated_a9d3cf26ae542c02-run.png"
+    }
+  },
+  "generated_8068c465fbeb5109": {
+    "id": "generated_8068c465fbeb5109",
+    "description": "April 1241, Mongol Empire, Legnica: horse archer. Rounded iron helmet with leather neck guard; dark brown deel; lamellar cuirass; loose trousers; leather boots; belt with quiver and bowcase. Composite bow, sabre. Steppe horse with high saddle.",
+    "display_name": "Kỵ cung Mông Cổ",
+    "years": [
+      1241,
+      1241
+    ],
+    "views": {
+      "side": "generated_8068c465fbeb5109.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_8068c465fbeb5109-variant-march.png",
+          "fire": "generated_8068c465fbeb5109-variant-fire.png",
+          "melee": "generated_8068c465fbeb5109-variant-melee.png",
+          "run": "generated_8068c465fbeb5109-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_8068c465fbeb5109-fire.png",
+      "march": "generated_8068c465fbeb5109.png",
+      "melee": "generated_8068c465fbeb5109-melee.png",
+      "run": "generated_8068c465fbeb5109-run.png"
+    }
+  },
+  "generated_5d8b9674cabb26da": {
+    "id": "generated_5d8b9674cabb26da",
+    "description": "1241, Kingdom of Hungary, royal escort of Béla IV: mounted knight. Iron kettle hat or helm over mail coif; plain dark surcoat over mail; mail leggings; leather boots with spurs; sword belt. Lance, straight sword, shield without insignia. Saddled riding horse.",
+    "display_name": "Kỵ sĩ hộ giá Hungary",
+    "years": [
+      1241,
+      1241
+    ],
+    "views": {
+      "side": "generated_5d8b9674cabb26da.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_5d8b9674cabb26da-variant-march.png",
+          "melee": "generated_5d8b9674cabb26da-variant-melee.png",
+          "run": "generated_5d8b9674cabb26da-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_5d8b9674cabb26da-melee.png",
+      "march": "generated_5d8b9674cabb26da.png",
+      "run": "generated_5d8b9674cabb26da-run.png"
+    }
+  },
+  "generated_9c0e3a89382e278e": {
+    "id": "generated_9c0e3a89382e278e",
+    "description": "Spring 1242, Mongol Empire, withdrawal from Europe: horse archer. Fur-trimmed felt cap; brown wrap-over deel; leather lamellar; loose trousers; leather boots; belt with quiver and bowcase. Composite bow, sabre. Steppe horse with high saddle and travel packs.",
+    "display_name": "Kỵ cung Mông Cổ rút quân",
+    "years": [
+      1242,
+      1242
+    ],
+    "views": {
+      "side": "generated_9c0e3a89382e278e.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_9c0e3a89382e278e-variant-march.png",
+          "fire": "generated_9c0e3a89382e278e-variant-fire.png",
+          "melee": "generated_9c0e3a89382e278e-variant-melee.png",
+          "run": "generated_9c0e3a89382e278e-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_9c0e3a89382e278e-fire.png",
+      "march": "generated_9c0e3a89382e278e.png",
+      "melee": "generated_9c0e3a89382e278e-melee.png",
+      "run": "generated_9c0e3a89382e278e-run.png"
+    }
+  },
+  "generated_23aec9aaeebce88b": {
+    "id": "generated_23aec9aaeebce88b",
+    "description": "1250s, Mongol Empire, Hulagu's western expedition: armored cavalryman. Iron helmet with neck guard; dark blue wrap-over deel; iron-and-leather lamellar; loose trousers; leather boots; weapon belt. Composite bow, sabre. Steppe horse with high saddle.",
+    "display_name": "Kỵ binh của Hulagu",
+    "years": [
+      1251,
+      1251
+    ],
+    "views": {
+      "side": "generated_23aec9aaeebce88b.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_23aec9aaeebce88b-variant-march.png",
+          "fire": "generated_23aec9aaeebce88b-variant-fire.png",
+          "melee": "generated_23aec9aaeebce88b-variant-melee.png",
+          "run": "generated_23aec9aaeebce88b-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_23aec9aaeebce88b-fire.png",
+      "march": "generated_23aec9aaeebce88b.png",
+      "melee": "generated_23aec9aaeebce88b-melee.png",
+      "run": "generated_23aec9aaeebce88b-run.png"
+    }
+  },
+  "generated_d1f96a3a44c65020": {
+    "id": "generated_d1f96a3a44c65020",
+    "description": "1256, Mongol Empire under Hulagu, Alamut mountain campaign: dismounted warrior. Iron helmet with leather neck guard; brown deel; lamellar cuirass; loose trousers; sturdy leather boots; belt with quiver. Composite bow, sabre, round shield.",
+    "display_name": "Chiến binh Mông Cổ vùng núi",
+    "years": [
+      1256,
+      1256
+    ],
+    "views": {
+      "side": "generated_d1f96a3a44c65020.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_d1f96a3a44c65020-variant-march.png",
+          "fire": "generated_d1f96a3a44c65020-variant-fire.png",
+          "melee": "generated_d1f96a3a44c65020-variant-melee.png",
+          "run": "generated_d1f96a3a44c65020-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_d1f96a3a44c65020-fire.png",
+      "march": "generated_d1f96a3a44c65020.png",
+      "melee": "generated_d1f96a3a44c65020-melee.png",
+      "run": "generated_d1f96a3a44c65020-run.png"
+    }
+  },
+  "generated_5621b2ae911f2ab4": {
+    "id": "generated_5621b2ae911f2ab4",
+    "description": "1260, Mongol Ilkhanate forces of Hulagu, eastward withdrawal from Syria: cavalryman. Iron helmet or felt cap; tan wrap-over deel; lamellar cuirass; loose trousers; leather boots; belt with quiver. Composite bow, sabre. Steppe horse with high saddle.",
+    "display_name": "Kỵ binh Hulagu",
+    "years": [
+      1260,
+      1260
+    ],
+    "views": {
+      "side": "generated_5621b2ae911f2ab4.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_5621b2ae911f2ab4-variant-march.png",
+          "fire": "generated_5621b2ae911f2ab4-variant-fire.png",
+          "melee": "generated_5621b2ae911f2ab4-variant-melee.png",
+          "run": "generated_5621b2ae911f2ab4-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_5621b2ae911f2ab4-fire.png",
+      "march": "generated_5621b2ae911f2ab4.png",
+      "melee": "generated_5621b2ae911f2ab4-melee.png",
+      "run": "generated_5621b2ae911f2ab4-run.png"
+    }
+  },
+  "generated_1224cfecf26c146b": {
+    "id": "generated_1224cfecf26c146b",
+    "description": "September 1260, Mongol army in Syria under Kitbuqa, Ayn Jalut: horse archer. Iron helmet with neck guard; dark brown deel; lamellar cuirass; loose trousers; leather boots; belt with quiver and bowcase. Composite bow, sabre. Steppe horse with high saddle.",
+    "display_name": "Kỵ cung Mông Cổ",
+    "years": [
+      1260,
+      1260
+    ],
+    "views": {
+      "side": "generated_1224cfecf26c146b.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_1224cfecf26c146b-variant-march.png",
+          "fire": "generated_1224cfecf26c146b-variant-fire.png",
+          "melee": "generated_1224cfecf26c146b-variant-melee.png",
+          "run": "generated_1224cfecf26c146b-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_1224cfecf26c146b-fire.png",
+      "march": "generated_1224cfecf26c146b.png",
+      "melee": "generated_1224cfecf26c146b-melee.png",
+      "run": "generated_1224cfecf26c146b-run.png"
+    }
+  },
+  "generated_e775655a98a420b5": {
+    "id": "generated_e775655a98a420b5",
+    "description": "1260, Mongol forces of Kublai, war against Ariq Böke: horse archer. Fur-trimmed cap; dark blue deel; lamellar cuirass; loose trousers; leather boots; belt with quiver. Composite bow, sabre. Steppe horse with high saddle.",
+    "display_name": "Kỵ binh của Hốt Tất Liệt",
+    "years": [
+      1260,
+      1260
+    ],
+    "views": {
+      "side": "generated_e775655a98a420b5.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_e775655a98a420b5-variant-march.png",
+          "fire": "generated_e775655a98a420b5-variant-fire.png",
+          "melee": "generated_e775655a98a420b5-variant-melee.png",
+          "run": "generated_e775655a98a420b5-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_e775655a98a420b5-fire.png",
+      "march": "generated_e775655a98a420b5.png",
+      "melee": "generated_e775655a98a420b5-melee.png",
+      "run": "generated_e775655a98a420b5-run.png"
+    }
+  },
+  "generated_d50879ca842e259c": {
+    "id": "generated_d50879ca842e259c",
+    "description": "1264, Mongol forces of Ariq Böke: weary mounted warrior. Fur hat with ear flaps; worn brown deel; light leather lamellar; loose trousers; leather boots; belt with cased composite bow and quiver. Thin steppe horse with high saddle.",
+    "display_name": "Kỵ binh của A Lý Bất Ca",
+    "years": [
+      1264,
+      1264
+    ],
+    "views": {
+      "side": "generated_d50879ca842e259c.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_d50879ca842e259c-variant-march.png",
+          "fire": "generated_d50879ca842e259c-variant-fire.png",
+          "run": "generated_d50879ca842e259c-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_d50879ca842e259c-fire.png",
+      "march": "generated_d50879ca842e259c.png",
+      "run": "generated_d50879ca842e259c-run.png"
+    }
+  },
+  "generated_4b63fb7a05455885": {
+    "id": "generated_4b63fb7a05455885",
+    "description": "November 1274, Yuan invasion force, Hakata Bay: infantry archer. Rounded iron helmet with neck guard; dark padded coat; leather or iron lamellar; trousers; leather boots; waist belt with quiver. Composite bow; ceramic or iron-cased explosive bombs as supporting equipment.",
+    "display_name": "Cung binh quân Nguyên",
+    "years": [
+      1274,
+      1274
+    ],
+    "views": {
+      "side": "generated_4b63fb7a05455885.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_4b63fb7a05455885-variant-march.png",
+          "fire": "generated_4b63fb7a05455885-variant-fire.png",
+          "run": "generated_4b63fb7a05455885-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_4b63fb7a05455885-fire.png",
+      "march": "generated_4b63fb7a05455885.png",
+      "run": "generated_4b63fb7a05455885-run.png"
+    }
+  },
+  "generated_7f7ff7a9ed65f820": {
+    "id": "generated_7f7ff7a9ed65f820",
+    "description": "1281, Kamakura Japan, Hakata Bay defence: samurai archer. Kabuto with broad neck guard; dark hitatare under lacquered lamellar ō-yoroi or dō-maru; bound hakama; straw sandals or fur riding shoes; waist sash with quiver. Asymmetrical yumi longbow, tachi sword. No crest.",
+    "display_name": "Samurai phòng thủ Hakata",
+    "years": [
+      1281,
+      1281
+    ],
+    "views": {
+      "side": "generated_7f7ff7a9ed65f820.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_7f7ff7a9ed65f820-variant-march.png",
+          "fire": "generated_7f7ff7a9ed65f820-variant-fire.png",
+          "melee": "generated_7f7ff7a9ed65f820-variant-melee.png",
+          "run": "generated_7f7ff7a9ed65f820-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_7f7ff7a9ed65f820-fire.png",
+      "march": "generated_7f7ff7a9ed65f820.png",
+      "melee": "generated_7f7ff7a9ed65f820-melee.png",
+      "run": "generated_7f7ff7a9ed65f820-run.png"
+    }
+  },
+  "generated_76dcff807ddb492b": {
+    "id": "generated_76dcff807ddb492b",
+    "description": "January 1258, Mongol army under Uriyangkhadai from Yunnan: cavalryman. Iron helmet with leather neck guard; brown wrap-over deel; lamellar cuirass; loose trousers; leather boots; belt with quiver. Composite bow, sabre. Steppe horse with high saddle.",
+    "display_name": "Kỵ binh Mông Cổ",
+    "years": [
+      1258,
+      1258
+    ],
+    "views": {
+      "side": "generated_76dcff807ddb492b.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_76dcff807ddb492b-variant-march.png",
+          "fire": "generated_76dcff807ddb492b-variant-fire.png",
+          "melee": "generated_76dcff807ddb492b-variant-melee.png",
+          "run": "generated_76dcff807ddb492b-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_76dcff807ddb492b-fire.png",
+      "march": "generated_76dcff807ddb492b.png",
+      "melee": "generated_76dcff807ddb492b-melee.png",
+      "run": "generated_76dcff807ddb492b-run.png"
+    }
+  },
+  "generated_747bd2f3cd9d4cdc": {
+    "id": "generated_747bd2f3cd9d4cdc",
+    "description": "1258, Mongol army withdrawing from Đại Việt: horse archer. Iron helmet or felt cap; tan wrap-over deel; light lamellar; loose trousers; leather boots; belt with quiver. Composite bow, sabre. Steppe horse with high saddle.",
+    "display_name": "Kỵ binh Mông Cổ rút lui",
+    "years": [
+      1258,
+      1258
+    ],
+    "views": {
+      "side": "generated_747bd2f3cd9d4cdc.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_747bd2f3cd9d4cdc-variant-march.png",
+          "fire": "generated_747bd2f3cd9d4cdc-variant-fire.png",
+          "melee": "generated_747bd2f3cd9d4cdc-variant-melee.png",
+          "run": "generated_747bd2f3cd9d4cdc-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_747bd2f3cd9d4cdc-fire.png",
+      "march": "generated_747bd2f3cd9d4cdc.png",
+      "melee": "generated_747bd2f3cd9d4cdc-melee.png",
+      "run": "generated_747bd2f3cd9d4cdc-run.png"
+    }
+  },
+  "generated_19c9822c9c59b375": {
+    "id": "generated_19c9822c9c59b375",
+    "description": "1285, Yuan army under Toghon, invasion of Đại Việt: infantryman. Iron helmet with neck guard; dark blue knee-length coat; lamellar cuirass; trousers; leather boots; waist belt. Spear, sabre and shield.",
+    "display_name": "Bộ binh quân Nguyên",
+    "years": [
+      1285,
+      1285
+    ],
+    "views": {
+      "side": "generated_19c9822c9c59b375.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_19c9822c9c59b375-variant-march.png",
+          "run": "generated_19c9822c9c59b375-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_19c9822c9c59b375-melee.png",
+      "march": "generated_19c9822c9c59b375.png",
+      "run": "generated_19c9822c9c59b375-run.png"
+    }
+  },
+  "generated_707f74100fce0e96": {
+    "id": "generated_707f74100fce0e96",
+    "description": "1285, Đại Việt Trần dynasty, withdrawal from Thăng Long: infantryman. Simple conical helmet or head wrap; dark brown tunic; light leather armor; short trousers; bare feet; cloth sash. Spear and shield. Cautious reconstruction.",
+    "display_name": "Quân nhà Trần",
+    "years": [
+      1285,
+      1285
+    ],
+    "views": {
+      "side": "generated_707f74100fce0e96.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_707f74100fce0e96-variant-march.png",
+          "melee": "generated_707f74100fce0e96-variant-melee.png",
+          "run": "generated_707f74100fce0e96-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_707f74100fce0e96-melee.png",
+      "march": "generated_707f74100fce0e96.png",
+      "run": "generated_707f74100fce0e96-run.png"
+    }
+  },
+  "generated_185def74d370ab3a": {
+    "id": "generated_185def74d370ab3a",
+    "description": "1285, Yuan forces of Toghon retreating from Đại Việt: cavalryman. Iron helmet with neck guard; dark brown coat; lamellar cuirass; trousers; leather boots; belt with quiver. Composite bow, sabre. Saddled horse with stirrups.",
+    "display_name": "Kỵ binh quân Nguyên",
+    "years": [
+      1285,
+      1285
+    ],
+    "views": {
+      "side": "generated_185def74d370ab3a.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_185def74d370ab3a-variant-march.png",
+          "fire": "generated_185def74d370ab3a-variant-fire.png",
+          "melee": "generated_185def74d370ab3a-variant-melee.png",
+          "run": "generated_185def74d370ab3a-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_185def74d370ab3a-fire.png",
+      "march": "generated_185def74d370ab3a.png",
+      "melee": "generated_185def74d370ab3a-melee.png",
+      "run": "generated_185def74d370ab3a-run.png"
+    }
+  },
+  "generated_096ae7d9d686c7fd": {
+    "id": "generated_096ae7d9d686c7fd",
+    "description": "1287–1288, Yuan army entering Thăng Long: infantry spearman. Iron helmet with neck protection; dark blue coat; lamellar armor; trousers; leather boots; waist belt. Spear and shield, sabre at side.",
+    "display_name": "Giáo binh quân Nguyên",
+    "years": [
+      1287,
+      1287
+    ],
+    "views": {
+      "side": "generated_096ae7d9d686c7fd.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_096ae7d9d686c7fd-variant-march.png",
+          "melee": "generated_096ae7d9d686c7fd-variant-melee.png",
+          "run": "generated_096ae7d9d686c7fd-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_096ae7d9d686c7fd-melee.png",
+      "march": "generated_096ae7d9d686c7fd.png",
+      "run": "generated_096ae7d9d686c7fd-run.png"
+    }
+  },
+  "generated_7eda3a8a58e3d6a2": {
+    "id": "generated_7eda3a8a58e3d6a2",
+    "description": "1288, Đại Việt Trần river fleet, Bạch Đằng: small wooden oared war boat, low-draught hull, rowers and standing spearmen and archers in simple helmets or head wraps, dark tunics and light armor; spears, bows and shields. No flags with insignia. Hull details are a cautious reconstruction.",
+    "display_name": "Thuyền chiến nhà Trần",
+    "years": [
+      1288,
+      1288
+    ],
+    "views": {
+      "side": "generated_7eda3a8a58e3d6a2.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_7eda3a8a58e3d6a2-variant-march.png",
+          "fire": "generated_7eda3a8a58e3d6a2-variant-fire.png",
+          "melee": "generated_7eda3a8a58e3d6a2-variant-melee.png",
+          "run": "generated_7eda3a8a58e3d6a2-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_7eda3a8a58e3d6a2-fire.png",
+      "march": "generated_7eda3a8a58e3d6a2.png",
+      "melee": "generated_7eda3a8a58e3d6a2-melee.png",
+      "run": "generated_7eda3a8a58e3d6a2-run.png"
+    }
+  },
+  "generated_454c606edd64b157": {
+    "id": "generated_454c606edd64b157",
+    "description": "1288, Yuan army of Toghon, overland retreat: infantryman. Iron helmet with neck guard; worn dark coat; lamellar cuirass; trousers; leather boots; waist belt. Spear and sabre.",
+    "display_name": "Tàn quân Nguyên",
+    "years": [
+      1288,
+      1288
+    ],
+    "views": {
+      "side": "generated_454c606edd64b157.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_454c606edd64b157-variant-march.png",
+          "melee": "generated_454c606edd64b157-variant-melee.png",
+          "run": "generated_454c606edd64b157-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_454c606edd64b157-melee.png",
+      "march": "generated_454c606edd64b157.png",
+      "run": "generated_454c606edd64b157-run.png"
+    }
+  },
+  "generated_d748b5eb08bc3a30": {
+    "id": "generated_d748b5eb08bc3a30",
+    "description": "1294, Mongol Empire: fast mounted warrior. Fur-trimmed felt cap; blue wrap-over deel; light leather lamellar; loose trousers; leather boots; belt with quiver and bowcase. Composite bow, sabre. Steppe horse with high saddle and stirrups.",
+    "display_name": "Kỵ binh nhanh Mông Cổ",
+    "years": [
+      1294,
+      1294
+    ],
+    "views": {
+      "side": "generated_d748b5eb08bc3a30.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_d748b5eb08bc3a30-variant-march.png",
+          "fire": "generated_d748b5eb08bc3a30-variant-fire.png",
+          "melee": "generated_d748b5eb08bc3a30-variant-melee.png",
+          "run": "generated_d748b5eb08bc3a30-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_d748b5eb08bc3a30-fire.png",
+      "march": "generated_d748b5eb08bc3a30.png",
+      "melee": "generated_d748b5eb08bc3a30-melee.png",
+      "run": "generated_d748b5eb08bc3a30-run.png"
+    }
+  },
+  "generated_09e1c6169027cc94": {
+    "id": "generated_09e1c6169027cc94",
+    "description": "Early 13th century (Western Xia wars), Mongol Empire: horse archer. Iron helmet or fur cap; brown wrap-over deel; leather lamellar; loose trousers; leather boots; belt with quiver. Composite bow, sabre. Steppe horse with high saddle.",
+    "display_name": "Kỵ cung Mông Cổ",
+    "years": [
+      1227,
+      1227
+    ],
+    "views": {
+      "side": "generated_09e1c6169027cc94.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_09e1c6169027cc94-variant-march.png",
+          "fire": "generated_09e1c6169027cc94-variant-fire.png",
+          "melee": "generated_09e1c6169027cc94-variant-melee.png",
+          "run": "generated_09e1c6169027cc94-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_09e1c6169027cc94-fire.png",
+      "march": "generated_09e1c6169027cc94.png",
+      "melee": "generated_09e1c6169027cc94-melee.png",
+      "run": "generated_09e1c6169027cc94-run.png"
+    }
+  },
+  "generated_b124f5388767e756": {
+    "id": "generated_b124f5388767e756",
+    "description": "1211, Jurchen Jin dynasty, Yehuling: line infantryman. Iron helmet with neck protection; dark red-brown coat; iron lamellar cuirass with shoulder guards; trousers; leather boots; waist belt. Long spear and shield. No insignia.",
+    "display_name": "Bộ binh nhà Kim",
+    "years": [
+      1211,
+      1211
+    ],
+    "views": {
+      "side": "generated_b124f5388767e756.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_b124f5388767e756-variant-march.png",
+          "melee": "generated_b124f5388767e756-variant-melee.png",
+          "run": "generated_b124f5388767e756-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_b124f5388767e756-melee.png",
+      "march": "generated_b124f5388767e756.png",
+      "run": "generated_b124f5388767e756-run.png"
+    }
+  },
+  "generated_6fa6a63c14de7d5e": {
+    "id": "generated_6fa6a63c14de7d5e",
+    "description": "1221, Khwarezmian forces of Jalal al-Din, Afghanistan: cavalryman. Conical iron helmet with mail neck guard; dark green long coat; mail or lamellar armor; trousers; leather riding boots; sword belt. Curved or straight sword, lance, round shield. Saddled horse with stirrups.",
+    "display_name": "Kỵ binh Khwarezm",
+    "years": [
+      1221,
+      1221
+    ],
+    "views": {
+      "side": "generated_6fa6a63c14de7d5e.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_6fa6a63c14de7d5e-variant-march.png",
+          "melee": "generated_6fa6a63c14de7d5e-variant-melee.png",
+          "run": "generated_6fa6a63c14de7d5e-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_6fa6a63c14de7d5e-melee.png",
+      "march": "generated_6fa6a63c14de7d5e.png",
+      "run": "generated_6fa6a63c14de7d5e-run.png"
+    }
+  },
+  "generated_cc3f9d54f00b185b": {
+    "id": "generated_cc3f9d54f00b185b",
+    "description": "1221, Khwarezmian cavalry of Jalal al-Din, Indus: armored horseman. Conical iron helmet with mail aventail; deep red long coat; mail armor; trousers; leather boots; sword belt. Sword and round shield. Horse with saddle, stirrups and bridle.",
+    "display_name": "Kỵ binh Khwarezm",
+    "years": [
+      1221,
+      1221
+    ],
+    "views": {
+      "side": "generated_cc3f9d54f00b185b.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_cc3f9d54f00b185b-variant-march.png",
+          "melee": "generated_cc3f9d54f00b185b-variant-melee.png",
+          "run": "generated_cc3f9d54f00b185b-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_cc3f9d54f00b185b-melee.png",
+      "march": "generated_cc3f9d54f00b185b.png",
+      "run": "generated_cc3f9d54f00b185b-run.png"
+    }
+  },
+  "generated_381b3db080e7f65b": {
+    "id": "generated_381b3db080e7f65b",
+    "description": "April 1241, Silesian Polish forces of Duke Henry II, Legnica: mounted knight. Flat-topped great helm or kettle hat over mail coif; long plain surcoat over mail hauberk; mail leggings; leather shoes with spurs; sword belt. Couched lance, straight sword, heater shield without insignia. Horse with high-cantled war saddle.",
+    "display_name": "Hiệp sĩ Silesia",
+    "years": [
+      1241,
+      1241
+    ],
+    "views": {
+      "side": "generated_381b3db080e7f65b.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_381b3db080e7f65b-variant-march.png",
+          "melee": "generated_381b3db080e7f65b-variant-melee.png",
+          "run": "generated_381b3db080e7f65b-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_381b3db080e7f65b-melee.png",
+      "march": "generated_381b3db080e7f65b.png",
+      "run": "generated_381b3db080e7f65b-run.png"
+    }
+  },
+  "generated_ef2ca5f245d2e5fd": {
+    "id": "generated_ef2ca5f245d2e5fd",
+    "description": "1260, Mamluk Sultanate of Egypt, Ayn Jalut: armored cavalryman. Iron helmet with mail neck guard, optionally wrapped with cloth; ochre-yellow long coat; mail or lamellar armor; trousers; leather riding boots; sword belt. Lance, sword, composite bow, round shield. Horse with saddle and stirrups.",
+    "display_name": "Kỵ binh Mamluk",
+    "years": [
+      1260,
+      1260
+    ],
+    "views": {
+      "side": "generated_ef2ca5f245d2e5fd.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_ef2ca5f245d2e5fd-variant-march.png",
+          "fire": "generated_ef2ca5f245d2e5fd-variant-fire.png",
+          "melee": "generated_ef2ca5f245d2e5fd-variant-melee.png",
+          "run": "generated_ef2ca5f245d2e5fd-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_ef2ca5f245d2e5fd-fire.png",
+      "march": "generated_ef2ca5f245d2e5fd.png",
+      "melee": "generated_ef2ca5f245d2e5fd-melee.png",
+      "run": "generated_ef2ca5f245d2e5fd-run.png"
+    }
+  },
+  "generated_e4930645bd2f10d4": {
+    "id": "generated_e4930645bd2f10d4",
+    "description": "January 1258, Đại Việt Trần dynasty: infantry spearman. Simple conical or rounded helmet; dark brown knee-length tunic; light leather armor; short trousers; bare feet; cloth waist sash. Spear and shield. Details are a cautious reconstruction.",
+    "display_name": "Bộ binh nhà Trần",
+    "years": [
+      1258,
+      1258
+    ],
+    "views": {
+      "side": "generated_e4930645bd2f10d4.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_e4930645bd2f10d4-variant-march.png",
+          "melee": "generated_e4930645bd2f10d4-variant-melee.png",
+          "run": "generated_e4930645bd2f10d4-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_e4930645bd2f10d4-melee.png",
+      "march": "generated_e4930645bd2f10d4.png",
+      "run": "generated_e4930645bd2f10d4-run.png"
+    }
+  },
+  "generated_03c26267a1353dc4": {
+    "id": "generated_03c26267a1353dc4",
+    "description": "Period: 1174, Mongolian steppe, before the Mongol Empire. Faction: Mongol-speaking steppe nomads, representing Jebe's background (not a verified portrait of Jebe or a unit of the later imperial army). Light mounted archer with a fur-trimmed felt cap, muted brown wrap-front long felt coat, no body armor, loose trousers, soft leather boots and a leather belt. Primary weapon: composite recurve bow with a belt-hung quiver of arrows. Small steppe horse with a wooden-framed saddle, stirrups and plain leather bridle. No insignia. Clothing colour and cut are a conservative period reconstruction.",
+    "display_name": "Kỵ cung thảo nguyên Mông Cổ",
+    "years": [
+      1174,
+      1174
+    ],
+    "views": {
+      "side": "generated_03c26267a1353dc4.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_03c26267a1353dc4-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_e26f5ab5454f59e1": {
+    "id": "generated_e26f5ab5454f59e1",
+    "description": "February 1916, French territorial (reservist) fortress artillerymen, middle-aged, at Douaumont. Adrian M1915 helmet, horizon-blue greatcoat and trousers, dark puttees, brown ankle boots, leather belt and pouches. No body armor. Berthier carbine.",
+    "display_name": "Pháo thủ dự bị Pháp",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_e26f5ab5454f59e1.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_e26f5ab5454f59e1-variant-march.png",
+          "fire": "generated_e26f5ab5454f59e1-variant-fire.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_e26f5ab5454f59e1-fire.png",
+      "march": "generated_e26f5ab5454f59e1.png"
+    }
+  },
+  "generated_63555a100503c3ce": {
+    "id": "generated_63555a100503c3ce",
+    "description": "Autumn 1915 offensive, French line infantry. Adrian M1915 helmet, horizon-blue greatcoat and trousers, puttees, brown ankle boots, leather belt, cartridge pouches and haversack. No body armor. Lebel M1886/93 rifle with bayonet.",
+    "display_name": "Bộ binh Pháp 1915",
+    "years": [
+      1915,
+      1915
+    ],
+    "views": {
+      "side": "generated_63555a100503c3ce.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_63555a100503c3ce-fire.png",
+      "march": "generated_63555a100503c3ce.png",
+      "melee": "generated_63555a100503c3ce-melee.png",
+      "run": "generated_63555a100503c3ce-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "fire": "generated_63555a100503c3ce-variant-fire.png",
+          "march": "generated_63555a100503c3ce-variant-march.png",
+          "melee": "generated_63555a100503c3ce-variant-melee.png",
+          "run": "generated_63555a100503c3ce-variant-run.png"
+        }
+      }
+    ]
+  },
+  "generated_6cb782c2c35cf853": {
+    "id": "generated_6cb782c2c35cf853",
+    "description": "January 1916, German heavy artillery moving west towards Verdun: 21 cm Mörser 10 howitzer in field-grey paint on large spoked wheels, in travelling order, drawn by a heavy horse team with leather harness. Crew in field-grey greatcoats, covered Pickelhauben and leather marching boots, on a snowy road.",
+    "display_name": "Pháo hạng nặng Đức",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_6cb782c2c35cf853.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_6cb782c2c35cf853-variant-march.png",
+          "fire": "generated_6cb782c2c35cf853-variant-fire.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_6cb782c2c35cf853-fire.png",
+      "march": "generated_6cb782c2c35cf853.png"
+    }
+  },
+  "generated_b06295088f762b86": {
+    "id": "generated_b06295088f762b86",
+    "description": "1914 German 42 cm M-Gerät 'Big Bertha' siege howitzer: short, very thick barrel, curved gun shield, steel wheels fitted with articulated ground plates, rear spade, shell-hoisting crane, grey paint. Crew in field-grey uniforms and soft field caps.",
+    "display_name": "Lựu pháo Big Bertha",
+    "years": [
+      1914,
+      1914
+    ],
+    "views": {
+      "side": "generated_b06295088f762b86.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_b06295088f762b86-variant-march.png",
+          "fire": "generated_b06295088f762b86-variant-fire.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_b06295088f762b86-fire.png",
+      "march": "generated_b06295088f762b86.png"
+    }
+  },
+  "generated_1ffb0afbf74bac27": {
+    "id": "generated_1ffb0afbf74bac27",
+    "description": "February 1916, French chasseurs à pied sheltering under bombardment. Adrian M1915 helmet, horizon-blue greatcoat, iron blue-grey trousers, puttees, ankle boots, leather belt and pouches. No body armor. Berthier rifle.",
+    "display_name": "Khinh binh Pháp",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_1ffb0afbf74bac27.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_1ffb0afbf74bac27-variant-march.png",
+          "fire": "generated_1ffb0afbf74bac27-variant-fire.png",
+          "run": "generated_1ffb0afbf74bac27-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_1ffb0afbf74bac27-fire.png",
+      "march": "generated_1ffb0afbf74bac27.png",
+      "run": "generated_1ffb0afbf74bac27-run.png"
+    }
+  },
+  "generated_578662f7ba9d969d": {
+    "id": "generated_578662f7ba9d969d",
+    "description": "1916, French infantry officer and small withdrawal party. Adrian M1915 helmets, horizon-blue greatcoats and trousers, puttees or officer's leather leggings, brown footwear, leather belts. No body armor. Men carry Berthier or Lebel rifles; officer carries a revolver.",
+    "display_name": "Bộ binh Pháp rút lui",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_578662f7ba9d969d.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_578662f7ba9d969d-variant-march.png",
+          "fire": "generated_578662f7ba9d969d-variant-fire.png",
+          "run": "generated_578662f7ba9d969d-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_578662f7ba9d969d-fire.png",
+      "march": "generated_578662f7ba9d969d.png",
+      "run": "generated_578662f7ba9d969d-run.png"
+    }
+  },
+  "generated_8b10de320f3ef674": {
+    "id": "generated_8b10de320f3ef674",
+    "description": "25 February 1916, German pioneer (engineer) squad at the Douaumont moat. Cloth-covered Pickelhaube, field-grey tunic and trousers, leather marching boots, leather belt and ammunition pouches, entrenching tools and wire cutters. No body armor. Kar98a carbine.",
+    "display_name": "Công binh Đức",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_8b10de320f3ef674.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_8b10de320f3ef674-variant-march.png",
+          "run": "generated_8b10de320f3ef674-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_8b10de320f3ef674-run.png"
+    }
+  },
+  "generated_fe39026ccd63bef0": {
+    "id": "generated_fe39026ccd63bef0",
+    "description": "1916 German officer carrying a report at headquarters. Field-grey peaked service cap, field-grey tunic and breeches, leather boots or leggings, leather belt. No body armor. Holstered pistol.",
+    "display_name": "Sĩ quan liên lạc Đức",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_fe39026ccd63bef0.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_fe39026ccd63bef0-variant-march.png",
+          "fire": "generated_fe39026ccd63bef0-variant-fire.png",
+          "run": "generated_fe39026ccd63bef0-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_fe39026ccd63bef0-fire.png",
+      "march": "generated_fe39026ccd63bef0.png",
+      "run": "generated_fe39026ccd63bef0-run.png"
+    }
+  },
+  "generated_f9fcc4f7dcab672d": {
+    "id": "generated_f9fcc4f7dcab672d",
+    "description": "Late February 1916, French general at Souilly headquarters. Horizon-blue general's kepi, long horizon-blue greatcoat, breeches, polished leather leggings and boots. No body armor and no displayed primary weapon.",
+    "display_name": "Tướng Pétain",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_f9fcc4f7dcab672d.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_f9fcc4f7dcab672d-variant-march.png",
+          "run": "generated_f9fcc4f7dcab672d-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_f9fcc4f7dcab672d-run.png"
+    }
+  },
+  "generated_b2008aac553a77c7": {
+    "id": "generated_b2008aac553a77c7",
+    "description": "1916 Verdun front, German 15 cm sFH 13 heavy howitzer being dragged through deep mud: spoked wheels, box trail, field-grey paint, limber and heavy horse team with leather harness. Crew in field-grey uniforms, soft caps or covered helmets and marching boots.",
+    "display_name": "Pháo binh Đức",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_b2008aac553a77c7.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_b2008aac553a77c7-variant-march.png",
+          "fire": "generated_b2008aac553a77c7-variant-fire.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_b2008aac553a77c7-fire.png",
+      "march": "generated_b2008aac553a77c7.png"
+    }
+  },
+  "generated_a96018c9fcba8768": {
+    "id": "generated_a96018c9fcba8768",
+    "description": "1916 French Berliet CBA military truck on the Bar-le-Duc to Verdun road: squared bonnet, open-sided cab with roof, wooden cargo bed with canvas tilt, chain drive, solid rubber tyres, muted blue-grey military paint, carrying men and supplies.",
+    "display_name": "Xe tải Berliet Pháp",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_a96018c9fcba8768.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_a96018c9fcba8768-variant-march.png",
+          "run": "generated_a96018c9fcba8768-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_a96018c9fcba8768-run.png"
+    }
+  },
+  "generated_dec7439f212ae9e8": {
+    "id": "generated_dec7439f212ae9e8",
+    "description": "Late February 1916 French Berliet CBA truck convoy on a thawing, muddy road: squared bonnet, open-sided cab, canvas-covered wooden cargo bed, chain drive, solid rubber tyres, blue-grey paint. Road-repair soldiers with shovels alongside.",
+    "display_name": "Đoàn xe tải Pháp",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_dec7439f212ae9e8.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_dec7439f212ae9e8-variant-march.png",
+          "run": "generated_dec7439f212ae9e8-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_dec7439f212ae9e8-run.png"
+    }
+  },
+  "generated_22abc4e78254d5c2": {
+    "id": "generated_22abc4e78254d5c2",
+    "description": "1916 French infantry rotating through Verdun. Adrian M1915 helmet, horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt, pouches and full pack. No body armor. Lebel or Berthier rifle.",
+    "display_name": "Sư đoàn bộ binh Pháp",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_22abc4e78254d5c2.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_22abc4e78254d5c2-variant-march.png",
+          "fire": "generated_22abc4e78254d5c2-variant-fire.png",
+          "run": "generated_22abc4e78254d5c2-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_22abc4e78254d5c2-fire.png",
+      "march": "generated_22abc4e78254d5c2.png",
+      "run": "generated_22abc4e78254d5c2-run.png"
+    }
+  },
+  "generated_88174b481e6096c5": {
+    "id": "generated_88174b481e6096c5",
+    "description": "1916 young French infantry riding to Verdun in an open truck. Adrian M1915 helmet, horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt and pouches. No body armor. Lebel or Berthier rifle.",
+    "display_name": "Lính trẻ Pháp",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_88174b481e6096c5.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_88174b481e6096c5-variant-march.png",
+          "fire": "generated_88174b481e6096c5-variant-fire.png",
+          "run": "generated_88174b481e6096c5-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_88174b481e6096c5-fire.png",
+      "march": "generated_88174b481e6096c5.png",
+      "run": "generated_88174b481e6096c5-run.png"
+    }
+  },
+  "generated_565eb601ecc64817": {
+    "id": "generated_565eb601ecc64817",
+    "description": "1916 French 155 mm heavy gun on the hills west of the Meuse: long steel barrel, large spoked wheels, heavy trail, blue-grey paint. Crew in Adrian helmets, horizon-blue uniforms and puttees.",
+    "display_name": "Pháo binh Pháp",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_565eb601ecc64817.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_565eb601ecc64817-fire.png",
+      "march": "generated_565eb601ecc64817.png",
+      "run": "generated_565eb601ecc64817-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "fire": "generated_565eb601ecc64817-variant-fire.png",
+          "march": "generated_565eb601ecc64817-variant-march.png",
+          "run": "generated_565eb601ecc64817-variant-run.png"
+        }
+      }
+    ]
+  },
+  "generated_a924fd0519c38dd7": {
+    "id": "generated_a924fd0519c38dd7",
+    "description": "March 1916 French infantry defending the hills west of the Meuse. Adrian M1915 helmet, horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt and pouches. No body armor. Lebel rifle.",
+    "display_name": "Quân phòng thủ Pháp",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_a924fd0519c38dd7.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_a924fd0519c38dd7-variant-march.png",
+          "fire": "generated_a924fd0519c38dd7-variant-fire.png",
+          "run": "generated_a924fd0519c38dd7-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_a924fd0519c38dd7-fire.png",
+      "march": "generated_a924fd0519c38dd7.png",
+      "run": "generated_a924fd0519c38dd7-run.png"
+    }
+  },
+  "generated_c48f5f8268e1f77f": {
+    "id": "generated_c48f5f8268e1f77f",
+    "description": "1916 French infantry enduring shellfire on Hill 304. Adrian M1915 helmet, mud-stained horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt and pouches. No body armor. Lebel rifle.",
+    "display_name": "Lính Pháp trên đồi 304",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_c48f5f8268e1f77f.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_c48f5f8268e1f77f-fire.png",
+      "march": "generated_c48f5f8268e1f77f.png",
+      "run": "generated_c48f5f8268e1f77f-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "fire": "generated_c48f5f8268e1f77f-variant-fire.png",
+          "march": "generated_c48f5f8268e1f77f-variant-march.png",
+          "run": "generated_c48f5f8268e1f77f-variant-run.png"
+        }
+      }
+    ]
+  },
+  "generated_49f23ba6c1a7fa65": {
+    "id": "generated_49f23ba6c1a7fa65",
+    "description": "April 1916 French infantry defending both banks of the Meuse. Adrian M1915 helmet, horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt and pouches. No body armor. Lebel or Berthier rifle.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_49f23ba6c1a7fa65.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_49f23ba6c1a7fa65-variant-march.png",
+          "fire": "generated_49f23ba6c1a7fa65-variant-fire.png",
+          "run": "generated_49f23ba6c1a7fa65-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_49f23ba6c1a7fa65-fire.png",
+      "march": "generated_49f23ba6c1a7fa65.png",
+      "run": "generated_49f23ba6c1a7fa65-run.png"
+    }
+  },
+  "generated_457b9704f2c55554": {
+    "id": "generated_457b9704f2c55554",
+    "description": "1916 French infantry moving at night in single file, one hand on the pack ahead. Adrian M1915 helmet, horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt, pouches and loaded pack. No body armor. Lebel rifle.",
+    "display_name": "Lính Pháp hành quân đêm",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_457b9704f2c55554.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_457b9704f2c55554-variant-march.png",
+          "run": "generated_457b9704f2c55554-variant-run.png",
+          "fire": "generated_457b9704f2c55554-variant-fire.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_457b9704f2c55554-fire.png",
+      "march": "generated_457b9704f2c55554.png",
+      "run": "generated_457b9704f2c55554-run.png"
+    }
+  },
+  "generated_e5af7d0ca6590c28": {
+    "id": "generated_e5af7d0ca6590c28",
+    "description": "1916 French infantry on planks between flooded shell holes. Adrian M1915 helmet, mud-caked horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt and pouches. No body armor. Lebel rifle.",
+    "display_name": "Lính Pháp trong bùn lầy",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_e5af7d0ca6590c28.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_e5af7d0ca6590c28-variant-march.png",
+          "run": "generated_e5af7d0ca6590c28-variant-run.png",
+          "fire": "generated_e5af7d0ca6590c28-variant-fire.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_e5af7d0ca6590c28-fire.png",
+      "march": "generated_e5af7d0ca6590c28.png",
+      "run": "generated_e5af7d0ca6590c28-run.png"
+    }
+  },
+  "generated_684a831d20fd365e": {
+    "id": "generated_684a831d20fd365e",
+    "description": "May 1916 German garrison inside Fort Douaumont. Soft field cap or M1916 steel helmet, field-grey tunic and trousers, leather marching boots, leather belt and pouches. No body armor. Gewehr 98 rifle.",
+    "display_name": "Quân đồn trú Đức",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_684a831d20fd365e.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_684a831d20fd365e-variant-march.png",
+          "fire": "generated_684a831d20fd365e-variant-fire.png",
+          "run": "generated_684a831d20fd365e-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_684a831d20fd365e-fire.png",
+      "march": "generated_684a831d20fd365e.png",
+      "run": "generated_684a831d20fd365e-run.png"
+    }
+  },
+  "generated_b08e9e45acccbae5": {
+    "id": "generated_b08e9e45acccbae5",
+    "description": "22 May 1916 French assault infantry. Adrian M1915 helmet, horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt, pouches and grenade bags. No body armor. Lebel rifle with bayonet.",
+    "display_name": "Bộ binh của Mangin",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_b08e9e45acccbae5.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_b08e9e45acccbae5-variant-march.png",
+          "fire": "generated_b08e9e45acccbae5-variant-fire.png",
+          "melee": "generated_b08e9e45acccbae5-variant-melee.png",
+          "run": "generated_b08e9e45acccbae5-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_b08e9e45acccbae5-fire.png",
+      "march": "generated_b08e9e45acccbae5.png",
+      "melee": "generated_b08e9e45acccbae5-melee.png",
+      "run": "generated_b08e9e45acccbae5-run.png"
+    }
+  },
+  "generated_08cc4537727f8167": {
+    "id": "generated_08cc4537727f8167",
+    "description": "Early June 1916 German assault infantry advancing on Fort Vaux. M1916 steel helmet, field-grey tunic and trousers, leather marching boots, leather belt, pouches and stick grenades. No body armor. Gewehr 98 rifle.",
+    "display_name": "Bộ binh Đức",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_08cc4537727f8167.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_08cc4537727f8167-variant-march.png",
+          "fire": "generated_08cc4537727f8167-variant-fire.png",
+          "run": "generated_08cc4537727f8167-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_08cc4537727f8167-fire.png",
+      "march": "generated_08cc4537727f8167.png",
+      "run": "generated_08cc4537727f8167-run.png"
+    }
+  },
+  "generated_775d0c5be5591946": {
+    "id": "generated_775d0c5be5591946",
+    "description": "June 1916 French garrison of Fort Vaux, including wounded. Adrian M1915 helmet, horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt and pouches. No body armor. Lebel rifle.",
+    "display_name": "Quân giữ pháo đài Vaux",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_775d0c5be5591946.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_775d0c5be5591946-variant-march.png",
+          "fire": "generated_775d0c5be5591946-variant-fire.png",
+          "run": "generated_775d0c5be5591946-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_775d0c5be5591946-fire.png",
+      "march": "generated_775d0c5be5591946.png",
+      "run": "generated_775d0c5be5591946-run.png"
+    }
+  },
+  "generated_1ae8082f4136fc72": {
+    "id": "generated_1ae8082f4136fc72",
+    "description": "June 1916 French signal soldier at Verdun receiving a carrier pigeon with a message capsule, wicker pigeon basket beside him. Adrian M1915 helmet, horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt. No body armor and no displayed weapon.",
+    "display_name": "Lính quân bồ câu Pháp",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_1ae8082f4136fc72.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_1ae8082f4136fc72-variant-march.png",
+          "run": "generated_1ae8082f4136fc72-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_1ae8082f4136fc72-run.png"
+    }
+  },
+  "generated_88dca0d27a4a4103": {
+    "id": "generated_88dca0d27a4a4103",
+    "description": "June 1916 Bavarian infantry of the German army. M1916 steel helmet, field-grey tunic and trousers, leather marching boots, leather belt, pouches and stick grenades. No body armor. Gewehr 98 rifle.",
+    "display_name": "Bộ binh Bavaria",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_88dca0d27a4a4103.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_88dca0d27a4a4103-variant-march.png",
+          "fire": "generated_88dca0d27a4a4103-variant-fire.png",
+          "run": "generated_88dca0d27a4a4103-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_88dca0d27a4a4103-fire.png",
+      "march": "generated_88dca0d27a4a4103.png",
+      "run": "generated_88dca0d27a4a4103-run.png"
+    }
+  },
+  "generated_0ab24e02f56317c1": {
+    "id": "generated_0ab24e02f56317c1",
+    "description": "1 July 1916 British infantry on the Somme. Brodie Mk I steel helmet, khaki serge service tunic and trousers, khaki puttees, black or brown ammunition boots, 1908 pattern web equipment. No body armor. Short Magazine Lee-Enfield Mk III with bayonet.",
+    "display_name": "Bộ binh Anh",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_0ab24e02f56317c1.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_0ab24e02f56317c1-variant-march.png",
+          "melee": "generated_0ab24e02f56317c1-variant-melee.png",
+          "run": "generated_0ab24e02f56317c1-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_0ab24e02f56317c1-melee.png",
+      "march": "generated_0ab24e02f56317c1.png",
+      "run": "generated_0ab24e02f56317c1-run.png"
+    }
+  },
+  "generated_cf5fa8bafdc8b41e": {
+    "id": "generated_cf5fa8bafdc8b41e",
+    "description": "1 July 1916 British infantry. Brodie Mk I steel helmet, khaki serge tunic and trousers, puttees, ammunition boots, 1908 pattern web equipment. No body armor. Short Magazine Lee-Enfield Mk III.",
+    "display_name": "Bộ binh Anh",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_cf5fa8bafdc8b41e.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "run": "generated_cf5fa8bafdc8b41e-run.png"
+    }
+  },
+  "generated_fa6b33282b2ee2fe": {
+    "id": "generated_fa6b33282b2ee2fe",
+    "description": "July 1916 German assault infantry at Verdun. M1916 steel helmet, field-grey tunic and trousers, leather marching boots, leather belt, pouches, gas mask and stick grenades. No body armor. Gewehr 98 rifle.",
+    "display_name": "Bộ binh Đức",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_fa6b33282b2ee2fe.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_fa6b33282b2ee2fe-variant-march.png",
+          "fire": "generated_fa6b33282b2ee2fe-variant-fire.png",
+          "run": "generated_fa6b33282b2ee2fe-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_fa6b33282b2ee2fe-fire.png",
+      "march": "generated_fa6b33282b2ee2fe.png",
+      "run": "generated_fa6b33282b2ee2fe-run.png"
+    }
+  },
+  "generated_660121f25b2ca797": {
+    "id": "generated_660121f25b2ca797",
+    "description": "11–12 July 1916 German infantry attacking Fort Souville. M1916 steel helmet, field-grey tunic and trousers, leather marching boots, leather belt, pouches and gas mask. No body armor. Gewehr 98 rifle.",
+    "display_name": "Quân Đức tiến đánh Souville",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_660121f25b2ca797.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_660121f25b2ca797-variant-march.png",
+          "fire": "generated_660121f25b2ca797-variant-fire.png",
+          "run": "generated_660121f25b2ca797-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_660121f25b2ca797-fire.png",
+      "march": "generated_660121f25b2ca797.png",
+      "run": "generated_660121f25b2ca797-run.png"
+    }
+  },
+  "generated_cecb7b21f6c96aea": {
+    "id": "generated_cecb7b21f6c96aea",
+    "description": "Autumn 1916 French assault infantry. Adrian M1915 helmet, horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt, pouches and gas mask. No body armor. Lebel or Berthier rifle.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_cecb7b21f6c96aea.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_cecb7b21f6c96aea-variant-march.png",
+          "fire": "generated_cecb7b21f6c96aea-variant-fire.png",
+          "run": "generated_cecb7b21f6c96aea-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_cecb7b21f6c96aea-fire.png",
+      "march": "generated_cecb7b21f6c96aea.png",
+      "run": "generated_cecb7b21f6c96aea-run.png"
+    }
+  },
+  "generated_f113358020e80bd7": {
+    "id": "generated_f113358020e80bd7",
+    "description": "24 October 1916 French assault infantry advancing in fog behind a creeping barrage. Adrian M1915 helmet, horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt, pouches, grenade bags and gas mask. No body armor. Lebel rifle with bayonet.",
+    "display_name": "Ba sư đoàn Pháp",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_f113358020e80bd7.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_f113358020e80bd7-variant-march.png",
+          "fire": "generated_f113358020e80bd7-variant-fire.png",
+          "melee": "generated_f113358020e80bd7-variant-melee.png",
+          "run": "generated_f113358020e80bd7-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_f113358020e80bd7-fire.png",
+      "march": "generated_f113358020e80bd7.png",
+      "melee": "generated_f113358020e80bd7-melee.png",
+      "run": "generated_f113358020e80bd7-run.png"
+    }
+  },
+  "generated_805207999525b09b": {
+    "id": "generated_805207999525b09b",
+    "description": "October 1916 French infantry holding retaken ground. Adrian M1915 helmet, horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt and pouches. No body armor. Lebel rifle.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_805207999525b09b.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_805207999525b09b-variant-march.png",
+          "run": "generated_805207999525b09b-variant-run.png",
+          "fire": "generated_805207999525b09b-variant-fire.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_805207999525b09b-fire.png",
+      "march": "generated_805207999525b09b.png",
+      "run": "generated_805207999525b09b-run.png"
+    }
+  },
+  "generated_0f95e3b7dd082de2": {
+    "id": "generated_0f95e3b7dd082de2",
+    "description": "November 1916 French infantry entering the damaged Fort Vaux. Adrian M1915 helmet, horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt and pouches. No body armor. Lebel or Berthier rifle.",
+    "display_name": "Bộ binh Pháp vào Vaux",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_0f95e3b7dd082de2.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_0f95e3b7dd082de2-variant-march.png",
+          "fire": "generated_0f95e3b7dd082de2-variant-fire.png",
+          "run": "generated_0f95e3b7dd082de2-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_0f95e3b7dd082de2-fire.png",
+      "march": "generated_0f95e3b7dd082de2.png",
+      "run": "generated_0f95e3b7dd082de2-run.png"
+    }
+  },
+  "generated_e27d54f3ed896aff": {
+    "id": "generated_e27d54f3ed896aff",
+    "description": "15 December 1916 French assault infantry. Adrian M1915 helmet, horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt, pouches and gas mask. No body armor. Lebel rifle with bayonet.",
+    "display_name": "Bốn sư đoàn Pháp",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_e27d54f3ed896aff.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_e27d54f3ed896aff-variant-march.png",
+          "fire": "generated_e27d54f3ed896aff-variant-fire.png",
+          "melee": "generated_e27d54f3ed896aff-variant-melee.png",
+          "run": "generated_e27d54f3ed896aff-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_e27d54f3ed896aff-fire.png",
+      "march": "generated_e27d54f3ed896aff.png",
+      "melee": "generated_e27d54f3ed896aff-melee.png",
+      "run": "generated_e27d54f3ed896aff-run.png"
+    }
+  },
+  "generated_f600acf02bdc7b28": {
+    "id": "generated_f600acf02bdc7b28",
+    "description": "April 1917 French assault infantry at the Chemin des Dames. Adrian M1915 helmet, horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt, pouches and gas mask. No body armor. Berthier M1907/15 rifle.",
+    "display_name": "Bộ binh Pháp 1917",
+    "years": [
+      1917,
+      1917
+    ],
+    "views": {
+      "side": "generated_f600acf02bdc7b28.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_f600acf02bdc7b28-fire.png",
+      "march": "generated_f600acf02bdc7b28.png",
+      "run": "generated_f600acf02bdc7b28-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "fire": "generated_f600acf02bdc7b28-variant-fire.png",
+          "march": "generated_f600acf02bdc7b28-variant-march.png",
+          "run": "generated_f600acf02bdc7b28-variant-run.png"
+        }
+      }
+    ]
+  },
+  "generated_6f17aa99204d7752": {
+    "id": "generated_6f17aa99204d7752",
+    "description": "February 1916 German heavy field howitzer, 15 cm sFH 13: short barrel, spoked wheels, box trail, field-grey paint. Crew in field-grey tunics, soft field caps and marching boots.",
+    "display_name": "Trọng pháo Đức",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_6f17aa99204d7752.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_6f17aa99204d7752-variant-march.png",
+          "fire": "generated_6f17aa99204d7752-variant-fire.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_6f17aa99204d7752-fire.png",
+      "march": "generated_6f17aa99204d7752.png"
+    }
+  },
+  "generated_a8a7b54316d2b114": {
+    "id": "generated_a8a7b54316d2b114",
+    "description": "1916 German infantry east of the Meuse under flanking fire. M1916 steel helmet or cloth-covered Pickelhaube, field-grey tunic and trousers, leather marching boots, leather belt and pouches. No body armor. Gewehr 98 rifle.",
+    "display_name": "Bộ binh Đức",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_a8a7b54316d2b114.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_a8a7b54316d2b114-fire.png",
+      "march": "generated_a8a7b54316d2b114.png",
+      "run": "generated_a8a7b54316d2b114-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "fire": "generated_a8a7b54316d2b114-variant-fire.png",
+          "march": "generated_a8a7b54316d2b114-variant-march.png",
+          "run": "generated_a8a7b54316d2b114-variant-run.png"
+        }
+      }
+    ]
+  },
+  "generated_61a55632471f7136": {
+    "id": "generated_61a55632471f7136",
+    "description": "March 1916 German assault infantry. Cloth-covered Pickelhaube or early M1916 steel helmet, field-grey greatcoat and trousers, leather marching boots, leather belt and pouches. No body armor. Gewehr 98 rifle.",
+    "display_name": "Bộ binh Đức",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_61a55632471f7136.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_61a55632471f7136-variant-march.png",
+          "run": "generated_61a55632471f7136-variant-run.png",
+          "fire": "generated_61a55632471f7136-variant-fire.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_61a55632471f7136-fire.png",
+      "march": "generated_61a55632471f7136.png",
+      "run": "generated_61a55632471f7136-run.png"
+    }
+  },
+  "generated_0e8fd52c61f80ebe": {
+    "id": "generated_0e8fd52c61f80ebe",
+    "description": "1916 German 15 cm sFH 13 heavy howitzer battery: short barrel, spoked wheels, box trail, field-grey paint, stacked shells. Crew in field-grey tunics, soft field caps and marching boots.",
+    "display_name": "Trọng pháo Đức",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_0e8fd52c61f80ebe.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_0e8fd52c61f80ebe-fire.png",
+      "march": "generated_0e8fd52c61f80ebe.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "fire": "generated_0e8fd52c61f80ebe-variant-fire.png",
+          "march": "generated_0e8fd52c61f80ebe-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_6d2bbc048983cd40": {
+    "id": "generated_6d2bbc048983cd40",
+    "description": "April 1916 German assault infantry. M1916 steel helmet, field-grey tunic and trousers, leather marching boots, leather belt, pouches and stick grenades. No body armor. Gewehr 98 rifle.",
+    "display_name": "Quân xung kích Đức",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_6d2bbc048983cd40.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_6d2bbc048983cd40-variant-march.png",
+          "fire": "generated_6d2bbc048983cd40-variant-fire.png",
+          "run": "generated_6d2bbc048983cd40-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_6d2bbc048983cd40-fire.png",
+      "march": "generated_6d2bbc048983cd40.png",
+      "run": "generated_6d2bbc048983cd40-run.png"
+    }
+  },
+  "generated_d70bea1f2c3db83f": {
+    "id": "generated_d70bea1f2c3db83f",
+    "description": "1916 German infantry on the cratered Verdun field. M1916 steel helmet, mud-caked field-grey tunic and trousers, leather marching boots, leather belt and pouches. No body armor. Gewehr 98 rifle.",
+    "display_name": "Lính Đức trong bùn lầy",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_d70bea1f2c3db83f.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_d70bea1f2c3db83f-variant-march.png",
+          "run": "generated_d70bea1f2c3db83f-variant-run.png",
+          "fire": "generated_d70bea1f2c3db83f-variant-fire.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_d70bea1f2c3db83f-fire.png",
+      "march": "generated_d70bea1f2c3db83f.png",
+      "run": "generated_d70bea1f2c3db83f-run.png"
+    }
+  },
+  "generated_72d186e870957407": {
+    "id": "generated_72d186e870957407",
+    "description": "1 July 1916 French infantry on the Somme. Adrian M1915 helmet, horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt and pouches. No body armor. Lebel rifle with bayonet.",
+    "display_name": "Bộ binh Pháp",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_72d186e870957407.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_72d186e870957407-variant-march.png",
+          "melee": "generated_72d186e870957407-variant-melee.png",
+          "run": "generated_72d186e870957407-variant-run.png",
+          "fire": "generated_72d186e870957407-variant-fire.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_72d186e870957407-fire.png",
+      "march": "generated_72d186e870957407.png",
+      "melee": "generated_72d186e870957407-melee.png",
+      "run": "generated_72d186e870957407-run.png"
+    }
+  },
+  "generated_ce802ab9528ca155": {
+    "id": "generated_ce802ab9528ca155",
+    "description": "October 1916 German infantry taken prisoner. M1916 steel helmet or soft field cap, muddy field-grey tunic or greatcoat and trousers, leather marching boots. No body armor; disarmed, with no primary weapon.",
+    "display_name": "Tù binh Đức",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_ce802ab9528ca155.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_ce802ab9528ca155-variant-march.png",
+          "run": "generated_ce802ab9528ca155-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_ce802ab9528ca155-run.png"
+    }
+  },
+  "generated_00a5f832bce860b0": {
+    "id": "generated_00a5f832bce860b0",
+    "description": "December 1916 German infantry taken prisoner. M1916 steel helmet or soft field cap, field-grey greatcoat and trousers, leather marching boots. No body armor; disarmed, with no primary weapon.",
+    "display_name": "Tù binh Đức",
+    "years": [
+      1916,
+      1916
+    ],
+    "views": {
+      "side": "generated_00a5f832bce860b0.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_00a5f832bce860b0-variant-march.png",
+          "run": "generated_00a5f832bce860b0-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "run": "generated_00a5f832bce860b0-run.png"
+    }
+  },
+  "generated_13558ef594f764c2": {
+    "id": "generated_13558ef594f764c2",
+    "description": "June 1940 French colonial infantry sergeant near Verdun. Adrian M1926 helmet with colonial anchor badge, khaki greatcoat and trousers, khaki puttees, brown ankle boots, leather belt and pouches. No body armor. MAS-36 or Berthier rifle.",
+    "display_name": "Lính bộ binh thuộc địa Pháp",
+    "years": [
+      1940,
+      1940
+    ],
+    "views": {
+      "side": "generated_13558ef594f764c2.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_13558ef594f764c2-fire.png",
+      "march": "generated_13558ef594f764c2.png",
+      "run": "generated_13558ef594f764c2-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_13558ef594f764c2-variant-march.png",
+          "run": "generated_13558ef594f764c2-variant-run.png",
+          "fire": "generated_13558ef594f764c2-variant-fire.png"
+        }
+      }
+    ]
+  },
+  "generated_6653ed5834abcc27": {
+    "id": "generated_6653ed5834abcc27",
+    "description": "Spring 1917 French infantry refusing to attack, gathered behind the line. Adrian M1915 helmet or horizon-blue forage cap, horizon-blue greatcoat and trousers, puttees, ankle boots, leather belt. No body armor. Berthier or Lebel rifles set aside.",
+    "display_name": "Lính Pháp phản chiến",
+    "years": [
+      1917,
+      1917
+    ],
+    "views": {
+      "side": "generated_6653ed5834abcc27.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_6653ed5834abcc27-fire.png",
+      "march": "generated_6653ed5834abcc27.png",
+      "run": "generated_6653ed5834abcc27-run.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_6653ed5834abcc27-variant-march.png",
+          "run": "generated_6653ed5834abcc27-variant-run.png",
+          "fire": "generated_6653ed5834abcc27-variant-fire.png"
+        }
+      }
+    ]
   }
 }
