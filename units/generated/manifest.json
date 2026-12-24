@@ -6141,10 +6141,17 @@
     "variants": [
       {
         "poses": {
-          "march": "generated_03c26267a1353dc4-variant-march.png"
+          "march": "generated_03c26267a1353dc4-variant-march.png",
+          "fire": "generated_03c26267a1353dc4-variant-fire.png",
+          "run": "generated_03c26267a1353dc4-variant-run.png"
         }
       }
-    ]
+    ],
+    "poses": {
+      "fire": "generated_03c26267a1353dc4-fire.png",
+      "march": "generated_03c26267a1353dc4.png",
+      "run": "generated_03c26267a1353dc4-run.png"
+    }
   },
   "generated_e26f5ab5454f59e1": {
     "id": "generated_e26f5ab5454f59e1",
@@ -7380,5 +7387,88 @@
         }
       }
     ]
+  },
+  "generated_4ca8757f715c6d55": {
+    "id": "generated_4ca8757f715c6d55",
+    "description": "1218, Khwarazmian Empire, Otrar: dismounted garrison guard of the governor's city. Conical iron helmet; long, closely cut coat in muted brown (representative colour, not a documented uniform); mail shirt under or over the coat; loose trousers; leather boots; leather waist belt. Primary weapon: spear, with a sheathed sword. No insignia or facings.",
+    "display_name": "Lính đồn trú Khwarazm",
+    "years": [
+      1218,
+      1218
+    ],
+    "views": {
+      "side": "generated_4ca8757f715c6d55.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_4ca8757f715c6d55-variant-march.png",
+          "melee": "generated_4ca8757f715c6d55-variant-melee.png",
+          "run": "generated_4ca8757f715c6d55-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_4ca8757f715c6d55-melee.png",
+      "march": "generated_4ca8757f715c6d55.png",
+      "run": "generated_4ca8757f715c6d55-run.png"
+    }
+  },
+  "generated_09ee912d582e47e1": {
+    "id": "generated_09ee912d582e47e1",
+    "description": "1260, Mongol army, Ayn Jalut: mounted horse archer. Rounded-conical iron helmet with neck guard; side-fastening long riding coat in dark brown (representative colour); leather or iron lamellar body armour; loose trousers; leather riding boots; waist belt carrying quiver and bow case. Primary weapon: composite recurve bow, with a sabre as sidearm. Steppe horse with wooden-framed saddle, stirrups and simple leather bridle. No insignia.",
+    "display_name": "Kỵ cung Mông Cổ",
+    "years": [
+      1260,
+      1260
+    ],
+    "views": {
+      "side": "generated_09ee912d582e47e1.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_09ee912d582e47e1-variant-march.png",
+          "fire": "generated_09ee912d582e47e1-variant-fire.png",
+          "melee": "generated_09ee912d582e47e1-variant-melee.png",
+          "run": "generated_09ee912d582e47e1-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_09ee912d582e47e1-fire.png",
+      "march": "generated_09ee912d582e47e1.png",
+      "melee": "generated_09ee912d582e47e1-melee.png",
+      "run": "generated_09ee912d582e47e1-run.png"
+    }
+  },
+  "generated_1e29162e28f20164": {
+    "id": "generated_1e29162e28f20164",
+    "description": "1260, Mamluk Sultanate of Egypt, Ayn Jalut: Sultan Qutuz as an armoured heavy cavalryman. Bareheaded, with his conical iron helmet thrown to the ground; long, close-fitting coat in dark red (representative colour); mail with lamellar body armour; loose trousers; leather riding boots; leather sword belt. Primary weapon: sword, shown charging. Horse with high-framed saddle, stirrups and leather bridle and breast strap. No insignia.",
+    "display_name": "Sultan Qutuz xung trận",
+    "years": [
+      1260,
+      1260
+    ],
+    "views": {
+      "side": "generated_1e29162e28f20164.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_1e29162e28f20164-variant-march.png",
+          "melee": "generated_1e29162e28f20164-variant-melee.png",
+          "run": "generated_1e29162e28f20164-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_1e29162e28f20164-melee.png",
+      "march": "generated_1e29162e28f20164.png",
+      "run": "generated_1e29162e28f20164-run.png"
+    }
   }
 }
