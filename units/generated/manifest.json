@@ -7470,5 +7470,1250 @@
       "march": "generated_1e29162e28f20164.png",
       "run": "generated_1e29162e28f20164-run.png"
     }
+  },
+  "generated_25f837d1fb4fcc6b": {
+    "id": "generated_25f837d1fb4fcc6b",
+    "description": "1096, Hungary: mounted soldier of King Coloman's royal Hungarian army. Conical iron helmet with nasal; muted brown wool tunic (representative colour) under a knee-length mail shirt for a well-equipped rider; fitted trousers, leather boots and waist sword belt. Primary weapon: spear or lance, with a straight sword and a shield. Simple period saddle, bridle and stirrups. No heraldry or later Hungarian hussar dress.",
+    "display_name": "Kỵ binh Hungary",
+    "years": [
+      1096,
+      1096
+    ],
+    "views": {
+      "side": "generated_25f837d1fb4fcc6b.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_25f837d1fb4fcc6b-variant-march.png",
+          "melee": "generated_25f837d1fb4fcc6b-variant-melee.png",
+          "run": "generated_25f837d1fb4fcc6b-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "melee": "generated_25f837d1fb4fcc6b-melee.png",
+      "march": "generated_25f837d1fb4fcc6b.png",
+      "run": "generated_25f837d1fb4fcc6b-run.png"
+    }
+  },
+  "generated_34635087b26ac81f": {
+    "id": "generated_34635087b26ac81f",
+    "description": "1097, Nicaea: Seljuk Turkish horse archer of Sultan Kilij Arslan I of Rum. Felt or fur-trimmed pointed cap; knee-length, front-crossing kaftan in muted earth brown (representative colour); little or no body armour; loose trousers, soft leather riding boots and a belt carrying a quiver and bow case. Primary weapon: composite recurve bow, with a sidearm sword. Light horse with simple saddle, stirrups and bridle. No insignia.",
+    "display_name": "Cung kỵ Seljuk Rum",
+    "years": [
+      1097,
+      1097
+    ],
+    "views": {
+      "side": "generated_34635087b26ac81f.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_34635087b26ac81f-variant-march.png",
+          "fire": "generated_34635087b26ac81f-variant-fire.png",
+          "run": "generated_34635087b26ac81f-variant-run.png",
+          "melee": "generated_34635087b26ac81f-variant-melee.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_34635087b26ac81f-fire.png",
+      "march": "generated_34635087b26ac81f.png",
+      "melee": "generated_34635087b26ac81f-melee.png",
+      "run": "generated_34635087b26ac81f-run.png"
+    }
+  },
+  "generated_052db228bbcd3b25": {
+    "id": "generated_052db228bbcd3b25",
+    "description": "1097, Dorylaeum: Seljuk Turkish horse archer of Kilij Arslan I's army. Felt or fur-trimmed cap; muted blue-grey front-crossing kaftan (representative colour); little or no armour; loose trousers, soft leather boots, belt with quiver and bow case. Primary weapon: composite recurve bow, with a sword. Light, agile horse with simple saddle and stirrups. No insignia.",
+    "display_name": "Cung kỵ Seljuk",
+    "years": [
+      1097,
+      1097
+    ],
+    "views": {
+      "side": "generated_052db228bbcd3b25.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_052db228bbcd3b25-variant-march.png",
+          "fire": "generated_052db228bbcd3b25-variant-fire.png",
+          "melee": "generated_052db228bbcd3b25-variant-melee.png",
+          "run": "generated_052db228bbcd3b25-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_052db228bbcd3b25-fire.png",
+      "march": "generated_052db228bbcd3b25.png",
+      "melee": "generated_052db228bbcd3b25-melee.png",
+      "run": "generated_052db228bbcd3b25-run.png"
+    }
+  },
+  "generated_02e2730c44fe9cf1": {
+    "id": "generated_02e2730c44fe9cf1",
+    "description": "1097, Dorylaeum: Seljuk Turkish mounted warrior of Kilij Arslan I, caught by a flanking approach. Felt or fur-trimmed cap; muted brown front-crossing kaftan (representative colour); little or no armour; loose trousers, soft leather boots and weapon belt with quiver. Primary weapon: composite recurve bow, with a sword and small round shield. Light horse with simple saddle and stirrups. No insignia.",
+    "display_name": "Kỵ binh Seljuk",
+    "years": [
+      1097,
+      1097
+    ],
+    "views": {
+      "side": "generated_02e2730c44fe9cf1.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_02e2730c44fe9cf1-variant-march.png",
+          "fire": "generated_02e2730c44fe9cf1-variant-fire.png",
+          "melee": "generated_02e2730c44fe9cf1-variant-melee.png",
+          "run": "generated_02e2730c44fe9cf1-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_02e2730c44fe9cf1-fire.png",
+      "march": "generated_02e2730c44fe9cf1.png",
+      "melee": "generated_02e2730c44fe9cf1-melee.png",
+      "run": "generated_02e2730c44fe9cf1-run.png"
+    }
+  },
+  "generated_719858b0353b87d9": {
+    "id": "generated_719858b0353b87d9",
+    "description": "1097, Dorylaeum: Seljuk Turkish horse archer of the sultan's army, withdrawing under the knights' charge. Felt or fur-trimmed cap; muted earth-green front-crossing kaftan (representative colour); little or no armour; loose trousers, soft leather boots, belt with quiver and bow case. Primary weapon: composite recurve bow, with a sword. Light horse with simple saddle and stirrups. No insignia.",
+    "display_name": "Kỵ binh Seljuk tháo chạy",
+    "years": [
+      1097,
+      1097
+    ],
+    "views": {
+      "side": "generated_719858b0353b87d9.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_719858b0353b87d9-variant-march.png",
+          "fire": "generated_719858b0353b87d9-variant-fire.png",
+          "melee": "generated_719858b0353b87d9-variant-melee.png",
+          "run": "generated_719858b0353b87d9-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_719858b0353b87d9-fire.png",
+      "march": "generated_719858b0353b87d9.png",
+      "melee": "generated_719858b0353b87d9-melee.png",
+      "run": "generated_719858b0353b87d9-run.png"
+    }
+  },
+  "generated_480e21a6fec97690": {
+    "id": "generated_480e21a6fec97690",
+    "description": "1097, Dorylaeum: Seljuk Turkish soldier at the sultan's camp, shown on foot. Felt or fur-trimmed cap; muted ochre front-crossing kaftan (representative colour); no heavy armour; loose trousers, soft leather boots and cloth or leather waist belt. Primary weapon: composite bow, with a sword. Pack camels may appear in the camp setting. No insignia.",
+    "display_name": "Lính Seljuk giữ trại",
+    "years": [
+      1097,
+      1097
+    ],
+    "views": {
+      "side": "generated_480e21a6fec97690.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_480e21a6fec97690-variant-march.png",
+          "fire": "generated_480e21a6fec97690-variant-fire.png",
+          "melee": "generated_480e21a6fec97690-variant-melee.png",
+          "run": "generated_480e21a6fec97690-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_480e21a6fec97690-fire.png",
+      "march": "generated_480e21a6fec97690.png",
+      "melee": "generated_480e21a6fec97690-melee.png",
+      "run": "generated_480e21a6fec97690-run.png"
+    }
+  },
+  "generated_ba46452259298591": {
+    "id": "generated_ba46452259298591",
+    "description": "1097, Dorylaeum: Seljuk Turkish horse archer of Kilij Arslan I's army. Felt or fur-trimmed cap; muted dark red front-crossing kaftan (representative colour); little or no armour; loose trousers, soft leather riding boots, belt with quiver and bow case. Primary weapon: composite recurve bow, with a sword. Light horse with simple saddle and stirrups. No insignia.",
+    "display_name": "Chiến binh Seljuk",
+    "years": [
+      1097,
+      1097
+    ],
+    "views": {
+      "side": "generated_ba46452259298591.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_ba46452259298591-variant-march.png",
+          "fire": "generated_ba46452259298591-variant-fire.png",
+          "melee": "generated_ba46452259298591-variant-melee.png",
+          "run": "generated_ba46452259298591-variant-run.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_ba46452259298591-fire.png",
+      "march": "generated_ba46452259298591.png",
+      "melee": "generated_ba46452259298591-melee.png",
+      "run": "generated_ba46452259298591-run.png"
+    }
+  },
+  "generated_84358d5645b5c1dd": {
+    "id": "generated_84358d5645b5c1dd",
+    "description": "1098, near Antioch: Seljuk-Syrian mounted warrior of the relief army from Aleppo under Ridwan. Turban-wrapped cap or simple conical helmet; muted brown kaftan (representative colour), with lamellar or mail armour for a better-equipped rider; loose trousers, leather boots and weapon belt. Primary weapon: composite recurve bow, with a sword and round shield. Horse with simple saddle, bridle and stirrups, without heavy barding. No insignia.",
+    "display_name": "Kỵ binh Aleppo",
+    "years": [
+      1098,
+      1098
+    ],
+    "views": {
+      "side": "generated_84358d5645b5c1dd.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_84358d5645b5c1dd-variant-march.png",
+          "melee": "generated_84358d5645b5c1dd-variant-melee.png",
+          "run": "generated_84358d5645b5c1dd-variant-run.png",
+          "fire": "generated_84358d5645b5c1dd-variant-fire.png"
+        }
+      }
+    ],
+    "poses": {
+      "fire": "generated_84358d5645b5c1dd-fire.png",
+      "march": "generated_84358d5645b5c1dd.png",
+      "melee": "generated_84358d5645b5c1dd-melee.png",
+      "run": "generated_84358d5645b5c1dd-run.png"
+    }
+  },
+  "generated_14e96a6d58ed8f9f": {
+    "id": "generated_14e96a6d58ed8f9f",
+    "description": "1096, Kingdom of Hungary: mounted warrior of King Coloman's royal army. Conical iron helmet with nasal; knee-length iron mail hauberk, split for riding, over a plain muted earth-toned tunic (colour is a representative reconstruction); fitted trousers, leather boots, plain leather waist belt and sword belt. Primary weapon is a spear, with a straight double-edged sword and a wooden shield. Horse with simple leather bridle, saddle with stirrups and saddle cloth, no horse armour. No heraldry or unit insignia.",
+    "display_name": "Kỵ binh Hoàng gia Hungary",
+    "years": [
+      1096,
+      1096
+    ],
+    "views": {
+      "side": "generated_14e96a6d58ed8f9f.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_14e96a6d58ed8f9f-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_7b0c687068bff2b0": {
+    "id": "generated_7b0c687068bff2b0",
+    "description": "1815 British military transport, Napoleonic Wars: wooden-hulled square-rigged sailing ship with tan canvas sails and British Red Ensign, carrying barrels, crates and army stores; no steam power or modern fittings.",
+    "display_name": "Tàu vận tải Anh",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_7b0c687068bff2b0.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_7b0c687068bff2b0-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_1a7337cb87ecf2c1": {
+    "id": "generated_1a7337cb87ecf2c1",
+    "description": "1815 Prussian army supply wagon, Napoleonic Wars: four-wheeled wooden horse-drawn wagon with canvas cover, loaded with sacks, barrels and ammunition chests, leather harness; driver in a dark blue coat, grey trousers, boots and soft field cap.",
+    "display_name": "Xe tiếp tế quân Phổ",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_1a7337cb87ecf2c1.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_1a7337cb87ecf2c1-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_be7d856770db9050": {
+    "id": "generated_be7d856770db9050",
+    "description": "1815 British army commander in the style of the Duke of Wellington, mounted: black bicorne hat worn fore and aft with small cockades, plain dark blue civilian-style frock coat, short cape, pale pantaloons, black Hessian boots, light sword; bay horse with simple leather saddle and bridle. No body armor.",
+    "display_name": "Công tước Wellington",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_be7d856770db9050.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_be7d856770db9050-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_a904ebde0c58cffc": {
+    "id": "generated_a904ebde0c58cffc",
+    "description": "1815 French mounted staff officer carrying dispatches, Waterloo campaign: black bicorne with tricolour cockade, dark blue long-tailed coat, dark blue breeches, tall black riding boots, leather dispatch case, light cavalry sabre; horse with saddlecloth and leather tack. No body armor.",
+    "display_name": "Sĩ quan liên lạc Pháp",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_a904ebde0c58cffc.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_a904ebde0c58cffc-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_7a739362a4c447e7": {
+    "id": "generated_7a739362a4c447e7",
+    "description": "1815 French line lancer, Waterloo campaign: brass helmet with black crest, dark green coat with regimental facings, green trousers reinforced with leather, black boots, white crossbelt, long lance with red-and-white pennon and light cavalry sabre; horse with green saddlecloth and leather tack. No body armor.",
+    "display_name": "Kỵ binh giáo dài Pháp",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_7a739362a4c447e7.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_7a739362a4c447e7-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_ceee9e70e10d20ce": {
+    "id": "generated_ceee9e70e10d20ce",
+    "description": "1815 British light cavalry hussar, Waterloo campaign: fur cap, short dark blue braided jacket, grey overall trousers, black boots, leather sword belt and sabretache, curved 1796 Pattern light cavalry sabre; horse with saddlecloth and leather tack. No body armor.",
+    "display_name": "Kỵ binh nhẹ Anh",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_ceee9e70e10d20ce.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_ceee9e70e10d20ce-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_54055bd81d0baadd": {
+    "id": "generated_54055bd81d0baadd",
+    "description": "1815 Netherlands line infantryman, Waterloo campaign: black shako with brass front plate, dark blue short-tailed coat, grey trousers, short gaiters and shoes, white crossbelts, knapsack, smoothbore flintlock musket with fixed bayonet. No body armor.",
+    "display_name": "Bộ binh Hà Lan–Bỉ",
+    "years": [
+      1815,
+      1815
+    ],
+    "views": {
+      "side": "generated_54055bd81d0baadd.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_54055bd81d0baadd-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_adf71143a9c603ea": {
+    "id": "generated_adf71143a9c603ea",
+    "description": "540, Eastern Roman infantryman under Belisarius: iron ridge or segmented helmet; knee-length long-sleeved undyed off-white tunic (colour not standardised); mail shirt; dark fitted trousers; leather ankle boots; leather waist belt; large round shield; thrusting spear as primary weapon, straight sword as sidearm.",
+    "display_name": "Bộ binh Đông La Mã",
+    "years": [
+      540,
+      540
+    ],
+    "views": {
+      "side": "generated_adf71143a9c603ea.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_adf71143a9c603ea-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_a847aa3d7080aa79": {
+    "id": "generated_a847aa3d7080aa79",
+    "description": "532, Eastern Roman armoured horseman: iron ridge or segmented helmet; long-sleeved undyed off-white tunic (colour not standardised); mail or lamellar cuirass; fitted trousers; leather boots; waist belt with straight sword; lance as primary weapon, composite bow and small shoulder shield; horse with framed saddle, breast and rump straps, no stirrups.",
+    "display_name": "Kỵ binh Đông La Mã",
+    "years": [
+      532,
+      532
+    ],
+    "views": {
+      "side": "generated_a847aa3d7080aa79.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_a847aa3d7080aa79-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_ace0c802ab6f4b4f": {
+    "id": "generated_ace0c802ab6f4b4f",
+    "description": "530, Eastern Roman armoured horse archer: iron ridge or segmented helmet; long-sleeved undyed off-white tunic (colour not standardised); mail or lamellar cuirass; greaves; fitted trousers; leather boots; waist belt with straight sword and quiver; composite bow as primary weapon, lance, small shoulder shield; framed saddle, no stirrups.",
+    "display_name": "Kỵ binh Đông La Mã",
+    "years": [
+      530,
+      530
+    ],
+    "views": {
+      "side": "generated_ace0c802ab6f4b4f.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_ace0c802ab6f4b4f-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_4623d05d357d981d": {
+    "id": "generated_4623d05d357d981d",
+    "description": "532, Eastern Roman infantryman: iron ridge or segmented helmet; knee-length long-sleeved undyed off-white tunic (colour not standardised); mail shirt; dark fitted trousers; leather ankle boots; leather waist belt; large round shield; straight sword drawn as primary weapon.",
+    "display_name": "Bộ binh Đông La Mã",
+    "years": [
+      532,
+      532
+    ],
+    "views": {
+      "side": "generated_4623d05d357d981d.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_4623d05d357d981d-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_397aaedf9342c313": {
+    "id": "generated_397aaedf9342c313",
+    "description": "533, Eastern Roman infantryman of the African expedition: iron ridge or segmented helmet; knee-length long-sleeved undyed off-white tunic (colour not standardised); mail shirt; dark fitted trousers; leather ankle boots; leather waist belt; large round shield; thrusting spear as primary weapon, straight sword.",
+    "display_name": "Bộ binh Đông La Mã",
+    "years": [
+      533,
+      533
+    ],
+    "views": {
+      "side": "generated_397aaedf9342c313.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_397aaedf9342c313-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_442c23519507bd78": {
+    "id": "generated_442c23519507bd78",
+    "description": "533, Eastern Roman armoured horseman of the African expedition: iron ridge or segmented helmet; long-sleeved undyed off-white tunic (colour not standardised); mail or lamellar cuirass; fitted trousers; leather boots; waist belt with straight sword and quiver; lance as primary weapon, composite bow, small shoulder shield; framed saddle, no stirrups.",
+    "display_name": "Kỵ binh Đông La Mã",
+    "years": [
+      533,
+      533
+    ],
+    "views": {
+      "side": "generated_442c23519507bd78.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_442c23519507bd78-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_9cac1baa9dde5c8b": {
+    "id": "generated_9cac1baa9dde5c8b",
+    "description": "534, Vandal warrior on foot in the Papua mountains: iron segmented helmet; worn long-sleeved muted brown wool tunic; mail shirt; fitted trousers; worn leather shoes; leather waist belt; round shield; long straight sword as primary weapon.",
+    "display_name": "Chiến binh Vandal",
+    "years": [
+      534,
+      534
+    ],
+    "views": {
+      "side": "generated_9cac1baa9dde5c8b.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_9cac1baa9dde5c8b-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_1460baa377e2d61a": {
+    "id": "generated_1460baa377e2d61a",
+    "description": "536, Eastern Roman infantryman in Italy: iron ridge or segmented helmet; knee-length long-sleeved undyed off-white tunic (colour not standardised); mail shirt; dark fitted trousers; leather ankle boots; leather waist belt; large round shield; thrusting spear as primary weapon, straight sword.",
+    "display_name": "Bộ binh Đông La Mã",
+    "years": [
+      536,
+      536
+    ],
+    "views": {
+      "side": "generated_1460baa377e2d61a.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_1460baa377e2d61a-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_3e16661031c79e34": {
+    "id": "generated_3e16661031c79e34",
+    "description": "536, Ostrogothic armoured horseman: iron segmented helmet; long-sleeved muted red-brown tunic; mail shirt; fitted trousers; leather boots; leather waist belt; round shield with central boss; lance as primary weapon, long straight sword; framed saddle with leather harness, no stirrups.",
+    "display_name": "Kỵ binh Goth",
+    "years": [
+      536,
+      536
+    ],
+    "views": {
+      "side": "generated_3e16661031c79e34.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_3e16661031c79e34-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_9526d16d314bda72": {
+    "id": "generated_9526d16d314bda72",
+    "description": "537, Eastern Roman armoured horseman in Italy: iron ridge or segmented helmet; long-sleeved undyed off-white tunic (colour not standardised); mail or lamellar cuirass; fitted trousers; leather boots; waist belt with straight sword and quiver; lance as primary weapon, composite bow, small shoulder shield; framed saddle, no stirrups.",
+    "display_name": "Kỵ binh Đông La Mã",
+    "years": [
+      537,
+      537
+    ],
+    "views": {
+      "side": "generated_9526d16d314bda72.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_9526d16d314bda72-fire.png",
+      "march": "generated_9526d16d314bda72.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "fire": "generated_9526d16d314bda72-variant-fire.png",
+          "march": "generated_9526d16d314bda72-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_2eb1d77b34a4f63f": {
+    "id": "generated_2eb1d77b34a4f63f",
+    "description": "537, Eastern Roman foot archer defending Rome: iron ridge or segmented helmet; knee-length long-sleeved undyed off-white tunic (colour not standardised); mail shirt; dark fitted trousers; leather ankle boots; leather waist belt with quiver; composite bow as primary weapon, straight sword.",
+    "display_name": "Bộ binh Đông La Mã",
+    "years": [
+      537,
+      537
+    ],
+    "views": {
+      "side": "generated_2eb1d77b34a4f63f.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_2eb1d77b34a4f63f-fire.png",
+      "march": "generated_2eb1d77b34a4f63f.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_2eb1d77b34a4f63f-variant-march.png",
+          "fire": "generated_2eb1d77b34a4f63f-variant-fire.png"
+        }
+      }
+    ]
+  },
+  "generated_df47bcc70942323a": {
+    "id": "generated_df47bcc70942323a",
+    "description": "538, Ostrogothic infantryman: iron segmented helmet; long-sleeved muted red-brown tunic; mail shirt for the better equipped; fitted trousers; leather shoes; leather waist belt; round shield with central boss; spear as primary weapon, straight sword.",
+    "display_name": "Bộ binh Goth",
+    "years": [
+      538,
+      538
+    ],
+    "views": {
+      "side": "generated_df47bcc70942323a.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_df47bcc70942323a-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_38e909776158fe4c": {
+    "id": "generated_38e909776158fe4c",
+    "description": "539, Ostrogothic infantryman: iron segmented helmet; long-sleeved muted red-brown tunic; mail shirt for the better equipped; fitted trousers; leather shoes; leather waist belt; round shield with central boss; spear as primary weapon, straight sword.",
+    "display_name": "Bộ binh Goth",
+    "years": [
+      539,
+      539
+    ],
+    "views": {
+      "side": "generated_38e909776158fe4c.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_38e909776158fe4c-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_0c86a4edd82aa255": {
+    "id": "generated_0c86a4edd82aa255",
+    "description": "540, Sasanian Persian armoured cavalryman: iron segmented helmet with mail neck guard; long-sleeved dark red riding coat; mail and lamellar armour; loose patterned trousers; soft leather boots; sword belt and quiver; composite bow as primary weapon, lance; framed saddle with decorated harness straps, no stirrups.",
+    "display_name": "Kỵ binh Ba Tư Sasan",
+    "years": [
+      540,
+      540
+    ],
+    "views": {
+      "side": "generated_0c86a4edd82aa255.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_0c86a4edd82aa255-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_dfe92e9a7b8334cc": {
+    "id": "generated_dfe92e9a7b8334cc",
+    "description": "542, Eastern Roman armoured horseman on the Persian frontier: iron ridge or segmented helmet; long-sleeved undyed off-white tunic (colour not standardised); mail or lamellar cuirass; fitted trousers; leather boots; waist belt with straight sword and quiver; composite bow as primary weapon, lance, small shoulder shield; framed saddle, no stirrups.",
+    "display_name": "Kỵ binh Đông La Mã",
+    "years": [
+      542,
+      542
+    ],
+    "views": {
+      "side": "generated_dfe92e9a7b8334cc.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_dfe92e9a7b8334cc-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_a16d13cfaac3196e": {
+    "id": "generated_a16d13cfaac3196e",
+    "description": "544, Eastern Roman volunteer infantryman raised in Thrace: simple iron segmented helmet; knee-length long-sleeved undyed off-white tunic (colour not standardised); dark fitted trousers; leather ankle boots; leather waist belt; no body armour; large round shield; spear as primary weapon.",
+    "display_name": "Bộ binh Đông La Mã",
+    "years": [
+      544,
+      544
+    ],
+    "views": {
+      "side": "generated_a16d13cfaac3196e.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_a16d13cfaac3196e-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_7632104314afdd7c": {
+    "id": "generated_7632104314afdd7c",
+    "description": "545, Ostrogothic infantryman of Totila's army: iron segmented helmet; long-sleeved muted red-brown tunic; mail shirt for the better equipped; fitted trousers; leather shoes; leather waist belt; round shield with central boss; spear as primary weapon, straight sword.",
+    "display_name": "Bộ binh Goth",
+    "years": [
+      545,
+      545
+    ],
+    "views": {
+      "side": "generated_7632104314afdd7c.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_7632104314afdd7c-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_d6982c8f04ec3773": {
+    "id": "generated_d6982c8f04ec3773",
+    "description": "546, Eastern Roman infantryman in Italy: iron ridge or segmented helmet; knee-length long-sleeved undyed off-white tunic (colour not standardised); mail shirt; dark fitted trousers; leather ankle boots; leather waist belt; large round shield; thrusting spear as primary weapon, straight sword.",
+    "display_name": "Bộ binh Đông La Mã",
+    "years": [
+      546,
+      546
+    ],
+    "views": {
+      "side": "generated_d6982c8f04ec3773.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_d6982c8f04ec3773-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_ca57873533640fe7": {
+    "id": "generated_ca57873533640fe7",
+    "description": "546, Eastern Roman armoured horseman in Italy: iron ridge or segmented helmet; long-sleeved undyed off-white tunic (colour not standardised); mail or lamellar cuirass; fitted trousers; leather boots; waist belt with straight sword and quiver; lance as primary weapon, composite bow, small shoulder shield; framed saddle, no stirrups.",
+    "display_name": "Kỵ binh Đông La Mã",
+    "years": [
+      546,
+      546
+    ],
+    "views": {
+      "side": "generated_ca57873533640fe7.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_ca57873533640fe7-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_c7ca06e04aefb7dc": {
+    "id": "generated_c7ca06e04aefb7dc",
+    "description": "552, Eastern Roman foot archer of Narses's army: iron ridge or segmented helmet; knee-length long-sleeved undyed off-white tunic (colour not standardised); mail shirt; dark fitted trousers; leather ankle boots; leather waist belt with quiver; composite bow as primary weapon, straight sword.",
+    "display_name": "Cung thủ Đông La Mã",
+    "years": [
+      552,
+      552
+    ],
+    "views": {
+      "side": "generated_c7ca06e04aefb7dc.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_c7ca06e04aefb7dc-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_76713ffd6409c91a": {
+    "id": "generated_76713ffd6409c91a",
+    "description": "530, Sasanian Persian armoured cavalryman: iron segmented helmet with mail neck guard; long-sleeved dark red riding coat; mail and lamellar armour; loose patterned trousers; soft leather boots; sword belt and quiver; composite bow as primary weapon, lance; framed saddle with decorated harness straps, no stirrups.",
+    "display_name": "Kỵ binh Ba Tư Sasan",
+    "years": [
+      530,
+      530
+    ],
+    "views": {
+      "side": "generated_76713ffd6409c91a.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_76713ffd6409c91a-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_38966795427acae8": {
+    "id": "generated_38966795427acae8",
+    "description": "533, Vandal mounted warrior in North Africa: iron segmented helmet; long-sleeved tunic of muted brown wool; mail shirt; fitted trousers; leather shoes or boots; leather waist belt; round shield with central boss; lance as primary weapon, long straight sword; framed saddle with plain leather harness, no stirrups.",
+    "display_name": "Kỵ binh Vandal",
+    "years": [
+      533,
+      533
+    ],
+    "views": {
+      "side": "generated_38966795427acae8.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_38966795427acae8-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_a25b6e6955fcef13": {
+    "id": "generated_a25b6e6955fcef13",
+    "description": "537, Ostrogothic armoured horseman: iron segmented helmet; long-sleeved muted red-brown tunic; mail shirt; fitted trousers; leather boots; leather waist belt; round shield with central boss; lance as primary weapon, long straight sword; framed saddle with leather harness, no stirrups.",
+    "display_name": "Kỵ binh Goth",
+    "years": [
+      537,
+      537
+    ],
+    "views": {
+      "side": "generated_a25b6e6955fcef13.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_a25b6e6955fcef13-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_d4af4967974e9a72": {
+    "id": "generated_d4af4967974e9a72",
+    "description": "546, Ostrogothic infantryman of Totila's army: iron segmented helmet; long-sleeved muted red-brown tunic; mail shirt for the better equipped; fitted trousers; leather shoes; leather waist belt; round shield with central boss; spear as primary weapon, straight sword.",
+    "display_name": "Bộ binh Goth",
+    "years": [
+      546,
+      546
+    ],
+    "views": {
+      "side": "generated_d4af4967974e9a72.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_d4af4967974e9a72-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_34ab80f832526a6c": {
+    "id": "generated_34ab80f832526a6c",
+    "description": "546, Ostrogothic armoured horseman of Totila's army: iron segmented helmet; long-sleeved muted red-brown tunic; mail shirt; fitted trousers; leather boots; leather waist belt; round shield with central boss; lance as primary weapon, long straight sword; framed saddle with leather harness, no stirrups.",
+    "display_name": "Kỵ binh Goth",
+    "years": [
+      546,
+      546
+    ],
+    "views": {
+      "side": "generated_34ab80f832526a6c.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_34ab80f832526a6c-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_1586423325c34599": {
+    "id": "generated_1586423325c34599",
+    "description": "552, Ostrogothic armoured horseman of Totila's army: iron segmented helmet; long-sleeved muted red-brown tunic; mail shirt; fitted trousers; leather boots; leather waist belt; round shield with central boss; lance as primary weapon, long straight sword; framed saddle with leather harness, no stirrups.",
+    "display_name": "Kỵ binh Goth",
+    "years": [
+      552,
+      552
+    ],
+    "views": {
+      "side": "generated_1586423325c34599.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_1586423325c34599-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_551c6e6814289330": {
+    "id": "generated_551c6e6814289330",
+    "description": "559, Kutrigur steppe horse archer: conical segmented cap or helmet; long belted riding coat of muted brown closing at the front; leather or lamellar body armour; loose trousers; soft leather boots; belt with bow case and quiver; composite bow as primary weapon, sword; light framed saddle.",
+    "display_name": "Kỵ binh Kutrigur",
+    "years": [
+      559,
+      559
+    ],
+    "views": {
+      "side": "generated_551c6e6814289330.png"
+    },
+    "review": "unverified AI illustration",
+    "poses": {
+      "fire": "generated_551c6e6814289330-fire.png",
+      "march": "generated_551c6e6814289330.png"
+    },
+    "variants": [
+      {
+        "poses": {
+          "fire": "generated_551c6e6814289330-variant-fire.png",
+          "march": "generated_551c6e6814289330-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_72e77849471aa89c": {
+    "id": "generated_72e77849471aa89c",
+    "description": "559, Eastern Roman veteran horseman under Belisarius: iron ridge or segmented helmet; long-sleeved undyed off-white tunic (colour not standardised); mail or lamellar cuirass; fitted trousers; leather boots; waist belt with straight sword; javelins as primary weapon, small round shield; framed saddle with breast and rump straps.",
+    "display_name": "Kỵ binh Đông La Mã",
+    "years": [
+      559,
+      559
+    ],
+    "views": {
+      "side": "generated_72e77849471aa89c.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_72e77849471aa89c-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_abbf21ddd9223397": {
+    "id": "generated_abbf21ddd9223397",
+    "description": "1805, Kingdom of Spain, Royal Spanish Navy (Real Armada) officer on foot. Black bicorne with red Spanish cockade; dark navy-blue tailcoat with red collar and cuffs and gilt buttons; white shirt and black neckcloth; dark blue breeches; black boots. No armor. Primary weapon: officer's straight sword on a waist belt. No rank insignia.",
+    "display_name": "Sĩ quan Hải quân Tây Ban Nha",
+    "years": [
+      1805,
+      1805
+    ],
+    "views": {
+      "side": "generated_abbf21ddd9223397.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_abbf21ddd9223397-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_6be8ac1179e9ba29": {
+    "id": "generated_6be8ac1179e9ba29",
+    "description": "1805, French Empire, Grande Armée line infantry fusilier. Black felt bicorne with tricolour cockade; dark blue long-tailed coat with white lapels, red collar and cuffs; white waistcoat and breeches; black long gaiters and leather shoes; crossed white belts with black cartridge box; hide backpack. No armor. Primary weapon: Charleville An IX flintlock musket with socket bayonet.",
+    "display_name": "Bộ binh tuyến Pháp",
+    "years": [
+      1805,
+      1805
+    ],
+    "views": {
+      "side": "generated_6be8ac1179e9ba29.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_6be8ac1179e9ba29-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_40213f246b7c8fe7": {
+    "id": "generated_40213f246b7c8fe7",
+    "description": "1805, French Empire, Imperial French Navy senior officer on foot. Black bicorne with tricolour cockade; dark navy-blue long-tailed coat with high collar and restrained gold embroidery; white waistcoat and breeches; black boots. No armor. Primary weapon: officer's sword on a waist belt. No specific rank insignia.",
+    "display_name": "Đô đốc Hải quân Pháp",
+    "years": [
+      1805,
+      1805
+    ],
+    "views": {
+      "side": "generated_40213f246b7c8fe7.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_40213f246b7c8fe7-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_4df2e06a320b06ec": {
+    "id": "generated_4df2e06a320b06ec",
+    "description": "1806, French Empire, Imperial French Navy senior officer on foot. Black bicorne with tricolour cockade; dark navy-blue long-tailed coat with high collar and restrained gold embroidery; white waistcoat and breeches; black boots. No armor. Primary weapon: officer's sword on a waist belt. No specific rank insignia.",
+    "display_name": "Đô đốc Hải quân Pháp",
+    "years": [
+      1806,
+      1806
+    ],
+    "views": {
+      "side": "generated_4df2e06a320b06ec.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_4df2e06a320b06ec-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_6f16438b1c358c47": {
+    "id": "generated_6f16438b1c358c47",
+    "description": "Eastern Roman (Byzantine) light dromon used as a dispatch vessel, Constantinople, AD 534: slender wooden oared galley with a single bank of oars, light protective deck over the rowers, one mast with a plain undyed sail, steering oars at the stern, and a small crew of oarsmen. No heavy armament, siphon or insignia.",
+    "display_name": "Thuyền đưa thư Đông La Mã",
+    "years": [
+      534,
+      534
+    ],
+    "views": {
+      "side": "generated_6f16438b1c358c47.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_6f16438b1c358c47-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_3e21b9f163eefd3c": {
+    "id": "generated_3e21b9f163eefd3c",
+    "description": "Roman legionary infantryman from the army of Syria, 4 BC, Augustan period: plain bronze helmet with cheek guards and a short neck guard, iron mail shirt with shoulder doubling over a plain undyed wool knee-length tunic, bare legs, hobnailed military sandals (caligae), leather waist belt, large curved oval shield, heavy javelin (pilum) as primary weapon, short sword (gladius) at the hip.",
+    "display_name": "Lính lê dương La Mã",
+    "years": [
+      -4,
+      -4
+    ],
+    "views": {
+      "side": "generated_3e21b9f163eefd3c.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_3e21b9f163eefd3c-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_f9e2272377775d8f": {
+    "id": "generated_f9e2272377775d8f",
+    "description": "Infantry soldier serving Herod Antipas, tetrarch of Galilee, AD 29: simple rounded bronze helmet, plain undyed wool knee-length tunic, plain brown cloak, bare legs, leather sandals, leather waist belt, oval shield, spear as primary weapon, short sword at the hip, no insignia.",
+    "display_name": "Lính của Hê-rô-đê An-ti-pa",
+    "years": [
+      29,
+      29
+    ],
+    "views": {
+      "side": "generated_f9e2272377775d8f.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_f9e2272377775d8f-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_a69bf7b08bcb1952": {
+    "id": "generated_a69bf7b08bcb1952",
+    "description": "Roman auxiliary infantryman of the governor of Judea, AD 30: plain bronze helmet with cheek guards, iron mail shirt over a plain undyed wool knee-length tunic, bare legs, hobnailed military sandals (caligae), leather waist belt, oval shield, thrusting spear as primary weapon, short sword at the hip, no insignia.",
+    "display_name": "Lính phụ trợ La Mã",
+    "years": [
+      30,
+      30
+    ],
+    "views": {
+      "side": "generated_a69bf7b08bcb1952.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_a69bf7b08bcb1952-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_636f13b26618005c": {
+    "id": "generated_636f13b26618005c",
+    "description": "Roman auxiliary standard-bearer of the governor of Judea entering Jerusalem at night, AD 26: plain bronze helmet, iron mail shirt over a plain undyed wool knee-length tunic, bare legs, hobnailed military sandals (caligae), leather waist belt, short sword at the hip, carrying a military standard pole with a small round medallion portrait of the emperor.",
+    "display_name": "Lính cầm quân kỳ La Mã",
+    "years": [
+      26,
+      26
+    ],
+    "views": {
+      "side": "generated_636f13b26618005c.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_636f13b26618005c-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_7cd26ace438ddd86": {
+    "id": "generated_7cd26ace438ddd86",
+    "description": "Roman auxiliary infantryman of the governor of Judea, AD 36: plain bronze helmet with cheek guards, iron mail shirt over a plain undyed wool knee-length tunic, bare legs, hobnailed military sandals (caligae), leather waist belt, oval shield, thrusting spear as primary weapon, short sword at the hip, no insignia.",
+    "display_name": "Lính phụ trợ La Mã",
+    "years": [
+      36,
+      36
+    ],
+    "views": {
+      "side": "generated_7cd26ace438ddd86.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_7cd26ace438ddd86-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_bf5beec7b5e34a8a": {
+    "id": "generated_bf5beec7b5e34a8a",
+    "description": "Khazar horse archer of the Pontic-Caspian steppe, early 8th century (c. 703), a single rider at rest: conical iron helmet, long belted caftan in muted dark brown with front overlap, short lamellar cuirass, loose trousers tucked into soft leather boots, leather belt with fittings, composite recurve bow in a bow case, quiver and a slightly curved sabre; small steppe horse with saddle, stirrups and simple leather tack.",
+    "display_name": "Kỵ cung Khazar",
+    "years": [
+      703,
+      703
+    ],
+    "views": {
+      "side": "generated_bf5beec7b5e34a8a.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_bf5beec7b5e34a8a-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_59b264bc0bd136bc": {
+    "id": "generated_59b264bc0bd136bc",
+    "description": "Bulgar cavalryman of Khan Tervel, early 8th century (704-705), a single mounted warrior at rest: conical iron helmet, long belted steppe caftan in muted earth red, lamellar cuirass, trousers tucked into leather boots, leather belt with metal fittings, lance as primary weapon, with sabre, composite bow and quiver; steppe horse with saddle, stirrups and leather tack.",
+    "display_name": "Kỵ binh Bulgar",
+    "years": [
+      704,
+      704
+    ],
+    "views": {
+      "side": "generated_59b264bc0bd136bc.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_59b264bc0bd136bc-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_3b0259692227f967": {
+    "id": "generated_3b0259692227f967",
+    "description": "Bulgar cavalryman of Khan Tervel, early 8th century (704-705), a single mounted warrior at rest: conical iron helmet, long belted steppe caftan in muted earth red, lamellar cuirass, trousers tucked into leather boots, leather belt with metal fittings, lance as primary weapon, with sabre, composite bow and quiver; steppe horse with saddle, stirrups and leather tack.",
+    "display_name": "Kỵ binh Bulgar",
+    "years": [
+      705,
+      705
+    ],
+    "views": {
+      "side": "generated_3b0259692227f967.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_3b0259692227f967-variant-march.png"
+        }
+      }
+    ]
+  },
+  "generated_f599a16746ac60b1": {
+    "id": "generated_f599a16746ac60b1",
+    "description": "Byzantine infantry spearman, mid-10th century (944), a single soldier standing at rest: iron helmet with mail neck guard, knee-length padded coat (kavadion) in muted off-white, mail shirt, leather belt, close-fitting trousers, leather boots, long spear as primary weapon, straight sword (spathion) and a large shield without insignia.",
+    "display_name": "Bộ binh Byzantine",
+    "years": [
+      944,
+      944
+    ],
+    "views": {
+      "side": "generated_f599a16746ac60b1.png"
+    },
+    "review": "unverified AI illustration",
+    "variants": [
+      {
+        "poses": {
+          "march": "generated_f599a16746ac60b1-variant-march.png"
+        }
+      }
+    ]
   }
 }
